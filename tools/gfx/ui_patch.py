@@ -855,7 +855,7 @@ def afin_bg():
             rom.A[i:i+L]=cz+bytes(L-len(cz));i+=1
         del rom.streams[o]
 
-def objtext(o,lay,W,H,text,size,minsz=7,dark=False,al='c',x0=0):
+def objtext(o,lay,W,H,text,size,minsz=7,dark=False,al='c',x0=0,force=None):
     import collections
     d=rom.stream(o);L=stream_len(rom.orig,o);pat=bytes(rom.orig[o:o+L])
     im=Image.new('P',(W,H));px=im.load()
@@ -873,6 +873,7 @@ def objtext(o,lay,W,H,text,size,minsz=7,dark=False,al='c',x0=0):
     print('objtext',hex(o),c.most_common(5))
     fill=cols[0];out=cols[1] if len(cols)>1 else None
     if dark:fill,out=out,fill
+    if force:fill,out=force
     for att in range(12):
         for y in range(H):
             for x in range(x0,W):px[x,y]=0
@@ -945,6 +946,153 @@ def tabla_cruda():
     for k,t in enumerate(RAWN):
         if t:rawtext(a0+(k-51)*832,t)
     print('tabla_cruda',len(RAWN))
+
+
+def objlines(o,lay,W,H,lines,size=11,boxes=((0,1,168,18),(0,18,168,35)),x1=None):
+    """lines: lista de textos (None = no tocar esa caja). x1: {indice: x inicial} para conservar icono."""
+    import collections
+    d=rom.stream(o);L=stream_len(rom.orig,o);pat=bytes(rom.orig[o:o+L])
+    im=Image.new('P',(W,H));px=im.load()
+    def loc(x,y):
+        for t,w,h,X,Y in lay:
+            if X<=x<X+w and Y<=y<Y+h:
+                k=((y-Y)//8)*(w//8)+(x-X)//8
+                return (t+k)*32+((y-Y)%8)*4+((x-X)%8)//2,(x-X)&1
+    for y in range(H):
+        for x in range(W):
+            r=loc(x,y)
+            if r:i,h_=r;px[x,y]=(d[i]>>4) if h_ else d[i]&15
+    orig=[[px[x,y] for x in range(W)] for y in range(H)]
+    c=collections.Counter(px[x,y] for y in range(H) for x in range(W) if px[x,y])
+    cols=[k for k,_ in c.most_common()];fill=cols[0];out=cols[1] if len(cols)>1 else None
+    x1=x1 or {}
+    for att in range(10):
+        for y in range(H):
+            for x in range(W):
+                keep=any(i in x1 and x<x1[i] and b[1]<=y<b[3] for i,b in enumerate(boxes))
+                px[x,y]=orig[y][x] if keep else 0
+        for i,(txt,b) in enumerate(zip(lines,boxes)):
+            if txt is None:continue
+            xs=x1.get(i,0)
+            szz=max(6,size-att)
+            while szz>6 and ImageFont.truetype(FONT_DJC,szz).getlength(txt)>b[2]-xs-2:szz-=1
+            rich1(im,(xs,b[1],b[2],b[3]),[(txt,fill)],FONT_DJC,szz,outline=(out if att<6 else None),cross=False,align='l')
+        for y in range(H):
+            for x in range(0,W,2):
+                r=loc(x,y)
+                if r:i,_=r;d[i]=px[x,y]|px[x+1,y]<<4
+        cz=lzc(bytes(d))
+        if len(cz)<=L:break
+    assert len(cz)<=L,(hex(o),len(cz),L)
+    i=0
+    while True:
+        i=rom.orig.find(pat,i)
+        if i<0:break
+        rom.A[i:i+L]=cz+bytes(L-len(cz));i+=1
+    del rom.streams[o]
+RPS='ganas al piedra-papel-tijera'
+CONDS=[(0x1046344,'Tras un empate,',RPS,None),(0x1046744,'Si estás a punto de perder,',RPS,None),(0x1046bc4,'Contra la habilidad rival,',RPS,None),
+(0x10474fc,'En la cuenta de 10,','pulsa un botón de técnica',None),(0x10479cc,'Tras recibir una habilidad,',RPS,None),
+(0x1047e68,'Tras recibir un ataque,',RPS,None),(0x104833c,'Contra técnicas con «!»,',RPS,None),
+(0x10487f8,'Ganando varias veces seguidas,','sigue ganando',None),(0x1048bcc,None,'Ganas al piedra-papel-tijera',None),(0x1049880,None,None,None)]
+CONDI=[0x1047024,0x1048ec8,0x10493a4]
+def condiciones():
+    lay=[(0,64,32,0,0),(32,64,32,64,0),(64,32,32,128,0),(80,8,32,160,0),(84,32,8,0,32),(88,32,8,32,32),(92,32,8,64,32),(96,32,8,96,32),(100,32,8,128,32),(104,8,8,160,32)]
+    for o,a,b,_ in CONDS:
+        if a is None and b is None:continue
+        if a is None:objlines(o,lay,168,40,[None,b])
+        else:objlines(o,lay,168,40,[a,b])
+    for o in CONDI:objlines(o,lay,168,40,['Para usar la técnica, gana con','al piedra-papel-tijera'],x1={1:19})
+    print('condiciones')
+
+
+def objsides(o,lay,W,H,sides,size=9):
+    import collections
+    d=rom.stream(o);L=stream_len(rom.orig,o);pat=bytes(rom.orig[o:o+L])
+    im=Image.new('P',(W,H));px=im.load()
+    def loc(x,y):
+        for t,w,h,X,Y in lay:
+            if X<=x<X+w and Y<=y<Y+h:
+                k=((y-Y)//8)*(w//8)+(x-X)//8
+                return (t+k)*32+((y-Y)%8)*4+((x-X)%8)//2,(x-X)&1
+    for y in range(H):
+        for x in range(W):
+            r=loc(x,y)
+            if r:i,h_=r;px[x,y]=(d[i]>>4) if h_ else d[i]&15
+    plan=[]
+    for x0,x1,text in sides:
+        c=collections.Counter(px[x,y] for y in range(H) for x in range(x0,x1) if px[x,y])
+        cols=[k for k,_ in c.most_common()]
+        # relleno = color mas claro entre los dos mas comunes de la zona central
+        mid=collections.Counter(px[x,y] for y in range(7,12) for x in range(x0+2,x1-2) if px[x,y])
+        fill=mid.most_common(1)[0][0];out=[k for k in cols if k!=fill][0]
+        plan.append((x0,x1,text,fill,out))
+    for x0,x1,text,fill,out in plan:
+        for y in range(3,15):
+            for x in range(x0,x1):px[x,y]=0
+        szz=size
+        while szz>6 and ImageFont.truetype(FONT_DJC,szz).getlength(text)>x1-x0-2:szz-=1
+        rich1(im,(x0,2,x1,15),[(text,fill)],FONT_DJC,szz,outline=out,cross=False,align='c')
+    for y in range(H):
+        for x in range(0,W,2):
+            r=loc(x,y)
+            if r:i,_=r;d[i]=px[x,y]|px[x+1,y]<<4
+    cz=lzc(bytes(d));assert len(cz)<=L,(hex(o),len(cz),L)
+    i=0
+    while True:
+        i=rom.orig.find(pat,i)
+        if i<0:break
+        rom.A[i:i+L]=cz+bytes(L-len(cz));i+=1
+    del rom.streams[o]
+def cabeceras():
+    lay=[(0,32,16,0,0),(8,32,16,32,0),(16,32,16,64,0),(24,16,16,96,0)]
+    objtext(0x18a4f10,lay,112,16,'Detalle carta',14,al='l',dark=True)
+    for o in (0x1a33f08,0x1a34560):objtext(o,lay,112,16,'Escanear carta',14,al='l',dark=True)
+    for o in (0x18ada20,0x18adc48,0x18ade44):objsides(o,lay,112,16,[(0,47,'Bichos'),(64,112,'Técnicas')])
+    lA=[(0,32,16,0,0),(8,32,16,32,0),(16,32,16,64,0),(24,32,16,96,0),(32,16,16,128,0)]
+    objtext(0x18a5154,lA,144,16,'Escanear carta Mushi',14,al='l',dark=True)
+    objtext(0x18aae54,lA,144,16,'Escanear carta técnica',14,al='l',dark=True)
+    lC=[(0,32,16,0,0),(8,32,16,32,0),(16,32,16,64,0),(24,32,16,96,0),(32,32,16,128,0),(40,8,16,160,0)]
+    SER={0x18aee3c:'Elige mazo y escanea',0x1a34cc0:'Versión de prueba',0x1a34eec:'2003 Primavera',0x1a35104:'2003 Verano limitada',0x1a353c4:'2003 Otoño H',0x1a35600:'2003 Otoño A',0x1a35858:'2004 Primera',0x1a35ad4:'2004 Verano limitada',0x1a35d88:'2004 Primera ampliada',0x1a360c0:'2004 Segunda',0x1a3633c:'100 millones de cartas',0x1a3662c:'2004 Segunda Plus',0x1a3691c:'2005 Primera',0x1a36b94:'2005 Primera Plus'}
+    for o,t in SER.items():objtext(o,lC,168,16,t,14,al='l',dark=True)
+    objtext(0x9cb094,lC,168,16,'Gran Campeón',14,al='l',dark=True,x0=44)
+    print('cabeceras')
+
+
+def victoria2():
+    lay=[(0,32,16,0,0),(8,32,8,0,16)]
+    import collections
+    d0=rom.stream(0x1b20374);c=collections.Counter(n for q in d0 for n in (q&15,q>>4) if n);cl=[k for k,_ in c.most_common()];FV,OV=7,15
+    print('victoria2 cols',c.most_common(4))
+    for k,o in enumerate((0x1b20374,0x1b20474,0x1b20594,0x1b20688,0x1b20738,0x1b20838,0x1b20958,0x1b20a4c)):
+        objtext(o,lay,32,24,['¡VI','CTO','RIA','!'][k%4],20,force=(FV,OV))
+    print('victoria2')
+
+
+def rawtiny(a,text,nt=4,size=8):
+    import collections
+    W,H=nt*8,8
+    d=bytearray(rom.orig[a:a+nt*32]);im=Image.new('P',(W,H));px=im.load()
+    for k in range(nt):
+        for y in range(8):
+            for x in range(8):
+                q=d[k*32+y*4+x//2];px[k*8+x,y]=(q>>4) if x&1 else q&15
+    c=collections.Counter(px[x,y] for y in range(H) for x in range(W) if px[x,y])
+    cols=[k for k,_ in c.most_common() if k!=1] or [1];fill=cols[0];out=1 if c.get(1) and fill!=1 else None
+    for y in range(H):
+        for x in range(W):px[x,y]=0
+    szz=size
+    while szz>5 and ImageFont.truetype(FONT_DJC,szz).getlength(text)>W-1:szz-=1
+    rich1(im,(0,0,W,H),[(text,fill)],FONT_DJC,szz,outline=out,cross=False,align='c')
+    for k in range(nt):
+        for y in range(8):
+            for x in range(0,8,2):d[k*32+y*4+x//2]=px[k*8+x,y]|px[k*8+x+1,y]<<4
+    rom.A[a:a+nt*32]=d
+def etiquetas_campo():
+    a0=0x9E8C14
+    T=['Bloqueo','Apoyo','Contra','Especial','Aviso','Presión','Final','Bonus','Cura','Defensa','Empate','Caída']
+    for i,t in enumerate(T):rawtiny(a0+i*128,t)
+    print('etiquetas_campo')
 
 def hoja(o,items):
     """Parche sobre un flujo LZ visto como hoja de 32 teselas de ancho (1D lineal)."""
@@ -1061,6 +1209,6 @@ def derrota():
     for o in (0x1b1c1f0,0x1b1c4c0,0x1b1c7a8,0x1b1ca90,0x1b1cd7c,0x1b1d064,0x1b1d338,0x1b1d614,0x1b1d8e8,0x1b1db58):
         objtext(o,G3,88,24,'¡VICTORIA!',22)
 
-hdr();prompts();hints();registros();mesdia();datos();carteles();mesdia2();pestanas();mazos();popup_mazos();confirma();nombres();epitetos();presentacion();hudtags();pildoras();quiz();lugares();fechamap();cuadrados();lista_bichos();cabeceras();estaciones();tecnicas();confirmas();etiquetas_tipo();carteles_evento();afin_bg();derrota();nombres_grandes();estado();resto_nombres();tabla_cruda()
+hdr();prompts();hints();registros();mesdia();datos();carteles();mesdia2();pestanas();mazos();popup_mazos();confirma();nombres();epitetos();presentacion();hudtags();pildoras();quiz();lugares();fechamap();cuadrados();lista_bichos();cabeceras();estaciones();tecnicas();confirmas();etiquetas_tipo();carteles_evento();afin_bg();derrota();nombres_grandes();estado();resto_nombres();tabla_cruda();condiciones();cabeceras();victoria2();etiquetas_campo()
 rom.flush()
 open(sys.argv[2],'wb').write(rom.A)
