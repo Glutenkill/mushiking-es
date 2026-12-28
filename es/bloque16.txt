@@ -322,7 +322,7 @@
 39E6A4|No te preocupes, hoy vamos a\njugar a un juegazo, ¡vamos!
 39E6E4|Perdona de verdad\npor llegar tarde...
 39E714|Ryota es bueno en los estudios\ny conoce muchos juegos, ¡es genial!
-39E75C|¿Chocaste con alguien\nal correr? *n*k1, ¡qué impaciente!
+39E75C|¿Chocaste con alguien?\n*n*k1, ¡qué prisas!
 39E798|En fin, ¿qué tal si vamos\nal *c2laboratorio Mushiking*c0?
 39E7D8|Pero ¿qué hacemos?
 39E7F8|Pone algo en inglés\n*s2M-A-S-T-E-R-S?

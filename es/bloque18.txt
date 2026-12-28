@@ -18,11 +18,11 @@
 39F9F8|Pero vosotros\nsois especiales
 39FA18|Ja, ja, tranquilos
 39FA2C|¡Qué emoción!
-39FA40|¡Ahora estamos en el cuarto\ndel Dr. Nebu!
+39FA40|¡Ahora estamos en el despacho\ndel Dr. Nebu!
 39FA70|R-Ryota... ¿qué te pasa?
 39FA94|...A-ah, uaaah...\n*y¡Increíble!
 39FABC|Vamos, vamos,\npasad y poneos cómodos
-39FAD4|Este es el cuarto\ndonde siempre estoy
+39FAD4|Este es el despacho donde\npaso casi todo el tiempo
 39FAF8|Vaya...
 39FB08|¡Uy, Ryota!\n¡Espérame!
 39FB30|J-ja, ja
@@ -106,7 +106,7 @@
 3A0778|me dijo
 3A078C|«Va para allá un nuevo\n*c1Dr. NEBU Masters*c0, ¡te lo encargo!»
 3A07DC|Antes me llamó el\nDr. Nebu por teléfono
-3A0804|E-encargado Nishiyama,\n¡¿cómo sabe el nombre de *n*k1?!
+3A0804|E-encargado Nishiyama,\n¡¿sabe el nombre de *n*k1?!
 3A0834|Encantado\n*n*k2
 3A0848|E-encantado
 3A085C|¡Encargado Nishiyama!

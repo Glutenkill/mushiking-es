@@ -179,7 +179,7 @@
 404D74|(¡¿Ha estado vigilando\n siempre a *n*k2?!)
 404DA4|(*s2....\n Él, Akira...)
 404E90|(Ahora que lo pienso*s2...*s0 ¡aquel día!)
-404EB8|(No solo sabía del entrenamiento\n de *n*k2, sino que lo veía...)
+404EB8|(No solo sabía del entrenamiento\nde *n*k2, sino que lo veía...)
 404EF4|(...Akira)
 404F0C|¡¿Q-qué dices?!
 404F20|Pero*s2...*s0\nEs un entrenamiento sin sentido
@@ -248,7 +248,7 @@
 4059AC|Todos... lo siento
 4059C4|...Todos
 4059D4|Es\nentrenar con vosotros
-4059F8|Lo que puedes hacer, Noboru\nhasta el torneo, con el maestro *n
+4059F8|Lo que puedes hacer, Noboru,\nhasta el torneo, con *n
 405A2C|Ji, ji\nPor eso
 405A3C|¡Ganaré a Takeru\nen el torneo sin falta!
 405A70|¡Todo es\n*yculpa de ese tío!

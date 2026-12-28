@@ -322,7 +322,7 @@
 44807C|¡Mal, Kuwa!
 44808C|¡Mal, bicho!
 44809C|¡Voy a cantar mi\ncanción Honey-Honey, Honey!
-4480D4|Honey también quiere, señor *n,\ncelebrar su victoria
-448104|¡Felicidades, señor *n, Honey!
+4480D4|Honey también quiere, *n,\ncelebrar su victoria
+448104|¡Felicidades, *n, Honey!
 448120|¡Vamos! ¡No hay que alborotar\nen un día de fiesta, Honey!
 4481B4|¡Así se piensa más\nen el señor *n, bicho!

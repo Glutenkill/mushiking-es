@@ -44,7 +44,7 @@
 379ADC|Mi casa
 379AE8|Mansión de Black
 379B00|Sótano del lab
-379B10|Cuarto de Nebu
+379B10|Despacho Nebu
 379B20|Lab. Mushiking
 379BCC|pers.
 379BF8|<vacio>
@@ -68,7 +68,7 @@
 379DE4|Esta es mi casa.
 379E00|¡La mansión del doctor Black!
 379E1C|Lo del «sótano» suena emocionante.
-379E40|A explorar el cuarto del Dr. Nebu
+379E40|A explorar el despacho del Dr. Nebu
 379E5C|¡El soñado laboratorio Mushiking!
 379E80|¡Elige adónde ir!
 379E98|Se guardará lo que\nllevas jugado.

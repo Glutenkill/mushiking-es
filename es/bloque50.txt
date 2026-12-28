@@ -1,5 +1,5 @@
 448220|¡Estaba tan absorto\ncon la merienda, Kuwa!
-448240|¡Yo ya había visto al\nseñor *n antes que tú, bicho!
+448240|¡Yo ya había visto a\n*n antes que tú, bicho!
 44825C|¡¿Qué dices, Kuwa?!
 448270|¡Yo ya tenía echado el ojo\nal señor *n, bicho!
 448290|¡¿Qué?! ¡¿Qué dices, bicho?!\n¡El Rey Mushi fue antes...!

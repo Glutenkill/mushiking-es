@@ -406,7 +406,7 @@
 3A87B0|...¿Eh?
 3A87C0|¡Rival...*s3 *s0\n*y¡Decidido!
 3A87E8|Desde hoy tú serás de este\ngenio Densuke...
-3A8818|¡Eh, eh, eh, eh!\n¿Dijiste que te llamabas *n?
+3A8818|¡Eh, eh, eh, eh!\n¿Dices que te llamas *n?
 3A883C|...¿P-por qué?
 3A8850|¡Esta es la prueba que\nel cielo le da al señor Densuke!
 3A8890|¡Ya lo entiendo...\n¡Ya lo entiendo!

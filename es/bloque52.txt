@@ -255,7 +255,7 @@
 48CE40|De verdad\nme quito el sombrero
 48CE58|Sinceramente, no esperaba\nque me dieran tal paliza...
 48CE8C|Ya hace tiempo que me\nandaba con ojo con *n*k1
-48CEC0|¡Ay...\nOtra vez he perdido contra *n*k1
+48CEC0|¡Ay...\nHe vuelto a perder con *n*k1
 48CEE8|¡Síííí!\n¡He ganado a Takuma!
 48D350|¡Os mostraré la técnica\ndel Caballero de la remontada!
 48D388|¡Bien, allá voy!\n¡*n*k1!
@@ -267,7 +267,7 @@
 48D7E0|¡Entonces,\nla ceremonia de entrega!
 48D80C|¡Se puede decir\nque es un mushibattler único!
 48D838|Por resultados, en\nHaneda City
-48D868|El jugador *n, que también es\n*c1Dr. NEBU Masters*c0...
+48D868|El jugador *n, también\n*c1Dr. NEBU Masters*c0...
 48D8A0|¡Solo Takuma y Akira\nhan ganado!
 48D8DC|Esta Tech Cup\nal menos dos veces en el pasado
 48D94C|¡Una vez más, quien se\nha llevado la Tech Cup es...!

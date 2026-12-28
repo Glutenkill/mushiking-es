@@ -52,7 +52,7 @@
 441DE8|¿¡Q-qué dices!?\n¡Akira!
 441E0C|No...\nsolo quedarás en ridículo
 441E48|*s1Hmph...\nTe has salvado por los pelos
-441E94|¡La inscripción del jugador *n\n*y¡ahora!*s3 *s0 ¡ha finalizado!
+441E94|¡La inscripción de *n\n*y¡ahora!*s3 *s0 ¡ha finalizado!
 441ED4|¡Sí! ¡Aquí! ¡Aquí!\nEl torneo renovado de *c2Tech Arena*c0
 441F18|¡S-sí!\n*s2*n...*s3 *s0bueno
 441F3C|Hay que\ninscribirse ya

@@ -107,7 +107,7 @@
 44E16C|¡Pienso más en ese señor\nque en nadie, bicho!
 44E1A0|Cuanto más come el Rey Mushi\nmás rápido le va la cabeza
 44E22C|¡Le había echado el ojo, bicho!
-44E244|¡¿Qué?! ¡El Rey Mushi\nfue antes que tú al señor *n!
+44E244|¡¿Qué?! ¡El Rey Mushi\nfue antes que tú a *n!
 44E31C|Pero si se puede\nllegar a ser GC...
 44E38C|Ahora sé que se puede\nser Gran Campeón
 44E458|Y pensar que llegarías\na Gran Campeón

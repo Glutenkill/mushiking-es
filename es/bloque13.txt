@@ -10,7 +10,7 @@
 394420|En casos así,\nsi eliges 30 aquí
 394458|«Quiero jugar desde el 30,\n ¡pero qué pereza!»
 394490|Puedes activar los flags\ndel escenario que quieras
-3944C0|Elige el cuarto\ndel Dr. Nebu
+3944C0|Elige el despacho\ndel Dr. Nebu
 3944E8|Primero, abajo a la derecha del mapa
 394500|Aún no hay forma de activar\nflags a tu gusto
 39453C|en cualquier momento,\nespera un poco más

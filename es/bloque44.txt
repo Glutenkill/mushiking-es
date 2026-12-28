@@ -156,7 +156,7 @@
 43525C|«Ex»*s3 *s0campeón
 435280|Como siempre, se le dan bien\nestas actuaciones
 4352C8|¡Increíble! ¡Increíble!
-4352EC|¡A *n*k2, que acaba de despuntar,\nuna declaración de guerra de frente!
+4352EC|¡A *n*k2, la nueva estrella,\nuna declaración de guerra de frente!
 435328|¡El excampeón de *c2Tech Arena*c0\nTakuma!
 435360|*y¡Vaya!\n¡Ya, ya, ya!
 435380|¡Está retando a *c1Dr. NEBU Masters*c0\ncon una declaración de guerra!
