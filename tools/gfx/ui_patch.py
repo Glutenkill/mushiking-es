@@ -854,7 +854,7 @@ def afin_bg():
             rom.A[i:i+L]=cz+bytes(L-len(cz));i+=1
         del rom.streams[o]
 
-def objtext(o,lay,W,H,text,size,minsz=7,dark=False):
+def objtext(o,lay,W,H,text,size,minsz=7,dark=False,al='c'):
     import collections
     d=rom.stream(o);L=stream_len(rom.orig,o);pat=bytes(rom.orig[o:o+L])
     im=Image.new('P',(W,H));px=im.load()
@@ -872,10 +872,12 @@ def objtext(o,lay,W,H,text,size,minsz=7,dark=False):
     print('objtext',hex(o),c.most_common(5))
     fill=cols[0];out=cols[1] if len(cols)>1 else None
     if dark:fill,out=out,fill
-    for att in range(6):
+    for att in range(12):
         for y in range(H):
             for x in range(W):px[x,y]=0
-        rich1(im,(0,0,W,H),[(text,fill)],FONT_DJC,size-att,outline=out,cross=False,align='c')
+        szz=max(6,size-att)
+        while szz>6 and ImageFont.truetype(FONT_DJC,szz).getlength(text)>W-3:szz-=1
+        rich1(im,(0,0,W,H),[(text,fill)],FONT_DJC,szz,outline=out,cross=False,align=al,box=None) if False else rich1(im,(0,0,W,H),[(text,fill)],FONT_DJC,szz,outline=(out if att<5 else None),cross=False,align=al)
         for y in range(H):
             for x in range(0,W,2):
                 r=loc(x,y)
@@ -890,6 +892,28 @@ def objtext(o,lay,W,H,text,size,minsz=7,dark=False):
         rom.A[i:i+L]=cz+bytes(L-len(cz));i+=1
     del rom.streams[o]
 
+def nombres_grandes():
+    import csv,quizdata as Z
+    rows=list(csv.reader(open('/mnt/user-data/outputs/mushiking_guion_jp.csv',encoding='utf-8')))
+    M={r[3]:r[4] for r in rows if len(r)>=5}
+    def es(j):
+        if j in Z.SK:return Z.SK[j]
+        if j in M and M[j]:return M[j].replace('\n',' ')
+        if j.startswith('スーパー') and j[4:] in M:return 'Super '+M[j[4:]]
+        return None
+    g=[o for o,sz,cl in pickle.load(open('/tmp/tidx.pkl','rb'))[1] if sz==832 and 0x18b8000<=o<0x18c3000]
+    assert len(g)==96
+    lay=[(0,32,16,0,0),(8,32,16,32,0),(16,32,16,64,0),(24,8,16,96,0)]
+    bugs=LISTB+['Rinoceronte (ESP.)','Kabuto Maru','Rey (rinoceronte)']
+    for i,o in enumerate(g):
+        if 1<=i<=47:
+            t=es(JT[i])
+            if not t:print('sin nombre',JT[i]);continue
+        elif i>=49:t=bugs[i-49]
+        else:continue
+        objtext(o,lay,104,16,t,12,al='l')
+    print('nombres_grandes')
+
 def derrota():
     G=[(0,16,16,0,0),(4,8,16,16,0),(6,16,8,0,16)]
     objtext(0x1b23d78,G,24,24,'Cmb.',9)
@@ -897,6 +921,6 @@ def derrota():
     Z=[(0,32,16,0,0),(8,32,16,32,0),(16,32,16,64,0),(24,32,8,0,16),(28,32,8,32,16),(32,32,8,64,16)]
     objtext(0x1b1e0b8,Z,96,24,'¡Ánimo!',20)
 
-hdr();prompts();hints();registros();mesdia();datos();carteles();mesdia2();pestanas();mazos();popup_mazos();confirma();nombres();epitetos();presentacion();hudtags();pildoras();quiz();lugares();fechamap();cuadrados();lista_bichos();cabeceras();estaciones();tecnicas();confirmas();etiquetas_tipo();carteles_evento();afin_bg();derrota()
+hdr();prompts();hints();registros();mesdia();datos();carteles();mesdia2();pestanas();mazos();popup_mazos();confirma();nombres();epitetos();presentacion();hudtags();pildoras();quiz();lugares();fechamap();cuadrados();lista_bichos();cabeceras();estaciones();tecnicas();confirmas();etiquetas_tipo();carteles_evento();afin_bg();derrota();nombres_grandes()
 rom.flush()
 open(sys.argv[2],'wb').write(rom.A)
