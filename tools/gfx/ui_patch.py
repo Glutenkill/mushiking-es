@@ -914,6 +914,47 @@ def nombres_grandes():
         objtext(o,lay,104,16,t,12,al='l')
     print('nombres_grandes')
 
+def hoja(o,items):
+    """Parche sobre un flujo LZ visto como hoja de 32 teselas de ancho (1D lineal)."""
+    import collections
+    d=rom.stream(o);L=stream_len(rom.orig,o);pat=bytes(rom.orig[o:o+L]);nt=len(d)//32
+    Wd=256;Hh=((nt+31)//32)*8
+    def loc(x,y):
+        t=(y//8)*32+x//8
+        if t>=nt:return None
+        return t*32+(y%8)*4+(x%8)//2,(x&1)
+    im=Image.new('P',(Wd,Hh));px=im.load()
+    for y in range(Hh):
+        for x in range(Wd):
+            r=loc(x,y)
+            if r:i,h_=r;px[x,y]=(d[i]>>4) if h_ else d[i]&15
+    for (x0,y0,x1,y1,text,size) in items:
+        c=collections.Counter(px[x,y] for y in range(y0,y1) for x in range(x0,x1) if px[x,y])
+        cols=[k for k,_ in c.most_common()]
+        fill=cols[0];out=cols[1] if len(cols)>1 else None
+        for y in range(y0,y1):
+            for x in range(x0,x1):px[x,y]=0
+        szz=size
+        while szz>6 and ImageFont.truetype(FONT_DJC,szz).getlength(text)>(x1-x0)-1:szz-=1
+        rich1(im,(x0,y0,x1,y1),[(text,fill)],FONT_DJC,szz,outline=out,cross=False,align='c')
+    for y in range(Hh):
+        for x in range(0,Wd,2):
+            r=loc(x,y)
+            if r:i,_=r;d[i]=px[x,y]|px[x+1,y]<<4
+    cz=lzc(bytes(d))
+    assert len(cz)<=L,(hex(o),len(cz),L)
+    i=0
+    while True:
+        i=rom.orig.find(pat,i)
+        if i<0:break
+        rom.A[i:i+L]=cz+bytes(L-len(cz));i+=1
+    del rom.streams[o]
+
+def estado():
+    hoja(0x1b17468,[(32,8,48,24,'D',11),(48,8,64,24,'M',11),(62,8,140,24,'Cartas libres',10),(168,8,190,24,'Vic.',9),(192,8,216,24,'Cmb.',9)])
+    hoja(0x1b1122c,[(200,24,218,42,'M',11),(240,24,256,42,'D',11)])
+    print('estado')
+
 def derrota():
     G=[(0,16,16,0,0),(4,8,16,16,0),(6,16,8,0,16)]
     objtext(0x1b23d78,G,24,24,'Cmb.',9)
@@ -921,6 +962,6 @@ def derrota():
     Z=[(0,32,16,0,0),(8,32,16,32,0),(16,32,16,64,0),(24,32,8,0,16),(28,32,8,32,16),(32,32,8,64,16)]
     objtext(0x1b1e0b8,Z,96,24,'¡Ánimo!',20)
 
-hdr();prompts();hints();registros();mesdia();datos();carteles();mesdia2();pestanas();mazos();popup_mazos();confirma();nombres();epitetos();presentacion();hudtags();pildoras();quiz();lugares();fechamap();cuadrados();lista_bichos();cabeceras();estaciones();tecnicas();confirmas();etiquetas_tipo();carteles_evento();afin_bg();derrota();nombres_grandes()
+hdr();prompts();hints();registros();mesdia();datos();carteles();mesdia2();pestanas();mazos();popup_mazos();confirma();nombres();epitetos();presentacion();hudtags();pildoras();quiz();lugares();fechamap();cuadrados();lista_bichos();cabeceras();estaciones();tecnicas();confirmas();etiquetas_tipo();carteles_evento();afin_bg();derrota();nombres_grandes();estado()
 rom.flush()
 open(sys.argv[2],'wb').write(rom.A)
