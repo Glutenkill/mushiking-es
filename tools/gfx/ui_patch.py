@@ -1209,6 +1209,21 @@ def derrota():
     for o in (0x1b1c1f0,0x1b1c4c0,0x1b1c7a8,0x1b1ca90,0x1b1cd7c,0x1b1d064,0x1b1d338,0x1b1d614,0x1b1d8e8,0x1b1db58):
         objtext(o,G3,88,24,'¡VICTORIA!',22)
 
-hdr();prompts();hints();registros();mesdia();datos();carteles();mesdia2();pestanas();mazos();popup_mazos();confirma();nombres();epitetos();presentacion();hudtags();pildoras();quiz();lugares();fechamap();cuadrados();lista_bichos();cabeceras();estaciones();tecnicas();confirmas();etiquetas_tipo();carteles_evento();afin_bg();derrota();nombres_grandes();estado();resto_nombres();tabla_cruda();condiciones();cabeceras();victoria2();etiquetas_campo()
+def teclado_nombre():
+    base=0x8b42ba
+    j=bytes(rom.A[base:base+22])
+    if j[:10]!='あいうえお'.encode('shift-jis'):
+        print('teclado: fila no encontrada');return
+    letras='ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ'
+    filas=[letras[i:i+5] for i in range(0,26,5)]
+    for k,f in enumerate(filas):
+        a=base+22*k
+        t=(f.ljust(5,'　')+'　'*5).encode('shift-jis')
+        assert len(t)==20
+        rom.A[a:a+20]=t
+    print('teclado',len(filas))
+
+
+hdr();prompts();hints();registros();mesdia();datos();carteles();mesdia2();pestanas();mazos();popup_mazos();confirma();nombres();epitetos();presentacion();hudtags();pildoras();quiz();lugares();fechamap();cuadrados();lista_bichos();cabeceras();estaciones();tecnicas();confirmas();etiquetas_tipo();carteles_evento();afin_bg();derrota();nombres_grandes();estado();resto_nombres();tabla_cruda();condiciones();cabeceras();victoria2();etiquetas_campo();teclado_nombre()
 rom.flush()
 open(sys.argv[2],'wb').write(rom.A)

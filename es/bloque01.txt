@@ -196,7 +196,7 @@
 37B7B0|Acuden 2 mariquitas\n¡*c1Bonus de empate*c0!
 37B7EC|Acude una mariquita\n¡*c1Bonus de empate*c0!
 37B824|Llamas a la mantis.\n¡*c1Bloqueo de efectos*c0!
-37B858|Llamas luciérnaga 4.\n*c1Pero se va a casa*c0
+37B858|Llamas luciérnaga 4.\n*c1Pero se va a casa
 37B88C|Llamas luciérnaga 3.\n¡*c1Sube la defensa*c0!
 37B8BC|Llamas luciérnaga 2.\n¡*c1Sube la defensa*c0!
 37B8EC|Llamas luciérnaga 1.\n¡*c1Sube la defensa*c0!

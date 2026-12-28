@@ -1,5 +1,10 @@
 # Cambios
 
+## Beta 0.8 (v88)
+- Corrección importante: el paso de inserción de texto fallaba en silencio desde v80; ahora se incluyen todos los textos revisados (frases de combate en dos líneas, etc.).
+- Teclado de nombre: minúsculas a-z (fullwidth) en lugar de las primeras filas de hiragana.
+- Pendiente: contador «2ひき目» (compuesto en tiempo de ejecución), nombre por defecto «ああああああ».
+
 ## Beta 0.8 (v87)
 - Cartel animado de victoria («大勝利!») y «勝利!» traducidos: «¡VICTORIA!».
 - Logo «Dr.NEBU Maestros» del HUD de combate.

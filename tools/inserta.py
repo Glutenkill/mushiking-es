@@ -107,7 +107,7 @@ def main(orig,guion,sal):
     for r in csv.DictReader(open(guion,encoding='utf-8-sig')):
         if not r['espanol']:continue
         jp,es=unesc(r['japones']),unesc('' if r['espanol']=='<vacio>' else r['espanol'])
-        if r['id']!='386E54' and CTRL.findall(jp)!=CTRL.findall(es) and sorted(CTRL.findall(jp))!=sorted(CTRL.findall(es)):
+        if r['id']!='386E54' and [c for c in CTRL.findall(jp) if c!='\n']!=[c for c in CTRL.findall(es) if c!='\n'] and sorted(c for c in CTRL.findall(jp) if c!='\n')!=sorted(c for c in CTRL.findall(es) if c!='\n'):
             raise ValueError('códigos distintos en '+r['id'])
         b=encode(es);o=int(r['id'],16);L=int(r['bytes']);n+=1
         assert A[o:o+L]==jp.encode('cp932'),r['id']

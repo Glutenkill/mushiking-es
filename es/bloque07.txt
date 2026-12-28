@@ -66,5 +66,5 @@
 385F20|Afinidad \tc1△\tc0\nCon la técnica combinada\nel ataque \tc1apenas ha subido\tc0.
 385F78|Afinidad \tc1○\tc0\n¡\tc1Hab. combinada\tc0!
 385FB4|Afinidad \tc1○\tc0\n¡Técnica combinada!
-385FE4|Afinidad \tc1◎\tc0\n¡\tc1Potente combinada\tc0!
+385FE4|Afinidad \tc1◎\tc0\n¡\tc1Potente\tc0 \tc1combinada\tc0!
 38602C|Afinidad \tc1◎\tc0\n¡\tc1Potente combinada\tc0!
