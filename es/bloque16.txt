@@ -334,7 +334,7 @@
 39E940|Ryota es muy bueno en\nestudios y juegos
 39E9F0|Ja, ja, tranquilos.\nVosotros, no se lo digáis a nadie
 39EA30|*c2Señor Hori*c0\n«¿S-seguro, Dr. Nebu?»
-39EA64|Bueno, aquí no.\nVenid a mi cuarto
+39EA64|Bueno, aquí no.\nVenid a mi despacho
 39EA94|Mmm\nQué hago...
 39EAAC|Ja, ja, bueno, da igual,\nla próxima vez ten cuidado
 39EAE8|S-sí... Antes... bueno...\n¡Perdón!

@@ -118,7 +118,7 @@
 37E154|Al exigir mucha técnica, un bicho\ncon poca casi no logrará\naumentar su potencia.
 37E1C4|Golpe Rotatorio
 37E1DC|Aturde al rival con golpes a\nizquierda y derecha y remata\ncon un impacto giratorio.
-37E228|Sello de habilidad especial
+37E228|Bloqueo de habilidad especial
 37E234|Llama a las abejas para impedir\nque el rival use su habilidad.
 37E278|Efecto:\nel rival no puede usar su habilidad
 37E2B0|Última fuerza

@@ -14,7 +14,7 @@
 3853F4|Golpe
 38572C|No hay
 385800|¡La cetonia\nha ido!
-38581C|¡El rival va\na usar la habilidad especial!
+38581C|¡El rival va\na usar su especial!
 385838|10
 385840|9
 385848|8
@@ -29,42 +29,42 @@
 3858A8|¡Vaya! La de antes\n
 3858BC|¡Toma!\n\tc1¡Habilidad final!\tc0
 3858DC|¡Cuidado!\n¡\tc1Habilidad final\tc0!
-385900|¡Bien! ¡Va la \tc1superhabilidad\tc0!
-385924|¡Cuidado!\n¡Viene la \tc1superhabilidad\tc0!
-38594C|¡Va la \tc1habilidad especial\tc0!
-385964|¡Viene la \tc1habilidad especial\tc0!
+385900|¡Bien! ¡Va la\n\tc1superhabilidad\tc0!
+385924|¡Cuidado! Viene la\n\tc1superhabilidad\tc0!
+38594C|¡Va la\n\tc1habilidad especial\tc0!
+385964|¡Viene la\n\tc1habilidad especial\tc0!
 385980|¡Tu pareja se ha\n\tc1desmayado\tc0!
 3859A8|Llamas a tu pareja,\npero...\n¡\tc1relevo fallido\tc0!
-3859DC|¡\tc1Habilidad combinada\tc0!
+3859DC|¡\tc1Hab. combinada\tc0!
 3859F4|¡Técnica combinada!
 385A04|Llamas a tu pareja.\n\tc1¡Relevo logrado!\tc0
-385A30|Llamas al abejorro.\n¡Además, \tc1baja el ataque\tc0!
+385A30|Llamas al abejorro.\n¡Y \tc1baja el ataque\tc0!
 385A6C|Llamas al abejorro.\n¡\tc1Baja el ataque\tc0!
-385AA0|Llamas a las mariposas.\n¡\tc1Cura\tc0!
-385AD4|Llamas a las mariposas.\n¡\tc1Cura de contraataque\tc0!
-385B10|Llamas a la mariposa azul.\n¡\tc1Meter prisa\tc0!
-385B44|Llamas a las mariposas.\n¡\tc1Meter prisa\tc0!
-385B78|Sin hembra, del disgusto\nbaja el ataque. ¡\tc1Amor\tc0!
-385BB4|La hembra anima y sube el ataque.\n¡\tc1Fuerza del amor\tc0!
+385AA0|Llamas mariposas.\n¡\tc1Cura\tc0!
+385AD4|Llamas mariposas.\n¡\tc1Cura contraataque\tc0!
+385B10|Llamas mariposa azul\n¡\tc1Meter prisa\tc0!
+385B44|Llamas mariposas.\n¡\tc1Meter prisa\tc0!
+385B78|Sin hembra, baja\nataque. ¡\tc1Amor\tc0!
+385BB4|La hembra anima y\n¡\tc1Fuerza del amor\tc0!
 385BEC|llamadas.\n¡\tc1Bonus de empate\tc0!
 385C0C|Mariquitas 
-385C28|Llamas a las mariquitas.\n¡\tc1Bonus de empate\tc0!
-385C9C|¡Bien, cetonia!\n¡\tc1Aviso de habilidad\tc0 logrado!
+385C28|Llamas mariquitas.\n¡\tc1Bonus de empate\tc0!
+385C9C|¡Bien, cetonia!\n¡\tc1Aviso\tc0 logrado!
 385CCC|Llamas a la cetonia.\n¡\tc1Rompe el empate\tc0!
-385D00|La mantis lo atrapa.\n¡\tc1Sello de efectos\tc0!
+385D00|La mantis lo atrapa.\n¡\tc1Bloqueo de efectos\tc0!
 385D30|La mantis lo atrapa
-385D48|Llamas a la mantis.\n¡\tc1Sello de efectos\tc0!
+385D48|Llamas a la mantis.\n¡\tc1Bloqueo de efectos\tc0!
 385D7C|a luciérnaga llamada.\n\tc1Pero se vuelve a casa
 385DAC|a luciérnaga llamada.\n¡\tc1Sube la defensa\tc0!
-385DD8|Llamas a una luciérnaga.\n¡\tc1Sube la defensa\tc0!
+385DD8|Llamas luciérnaga 1.\n¡\tc1Sube la defensa\tc0!
 385E08|Llamas a las abejas.\n¡\tc1Última fuerza\tc0!
-385E38|Llamas a las abejas.\n¡\tc1Sello de habilidad especial\tc0!
+385E38|Llamas a las abejas.\n¡\tc1Bloqueo especial\tc0!
 385E68|¡Las mariquitas\ntambién atacan!
 385E88|¡La cetonia\ntambién ataca!
 385EA4|¡Las abejas\ntambién atacan!
 385EC0|Afinidad \tc1△\tc0\nCon la \tc1habilidad combinada\tc0\nel ataque \tc1apenas ha subido\tc0.
 385F20|Afinidad \tc1△\tc0\nCon la técnica combinada\nel ataque \tc1apenas ha subido\tc0.
-385F78|Afinidad \tc1○\tc0\n¡\tc1Habilidad combinada\tc0 lograda!
-385FB4|Afinidad \tc1○\tc0\n¡Técnica combinada lograda!
-385FE4|Afinidad \tc1◎\tc0\n¡\tc1Potente \tc0\tc1habilidad combinada\tc0!
-38602C|Afinidad \tc1◎\tc0\n¡\tc1Potente \tc0técnica combinada!
+385F78|Afinidad \tc1○\tc0\n¡\tc1Hab. combinada\tc0!
+385FB4|Afinidad \tc1○\tc0\n¡Técnica combinada!
+385FE4|Afinidad \tc1◎\tc0\n¡\tc1Potente combinada\tc0!
+38602C|Afinidad \tc1◎\tc0\n¡\tc1Potente combinada\tc0!

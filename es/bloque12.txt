@@ -115,7 +115,7 @@
 39184C|es muy\neficaz usarlo
 39186C|Contra jugadores que usan\nmuchos efectos
 3918A4|puedes sellar los\nefectos del rival
-3918D4|Al activar\n*c1Sello de efectos*c0
+3918D4|Al activar\n*c1Bloqueo de efectos*c0
 3918F8|¡Ahí se ve la\nmaña de *n*k1!
 39191C|Ir a por todas y muchas\notras cosas
 391960|Personalizar *c2Rompe empate*c0\npara acorralar más
@@ -123,7 +123,7 @@
 3919C4|Al activarlo, sellas\nla especial y luego
 3919EC|Va bien cuando empatan\nlas habilidades
 391A1C|Igual que *c2Rompe empate*c0\n(Tijera)
-391A4C|*c1Sello de habilidad especial*c0 impide\nusar la habilidad especial al rival
+391A4C|*c1Bloqueo de habilidad especial*c0 impide\nusar la habilidad especial al rival
 391A90|La ocasión de activarlo llega\npronto, es fácil de usar
 391AC4|Si un pequeño se enfrenta\na un grande,
 391AF0|ponlo en el primer bicho:\nse activará a menudo

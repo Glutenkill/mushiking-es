@@ -106,7 +106,7 @@
 3C1208|A-Akira...\n¿Por qué... por qué...?
 3C1234|*s1¡Ese modo de pulsar...*s0\n¡Es imposible!
 3C1260|*s1¡¿Elegir victoria especial?!\n*s1¡Es imposible...!
-3C1294|*s1¡Co*s3 *s1n sello de habilidad\nanulando mi habilidad, contra mí...!
+3C1294|*s1¡Co*s3 *s1n bloqueo de habilidad\nanulando mi habilidad, contra mí...!
 3C12D4|*s1Ah... ah...
 3C12EC|¡T-Takuma ha perdido!
 3C130C|¡¿Por qué?!\n¡¿Qué ha pasado?!
@@ -123,7 +123,7 @@
 3C1478|¡Se activa el rompe empate\ndel jugador Akira!
 3C14A8|¡Jugador Akira! ¡Jugador Akira!\n¡Había pulsado la victoria especial!
 3C14F0|Q-qué...
-3C1508|*y¡Increíble! ¡Increíble! ¡Increíble!\n¡Y con el sello de habilidad!
+3C1508|*y¡Increíble! ¡Increíble! ¡Increíble!\n¡Y con el bloqueo de habilidad!
 3C153C|....Je
 3C154C|*y¡Empate!
 3C1560|Esto...

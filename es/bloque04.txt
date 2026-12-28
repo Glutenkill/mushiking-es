@@ -77,7 +77,7 @@
 380860|¡Hasta +15 de potencia,\nsegún la astucia del bicho!\nDificultad: ☆☆★
 3808F8|¡Hasta +20 de potencia,\nsegún la astucia del bicho!\nDificultad: ☆☆☆
 38096C|Con magia, impide que el rival\nuse su habilidad especial.
-3809A0|El nombre oficial de la carta es\n«Magia sello de habilidad especial»
+3809A0|El nombre oficial de la carta es\n«Magia bloqueo de habilidad especial»
 3809D8|Antes de quedarte sin vida, la magia\nsube el ataque de tus técnicas.
 380A24|El nombre oficial de la carta es\n«Magia última fuerza»
 380A58|Esquiva, atrapa de lado\ncon las pinzas, sacude y aprieta.

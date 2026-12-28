@@ -44,7 +44,7 @@
 3BE2E8|¡Noooo!
 3BE2F4|¡Kyaa!\n¡Takuma!
 3BE320|¡La vida del bicho del maestro\nTakuma está en zona roja!
-3BE374|¡Sello de habilidad especial!\n¡Rompe empate!
+3BE374|¡Bloqueo de habilidad especial!\n¡Rompe empate!
 3BE390|...Ugh
 3BE3A4|¡Atención! ¡Akira activa\nsu técnica especial!
 3BE3E4|¡Qué\nduelo tan apasionante!

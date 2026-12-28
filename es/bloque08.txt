@@ -2,18 +2,18 @@
 386090|¿¡Qué tal!?\n¡Mi \tc1habilidad final\tc0!
 3860B8|Aaah...\nAsí que es la \tc1definitiva\tc0...
 3860F8|¡\tc1Superhabilidad\tc0!\n¡Qué pasada!
-386124|¡Te han dado la \tc1superhabilidad\tc0!\n¡Duele!
+386124|¡Te han dado la\n\tc1superhabilidad\tc0! ¡Duele!
 38615C|\tc1¡Falta técnica!\n\tc0¡El ataque\n\tc1no ha subido\tc0!
-3861A4|¡Me han dado! ¡Duele!
-3861B8|¡El abejorro \tc1baja el ataque\tc0!
-3861E4|¡\tc1Última fuerza\tc0 activada!
-386200|¡Las abejas \tc1sellan la habilidad\tc0!
-386228|¡\tc1Bonus de empate\tc0 activado!
-38624C|¡\tc1Fuerza del amor\tc0 activada!
-386268|¡Las mariposas\nte han \tc1curado las heridas\tc0!
-38629C|¡La mariposa azul te \tc1mete prisa\tc0!
-3862C8|¡Las mariposas te \tc1meten prisa\tc0!
-3862F4|¡\tc1Aviso de habilidad especial\tc0\nclavado!
+3861A4|¡Me han dado!\n¡Duele!
+3861B8|¡El abejorro\n\tc1baja el ataque\tc0!
+3861E4|¡\tc1Última fuerza\tc0\nactivada!
+386200|¡Las abejas \tc1bloquean\tc0\nla habilidad!
+386228|¡\tc1Bonus de empate\tc0\nactivado!
+38624C|¡\tc1Fuerza del amor\tc0\nactivada!
+386268|¡Las mariposas te\n\tc1curan las heridas\tc0!
+38629C|¡La mariposa azul\nte \tc1mete prisa\tc0!
+3862C8|¡Las mariposas te\n\tc1meten prisa\tc0!
+3862F4|¡\tc1Aviso de habilidad\tc0\nclavado!
 38631C|Tu pareja se ha\ndesmayado
 386340|^eSolo y desanimado
 386360|^dContento y a tope

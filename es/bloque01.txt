@@ -162,13 +162,13 @@
 37B014|Parece que tira\nbastante al ataque.
 37B048|Muchas veces usa\nuna estrategia defensiva.
 37B078|Muchas veces ataca\ncon una estrategia ofensiva.
-37B0AC|Parece que ataca\ncon un patrón muy simple.
-37B0E4|Más que una estrategia...\nencadena habilidades sin parar.
+37B0AC|Ataca con un patrón\nmuy simple.
+37B0E4|Sin estrategia,\nsuelta habilidades.
 37B264|*c1Afinidad
 37B28C|¡La cetonia ha ido!
 37B2AC|　　　　　　　　　　　　　　　　　gana.
 37B2E8|<vacio>
-37B2F8|Llamas a 10 mariquitas.\n¡*c1Bonus de empate*c0!
+37B2F8|Acuden 10 mariquitas\n¡*c1Bonus de empate*c0!
 37B338|¡*c1Hab. especial*c0!
 37B350|¡*c1Superhabilidad*c0!
 37B374|¡*c1Hab. final*c0!
@@ -176,63 +176,63 @@
 37B3A8|¡*c1Hab. combinada*c0!
 37B3C0|Llamas a tu pareja.\n¡*c1Relevo logrado*c0!
 37B3EC|Llamas a las abejas.\n¡*c1Última fuerza*c0!
-37B418|Llamas a las abejas.\n¡*c1Sello de habilidad especial*c0!
-37B448|Llamas a las mariposas.\n¡*c1Cura*c0!
-37B478|Llamas a las mariposas.\n¡*c1Cura de contraataque*c0!
-37B4B0|Llamas a la mariposa azul.\n¡*c1Meter prisa*c0!
+37B418|Llamas a las abejas.\n¡*c1Bloqueo especial*c0!
+37B448|Llamas mariposas.\n¡*c1Cura*c0!
+37B478|Llamas mariposas.\n¡*c1Cura contraataque*c0!
+37B4B0|Llamas mariposa azul\n¡*c1Meter prisa*c0!
 37B4E4|Ji, ji, ji...\n¡Has picado!
-37B500|¡Bien, cetonia!\n¡*c1Aviso de habilidad*c0 logrado!
-37B530|Llamas al abejorro.\n¡Y además *c1baja el ataque*c0!
+37B500|¡Bien, cetonia!\n¡*c1Aviso*c0 logrado!
+37B530|Llamas al abejorro.\n¡Y *c1baja el ataque*c0!
 37B568|Llamas al abejorro.\n¡*c1Baja el ataque*c0!
-37B59C|Sin hembra, del disgusto\nbaja el ataque. ¡*c1Amor*c0!
-37B5D8|La hembra anima y sube el ataque.\n¡*c1Fuerza del amor*c0!
-37B60C|Llamas a 9 mariquitas.\n¡*c1Bonus de empate*c0!
-37B648|Llamas a 8 mariquitas.\n¡*c1Bonus de empate*c0!
-37B684|Llamas a 7 mariquitas.\n¡*c1Bonus de empate*c0!
-37B6C0|Llamas a 6 mariquitas.\n¡*c1Bonus de empate*c0!
-37B6FC|Llamas a 5 mariquitas.\n¡*c1Bonus de empate*c0!
-37B738|Llamas a 4 mariquitas.\n¡*c1Bonus de empate*c0!
-37B774|Llamas a 3 mariquitas.\n¡*c1Bonus de empate*c0!
-37B7B0|Llamas a 2 mariquitas.\n¡*c1Bonus de empate*c0!
-37B7EC|Llamas a una mariquita.\n¡*c1Bonus de empate*c0!
-37B824|Llamas a la mantis.\n¡*c1Sello de efectos*c0!
-37B858|Llamas a la cuarta luciérnaga.\n*c1Pero se vuelve a casa
-37B88C|Llamas a la tercera luciérnaga.\n¡*c1Sube la defensa*c0!
-37B8BC|Llamas a la segunda luciérnaga.\n¡*c1Sube la defensa*c0!
-37B8EC|Llamas a una luciérnaga.\n¡*c1Sube la defensa*c0!
+37B59C|Sin hembra, baja\nataque. ¡*c1Amor*c0!
+37B5D8|La hembra anima y\n¡*c1Fuerza del amor*c0!
+37B60C|Acuden 9 mariquitas\n¡*c1Bonus de empate*c0!
+37B648|Acuden 8 mariquitas\n¡*c1Bonus de empate*c0!
+37B684|Acuden 7 mariquitas\n¡*c1Bonus de empate*c0!
+37B6C0|Acuden 6 mariquitas\n¡*c1Bonus de empate*c0!
+37B6FC|Acuden 5 mariquitas\n¡*c1Bonus de empate*c0!
+37B738|Acuden 4 mariquitas\n¡*c1Bonus de empate*c0!
+37B774|Acuden 3 mariquitas\n¡*c1Bonus de empate*c0!
+37B7B0|Acuden 2 mariquitas\n¡*c1Bonus de empate*c0!
+37B7EC|Acude una mariquita\n¡*c1Bonus de empate*c0!
+37B824|Llamas a la mantis.\n¡*c1Bloqueo de efectos*c0!
+37B858|Llamas luciérnaga 4.\n*c1Pero se va a casa*c0
+37B88C|Llamas luciérnaga 3.\n¡*c1Sube la defensa*c0!
+37B8BC|Llamas luciérnaga 2.\n¡*c1Sube la defensa*c0!
+37B8EC|Llamas luciérnaga 1.\n¡*c1Sube la defensa*c0!
 37B91C|Llamas a la cetonia.\n¡*c1Rompe el empate*c0!
 37B94C|La mantis lo atrapa
-37B964|¡Vaya!\n¡Me han visto el farol!
-37B984|Llamas a tu pareja, pero...\n¡*c1relevo fallido*c0!
+37B964|¡Vaya!\n¡Me han calado!
+37B984|Pareja llamada...\n¡*c1Relevo fallido*c0!
 37B9B8|¡Ya!
 37B9C4|¡Ya!
 37B9D0|¡Ya!
 37B9DC|¿¡Qué tal!?\n¡Mi *c1habilidad final*c0!
-37BA04|Ha entrado. ¡Perfecto!
+37BA04|¡Impacto!\n¡Perfecto!
 37BA1C|¡*c1Superhabilidad*c0!\n¡Qué pasada!
-37BA48|¡Ha entrado!
-37BA54|*c1¡Falta técnica!*c0\n¡El ataque no ha *c1subido*c0!
-37BA9C|Con la *c1técnica combinada*c0\nel ataque *c1apenas ha subido*c0.
-37BADC|¡*c1Técnica combinada*c0 lograda!
-37BAF8|¡*c1Potente *c0*c1técnica combinada*c0!
-37BB20|Con la *c1habilidad combinada*c0\nel ataque *c1apenas ha subido*c0.
+37BA48|¡Impacto!
+37BA54|*c1¡Falta técnica!*c0\n¡*c1No sube*c0 el ataque!
+37BA9C|Con la *c1combinada*c0\nel ataque *c1sube poco*c0.
+37BADC|¡*c1Técnica combinada*c0\nlograda!
+37BAF8|¡*c1Potente técnica*c0\n*c1combinada*c0!
+37BB20|Con la *c1combinada*c0\nel ataque *c1sube poco*c0.
 37BB64|Afinidad *c1△*c0
-37BB80|¡*c1Habilidad combinada*c0 lograda!
+37BB80|¡*c1Hab. combinada*c0\nlograda!
 37BBA0|Afinidad *c1○*c0
-37BBBC|¡*c1Potente *c0*c1habilidad combinada*c0!
+37BBBC|¡*c1Potente hab.*c0\n*c1combinada*c0!
 37BBE8|Afinidad *c1◎*c0
-37BC04|¡El abejorro *c1baja el ataque*c0!
-37BC30|¡*c1Última fuerza*c0 activada!
-37BC4C|¡Las abejas *c1sellan la habilidad*c0!
-37BC74|¡Las mariposas\nte han *c1curado las heridas*c0!
-37BCA4|¡*c1Bonus de empate*c0 activado!
-37BCC8|¡*c1Fuerza del amor*c0 activada!
-37BD10|¡*c1Aviso de habilidad*c0 clavado!
-37BD38|¡Las mariquitas también atacan!
-37BD58|¡La cetonia también ataca!
-37BD74|¡Las abejas también atacan!
-37BE3C|La mantis lo atrapa.\n¡*c1Sello de efectos*c0!
-37BE6C|¡La mantis lo ha atrapado!
+37BC04|¡El abejorro\n*c1baja el ataque*c0!
+37BC30|¡*c1Última fuerza*c0\nactivada!
+37BC4C|¡Las abejas *c1bloquean*c0\nla habilidad!
+37BC74|¡Las mariposas te\n*c1curan las heridas*c0!
+37BCA4|¡*c1Bonus de empate*c0\nactivado!
+37BCC8|¡*c1Fuerza del amor*c0\nactivada!
+37BD10|¡*c1Aviso de habilidad*c0\nclavado!
+37BD38|¡Las mariquitas\ntambién atacan!
+37BD58|¡La cetonia\ntambién ataca!
+37BD74|¡Las abejas\ntambién atacan!
+37BE3C|La mantis lo atrapa.\n¡*c1Bloqueo de efectos*c0!
+37BE6C|¡La mantis\nlo ha atrapado!
 37BF84|Ciervo sierra jirafa
 37BFA0|Carácter: ofensivo\nSupertécnica: Bloqueo Toro
 37BFCC|El ciervo sierra mayor del mundo.\nBravo y fuerte, a veces le sobran\nsus largas y afiladas pinzas.

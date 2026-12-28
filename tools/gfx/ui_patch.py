@@ -855,7 +855,7 @@ def afin_bg():
             rom.A[i:i+L]=cz+bytes(L-len(cz));i+=1
         del rom.streams[o]
 
-def objtext(o,lay,W,H,text,size,minsz=7,dark=False,al='c'):
+def objtext(o,lay,W,H,text,size,minsz=7,dark=False,al='c',x0=0):
     import collections
     d=rom.stream(o);L=stream_len(rom.orig,o);pat=bytes(rom.orig[o:o+L])
     im=Image.new('P',(W,H));px=im.load()
@@ -868,19 +868,19 @@ def objtext(o,lay,W,H,text,size,minsz=7,dark=False,al='c'):
         for x in range(W):
             r=loc(x,y)
             if r:i,h_=r;px[x,y]=(d[i]>>4) if h_ else d[i]&15
-    c=collections.Counter(px[x,y] for y in range(H) for x in range(W) if px[x,y])
+    c=collections.Counter(px[x,y] for y in range(H) for x in range(x0,W) if px[x,y])
     cols=[k for k,_ in c.most_common()]
     print('objtext',hex(o),c.most_common(5))
     fill=cols[0];out=cols[1] if len(cols)>1 else None
     if dark:fill,out=out,fill
     for att in range(12):
         for y in range(H):
-            for x in range(W):px[x,y]=0
+            for x in range(x0,W):px[x,y]=0
         szz=max(6,size-att)
-        while szz>6 and ImageFont.truetype(FONT_DJC,szz).getlength(text)>W-3:szz-=1
-        rich1(im,(0,0,W,H),[(text,fill)],FONT_DJC,szz,outline=out,cross=False,align=al,box=None) if False else rich1(im,(0,0,W,H),[(text,fill)],FONT_DJC,szz,outline=(out if att<5 else None),cross=False,align=al)
+        while szz>6 and ImageFont.truetype(FONT_DJC,szz).getlength(text)>W-x0-3:szz-=1
+        rich1(im,(x0,0,W,H),[(text,fill)],FONT_DJC,szz,outline=(out if att<5 else None),cross=False,align=al)
         for y in range(H):
-            for x in range(0,W,2):
+            for x in range(x0,W,2):
                 r=loc(x,y)
                 if r:i,_=r;d[i]=px[x,y]|px[x+1,y]<<4
         cz=lzc(bytes(d))
@@ -914,6 +914,37 @@ def nombres_grandes():
         else:continue
         objtext(o,lay,104,16,t,12,al='l')
     print('nombres_grandes')
+
+
+def rawtext(a,text,size=12,al='l'):
+    import collections
+    lay=[(0,32,16,0,0),(8,32,16,32,0),(16,32,16,64,0),(24,8,16,96,0)];W,H=104,16
+    d=bytearray(rom.orig[a:a+832]);im=Image.new('P',(W,H));px=im.load()
+    def loc(x,y):
+        for t,w,h,X,Y in lay:
+            if X<=x<X+w and Y<=y<Y+h:
+                k=((y-Y)//8)*(w//8)+(x-X)//8
+                return (t+k)*32+((y-Y)%8)*4+((x-X)%8)//2,(x-X)&1
+    for y in range(H):
+        for x in range(W):
+            i,h_=loc(x,y);px[x,y]=(d[i]>>4) if h_ else d[i]&15
+    c=collections.Counter(px[x,y] for y in range(H) for x in range(W) if px[x,y])
+    cols=[k for k,_ in c.most_common()];fill=cols[0];out=cols[1] if len(cols)>1 else None
+    for y in range(H):
+        for x in range(W):px[x,y]=0
+    szz=size
+    while szz>6 and ImageFont.truetype(FONT_DJC,szz).getlength(text)>W-3:szz-=1
+    rich1(im,(0,0,W,H),[(text,fill)],FONT_DJC,szz,outline=out,cross=False,align=al)
+    for y in range(H):
+        for x in range(0,W,2):
+            i,_=loc(x,y);d[i]=px[x,y]|px[x+1,y]<<4
+    rom.A[a:a+832]=d
+RAWN=['Sin escanear','Ciervo sierra jirafa','Escarabajo Hércules','Gran ciervo Grandis','Escarabajo del Cáucaso','Escarabajo elefante','Gran ciervo volante','Cinco cuernos','Ciervo máscara','Ciervo volante menor','Ciervo de lomo rojo','Ciervo Miyama','Ciervo volante plano','Ciervo sierra','Ciervo rojo esbelto','Escarabajo rinoceronte','Cinco cuernos tailandés','Kabuto blanco Grant','Kabuto cuerno serrado','Elefante Actaeon','Ciervo gigante Palawan','Kabuto máscara','Ciervo asta Speciosus','Escarabajo Neptuno','Escarabajo Atlas','Kabuto pala Hirtus','Kabuto color óxido','Ciervo brill. Lacordaire','Ciervo cabeza pequeña','Ciervo brill. Tarandus','Ciervo dorado','Ciervo brill. Burmeister','Kabuto Mollenkampi','Kabuto enano','Ciervo Mandibularis','Escarabajo Centauro','Ciervo Maximus','Escarabajo Satán','Ciervo gigante Alcides','Ciervo brill. Imperialis','Hércules Ricky Blue','Elefante Anubis','Ciervo S. Fabricius','Kabuto Grant (ESP.)','Neptuno (ESP.)','Rinoceronte (ESP.)','Kabuto Maru','Rey (rinoceronte)','Escarabajo rinoceronte','Sin carta',None,'Sin cartas Mushi']
+def tabla_cruda():
+    a0=0x1078d3c
+    for k,t in enumerate(RAWN):
+        if t:rawtext(a0+(k-51)*832,t)
+    print('tabla_cruda',len(RAWN))
 
 def hoja(o,items):
     """Parche sobre un flujo LZ visto como hoja de 32 teselas de ancho (1D lineal)."""
@@ -1022,7 +1053,14 @@ def derrota():
     objtext(0x1b23e38,G,24,24,'Vic.',9)
     Z=[(0,32,16,0,0),(8,32,16,32,0),(16,32,16,64,0),(24,32,8,0,16),(28,32,8,32,16),(32,32,8,64,16)]
     objtext(0x1b1e0b8,Z,96,24,'¡Ánimo!',20)
+    V=[(0,64,8,0,0),(8,64,8,0,8),(16,64,8,0,16)]
+    objtext(0x1b1de58,V,64,24,'¡Victoria!',20)
+    objtext(0x9cae04,[(0,32,16,0,0),(8,32,16,32,0),(16,32,16,64,0),(24,16,16,96,0),(28,8,16,112,0)],120,16,'Dr.NEBU Maestros',14,x0=18,al='l')
+    G3=[]
+    for r in range(3):G3+=[(r*11,64,8,0,r*8),(r*11+8,16,8,64,r*8),(r*11+10,8,8,80,r*8)]
+    for o in (0x1b1c1f0,0x1b1c4c0,0x1b1c7a8,0x1b1ca90,0x1b1cd7c,0x1b1d064,0x1b1d338,0x1b1d614,0x1b1d8e8,0x1b1db58):
+        objtext(o,G3,88,24,'¡VICTORIA!',22)
 
-hdr();prompts();hints();registros();mesdia();datos();carteles();mesdia2();pestanas();mazos();popup_mazos();confirma();nombres();epitetos();presentacion();hudtags();pildoras();quiz();lugares();fechamap();cuadrados();lista_bichos();cabeceras();estaciones();tecnicas();confirmas();etiquetas_tipo();carteles_evento();afin_bg();derrota();nombres_grandes();estado();resto_nombres()
+hdr();prompts();hints();registros();mesdia();datos();carteles();mesdia2();pestanas();mazos();popup_mazos();confirma();nombres();epitetos();presentacion();hudtags();pildoras();quiz();lugares();fechamap();cuadrados();lista_bichos();cabeceras();estaciones();tecnicas();confirmas();etiquetas_tipo();carteles_evento();afin_bg();derrota();nombres_grandes();estado();resto_nombres();tabla_cruda()
 rom.flush()
 open(sys.argv[2],'wb').write(rom.A)
