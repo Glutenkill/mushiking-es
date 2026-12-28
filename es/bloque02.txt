@@ -62,7 +62,7 @@
 37D2FC|Ciervo brillante Tarandus
 37D318|Carácter: ofensivo\nSupertécnica: Cien Puños
 37D348|El mayor lucánido de África, de\nbello negro brillante. Muy bravo:\nal enfadarse, tiembla entero.
-37D3BC|Ciervo ogro dorado
+37D3BC|Ciervo dorado
 37D3D4|Carácter: equilibrado\nSupertécnica: Cien Puños
 37D404|Bellísimo lucánido dorado.\nAbre poco las pinzas: es fuerte,\npero no está hecho para pelear.
 37D474|Ciervo brillante Burmeister
