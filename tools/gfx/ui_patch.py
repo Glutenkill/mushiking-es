@@ -367,14 +367,14 @@ def carteles_evento():
     from sign import dec,enc
     v,p,io,oam=load('m9',18430)
     lum=lambda i:sum(colr(p,256+15*16+i))
-    for o,xb,x0,x1 in ((0x1e6ade8,3,5,58),(0x1e6af88,12,13,66)):
+    for o,xb,x0,x1,tx in ((0x1e6ade8,3,5,58,'¡EVENTO!'),(0x1e6af88,12,13,66,'¡EVENTO!'),(0x1e6ab24,3,5,58,'¡NUEVO!'),(0x1e6ac8c,12,13,66,'¡NUEVO!')):
         d=rom.stream(o);im=dec(d);px=im.load()
         bg=[px[xb,y] for y in range(24)]
         c=collections.Counter(px[x,y] for x in range(x0,x1) for y in range(3,18) if px[x,y]!=bg[y])
         outl=min(c,key=lum);fill=max(c,key=lum)
         for y in range(3,18):
             for x in range(x0,x1):px[x,y]=bg[y]
-        rich1(im,(x0,3,x1,18),[('¡EVENTO!',fill)],FONT_DJC,11,outline=outl,cross=False,align='c')
+        rich1(im,(x0,3,x1,18),[(tx,fill)],FONT_DJC,11,outline=outl,cross=False,align='c')
         enc(im,d)
         L=stream_len(rom.orig,o);pat=bytes(rom.orig[o:o+L]);cz=lzc(bytes(d));assert len(cz)<=L,(hex(o),len(cz),L)
         i=0
