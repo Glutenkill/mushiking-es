@@ -10,7 +10,6 @@ Traducción no oficial al castellano (España) de **Kouchuu Ouja Mushiking: Grea
 |---|---|
 | ![Título](capturas/01-titulo.png) | ![Crear mazo](capturas/02-crear-mazo.png) |
 | ![Presentación](capturas/03-presentacion.png) | ![Lista de bichos](capturas/04-lista-bichos.png) |
-| ![Presentación del rival](capturas/05-presentacion-2.png) | |
 
 ## Cómo aplicar el parche
 
