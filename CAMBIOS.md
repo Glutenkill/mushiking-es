@@ -1,5 +1,9 @@
 # Cambios
 
+## Beta 0.8 (v89)
+- «cuarto» sustituido por «despacho» (Mi despacho, Despacho secreto, etc.).
+- Subidos herramientas, glosario, memoria técnica y CSV del guion (carpetas tools/ y docs/).
+
 ## Beta 0.8 (v88)
 - Corrección importante: el paso de inserción de texto fallaba en silencio desde v80; ahora se incluyen todos los textos revisados (frases de combate en dos líneas, etc.).
 - Teclado de nombre: minúsculas a-z (fullwidth) en lugar de las primeras filas de hiragana.

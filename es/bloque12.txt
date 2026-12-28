@@ -337,5 +337,5 @@
 394154|¿Sobre qué\nquieres saber?
 394188|(Si no tienes más preguntas,\n pulsa el *c1botón B*c0)
 3941C8|*n*k1, ¿qué\nquieres saber?
-3941F0|¡Bienvenido a mi cuarto!
+3941F0|¡Bienvenido a mi despacho!
 39420C|*n*k1,\nhola

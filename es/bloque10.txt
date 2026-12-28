@@ -184,7 +184,7 @@
 389110|Siguiente
 389168|Empezar
 3892FC|Láminas
-38934C|Mi cuarto
+38934C|Mi despacho
 389384|¡Sí!
 38938C|Pues empecemos\nya la clase.\n¿Estáis listos?
 389998|Un momento,\npor favor, hani

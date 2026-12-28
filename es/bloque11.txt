@@ -69,7 +69,7 @@
 38D8F8|Antes de empezar
 38D90C|¿Qué juego es?
 38D920|Anterior
-38D930|Cuarto secreto
+38D930|Despacho secreto
 38D940|Mushiking GBA
 38D960|Siguiente
 38D970|Sobre las reglas
