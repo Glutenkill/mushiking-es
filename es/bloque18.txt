@@ -132,7 +132,7 @@
 3A2088|¡No quiero!
 3A2094|Lo dije
 3A20A0|No lo dije
-3A20B0|Es el lab.
+3A20B0|Laboratorio
 3A20E0|Lo sé
 3A20EC|No lo sé
 3A20F8|Aún no

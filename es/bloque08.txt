@@ -50,11 +50,11 @@
 3865E8|\tc2μμμCampeón máximo
 38660C|\tc2μGran jugador
 386628|\tc1Especial
-386634|\tc1Superhab
-386644|\tc1Habilidad final
+386634|\tc1Súper
+386644|\tc1Final
 386654|Especial
-386660|Superhab
-38666C|Habilidad final
+386660|Súper
+38666C|Final
 386698|\nEsperando respuesta.
 3866BC|\nHas conseguido la carta.
 3866E0|\nCarta intercambiada.

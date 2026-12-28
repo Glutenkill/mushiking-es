@@ -435,8 +435,9 @@ EPI=['Rey escarabajo','Guerrero plateado','General del Norte','Patas del terror'
 def epitetos():
     from PIL import Image
     import numpy as np
-    for i,t in enumerate(EPI):
-        for sz in (10,9,8):
+    EPX=['El mayor ciervo sierra','Kabuto gigante legendario','El gran ciervo más fuerte','El kabuto más fuerte de Asia','Tanque de terciopelo','Héroe de Japón','Cuerno milagroso','Ciervo del misterio','Ídolo de todos','El arma de Asia','Cara imponente','Guerrero sigiloso','Samurái de la sierra','Bello caballero']
+    for i,t in [(k-14,x) for k,x in enumerate(EPX)]+list(enumerate(EPI)):
+        for sz in (10,9,8,7):
             im=Image.new('P',(152,16),0)
             rich1(im,(0,0,152,16),[(t,4)],FONT_DJC,sz,outline=1,align='l')
             a=np.array(im)
@@ -1011,6 +1012,8 @@ def resto_nombres():
        0x1905284:'Cuna Giratoria',0x1905424:'Ataque Zarpazo',0x190556c:'Golpe Inverso',0x19056d8:'Voltereta Ígnea',0x1905894:'Trampa Andina',0x1905a24:'Triple Suplex',0x1905bec:'Espejismo',
        0x1905d48:'Super Ataque Zarpazo',0x1905ed0:'Super Golpe Inverso',0x1906074:'Super Triple Suplex',0x1906260:'Super Espejismo'}
     for o,t in D.items():objtext(o,lay,104,16,t,12,al='l')
+    rom.A[0x3850c0:0x3850cc]=b'Milagro\0\0\0\0\0'
+    rom.A[0x3850cc:0x3850dc]=b'Cinco cuernos\0\0\0'
     print('resto_nombres',n)
 
 def derrota():
