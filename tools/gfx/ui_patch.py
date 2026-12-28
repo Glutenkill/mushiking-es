@@ -955,6 +955,64 @@ def estado():
     hoja(0x1b1122c,[(200,24,218,42,'M',11),(240,24,256,42,'D',11)])
     print('estado')
 
+def resto_nombres():
+    import csv,quizdata as Z
+    rows=list(csv.reader(open('/mnt/user-data/outputs/mushiking_guion_jp.csv',encoding='utf-8')))
+    M={r[3]:r[4] for r in rows if len(r)>=5}
+    def es(j):
+        if j in Z.SK:return Z.SK[j]
+        if j in M and M[j]:return M[j].replace('\n',' ')
+        if j.startswith('スーパー') and j[4:] in M:return 'Super '+M[j[4:]]
+        return None
+    LT=pickle.load(open('/tmp/tidx.pkl','rb'))[1]
+    org=rom.orig
+    def dl(o):
+        d=org;n=int.from_bytes(d[o+1:o+4],'little');out=bytearray();p=o+4
+        while len(out)<n:
+            f=d[p];p+=1
+            for i in range(8):
+                if len(out)>=n:break
+                if f&(0x80>>i):
+                    a,b_=d[p],d[p+1];p+=2;l=(a>>4)+3;dd=((a&15)<<8|b_)+1
+                    for _ in range(l):out.append(out[-dd])
+                else:out.append(d[p]);p+=1
+        return bytes(out)
+    def mk(s):return [x for b in s for x in (b&15!=0,b>>4!=0)]
+    C=[o for o,sz,cl in LT if sz==832 and 0x18b8000<=o<0x18c3000]
+    CM={i:mk(dl(C[i])) for i in range(1,48)}
+    lay=[(0,32,16,0,0),(8,32,16,32,0),(16,32,16,64,0),(24,8,16,96,0)]
+    n=0
+    Bs=[(o,cl) for o,sz,cl in LT if sz==832 and 0x1079000<=o<0x107dd00 and bytes(org[o:o+cl])==bytes(rom.A[o:o+cl])]
+    Bm=[mk(dl(o)) for o,_ in Bs]
+    sim=lambda x,y:sum(p==q for p,q in zip(x,y))/len(x)
+    ids=list(range(1,48))
+    # alineación monótona (DP) entre la lista B y los nombres JT 1..47
+    NB,NJ=len(Bs),len(ids)
+    SC=[[sim(Bm[b],CM[ids[j]]) for j in range(NJ)] for b in range(NB)]
+    best=[[0]*(NJ+1) for _ in range(NB+1)];arr=[[None]*(NJ+1) for _ in range(NB+1)]
+    for b in range(1,NB+1):
+        for j in range(1,NJ+1):
+            c=[(best[b-1][j-1]+SC[b-1][j-1],'d'),(best[b-1][j],'u'),(best[b][j-1],'l')]
+            best[b][j],arr[b][j]=max(c)
+    b,j=NB,NJ;asg={}
+    while b>0 and j>0:
+        k=arr[b][j]
+        if k=='d':asg[b-1]=j-1;b-=1;j-=1
+        elif k=='u':b-=1
+        else:j-=1
+    for bi,(o,_) in enumerate(Bs):
+        if bi not in asg:print('B sin asignar',hex(o));continue
+        jt=JT[ids[asg[bi]]]
+        if SC[bi][asg[bi]]<0.5 or jt in ('なし','S・A・S'):print('B dudoso',hex(o),jt,round(SC[bi][asg[bi]],2));continue
+        t=es(jt)
+        if t:objtext(o,lay,104,16,t,12,al='l');n+=1
+    objtext(0x107dddc,lay,104,16,'Sin técnicas',12,al='l')
+    D={0x1904790:'Ciervo Didier',0x190494c:'Ciervo sierra Hasterti',0x1904b30:'Kabuto enano velludo',0x1904cd4:'Ciervo Fistameri',0x1904ecc:'Tres cuernos',0x1905084:'Ciervo pecho abultado',
+       0x1905284:'Cuna Giratoria',0x1905424:'Ataque Zarpazo',0x190556c:'Golpe Inverso',0x19056d8:'Voltereta Ígnea',0x1905894:'Trampa Andina',0x1905a24:'Triple Suplex',0x1905bec:'Espejismo',
+       0x1905d48:'Super Ataque Zarpazo',0x1905ed0:'Super Golpe Inverso',0x1906074:'Super Triple Suplex',0x1906260:'Super Espejismo'}
+    for o,t in D.items():objtext(o,lay,104,16,t,12,al='l')
+    print('resto_nombres',n)
+
 def derrota():
     G=[(0,16,16,0,0),(4,8,16,16,0),(6,16,8,0,16)]
     objtext(0x1b23d78,G,24,24,'Cmb.',9)
@@ -962,6 +1020,6 @@ def derrota():
     Z=[(0,32,16,0,0),(8,32,16,32,0),(16,32,16,64,0),(24,32,8,0,16),(28,32,8,32,16),(32,32,8,64,16)]
     objtext(0x1b1e0b8,Z,96,24,'¡Ánimo!',20)
 
-hdr();prompts();hints();registros();mesdia();datos();carteles();mesdia2();pestanas();mazos();popup_mazos();confirma();nombres();epitetos();presentacion();hudtags();pildoras();quiz();lugares();fechamap();cuadrados();lista_bichos();cabeceras();estaciones();tecnicas();confirmas();etiquetas_tipo();carteles_evento();afin_bg();derrota();nombres_grandes();estado()
+hdr();prompts();hints();registros();mesdia();datos();carteles();mesdia2();pestanas();mazos();popup_mazos();confirma();nombres();epitetos();presentacion();hudtags();pildoras();quiz();lugares();fechamap();cuadrados();lista_bichos();cabeceras();estaciones();tecnicas();confirmas();etiquetas_tipo();carteles_evento();afin_bg();derrota();nombres_grandes();estado();resto_nombres()
 rom.flush()
 open(sys.argv[2],'wb').write(rom.A)
