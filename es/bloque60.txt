@@ -1,0 +1,286 @@
+3838FC|Mayor ciervo volante de horquilla;\nmandíbulas enormes y gran fuerza.\nSe alza al excitarse (punto débil).
+383A7C|Su técnica es tan alta que los\nbichos de técnica baja casi\nno aumentan su poder destructivo.
+384368|Kabuto gigante, rival de Hércules.\nFuerte, pero no busca pelea.\nVive en montañas: odia el calor.
+3AB720|...¿Podrías hacerlo?
+3B3300|Es casa ajena*s2...*s0\nasí que primero*s2...*s0 a llamar
+3BD908|¿Eh?*s3 *s0\nRyota, ¿qué te pasa?
+3BD990|¡¿Eh?!\n(¿Me están*S2...*s0 mirando?)
+3C0FC8|Incluso el jugador Takuma,\nque tanto presumía de fuerza...
+3C483C|¡Y-y justo en\nun torneo así...!
+3C8800|¡Y-y justo en\nun torneo así...!
+3CB57C|¡Y-y justo en\nun torneo así...!
+3CE2F0|¡Y-y justo en\nun torneo así...!
+3D1064|¡Y-y justo en\nun torneo así...!
+3D3DD8|¡Y-y justo en\nun torneo así...!
+3D6B4C|¡Y-y justo en\nun torneo así...!
+3D98C0|¡Y-y justo en\nun torneo así...!
+3DC634|¡Y-y justo en\nun torneo así...!
+3DF3A8|¡Y-y justo en\nun torneo así...!
+3E211C|¡Y-y justo en\nun torneo así...!
+3E4E90|¡Y-y justo en\nun torneo así...!
+40B164|¡Y-y justo en\nun torneo así...!
+40DCAC|¡Y-y justo en\nun torneo así...!
+4115BC|¡Y-y justo en\nun torneo así...!
+414ECC|¡Y-y justo en\nun torneo así...!
+4187DC|¡Y-y justo en\nun torneo así...!
+41C0EC|¡Y-y justo en\nun torneo así...!
+41F9FC|¡Y-y justo en\nun torneo así...!
+42330C|¡Y-y justo en\nun torneo así...!
+426C1C|¡Y-y justo en\nun torneo así...!
+42A52C|¡Y-y justo en\nun torneo así...!
+44ACF8|¡Y-y justo en\nun torneo así...!
+4878B4|¡Y-y justo en\nun torneo así...!
+4893D4|¡Y-y justo en\nun torneo así...!
+48AC9C|¡Y-y justo en\nun torneo así...!
+48C6F4|¡Y-y justo en\nun torneo así...!
+48E4C0|¡Y-y justo en\nun torneo así...!
+490524|¡Y-y justo en\nun torneo así...!
+491D58|¡Y-y justo en\nun torneo así...!
+493A58|¡Y-y justo en\nun torneo así...!
+495398|¡Y-y justo en\nun torneo así...!
+3C9C5C|¡Bien, bien!
+3CC9D0|¡Bien, bien!
+3CF744|¡Bien, bien!
+3D24B8|¡Bien, bien!
+3D522C|¡Bien, bien!
+3D7FA0|¡Bien, bien!
+3DAD14|¡Bien, bien!
+3DDA88|¡Bien, bien!
+3E07FC|¡Bien, bien!
+3E3570|¡Bien, bien!
+3E62E4|¡Bien, bien!
+3ED6FC|Yo... no estoy\nenferma ni nada
+3F08C0|Pues Honey\nse ha desmayado un poco
+3F60B0|(Creo que entiendo\npor qué se lo di)
+3FCD70|«¿Cómo?\n¿Estás de gira?»
+40DBF0|¡Eh... eh!
+411500|¡Eh... eh!
+414E10|¡Eh... eh!
+418720|¡Eh... eh!
+41C030|¡Eh... eh!
+41F940|¡Eh... eh!
+423250|¡Eh... eh!
+426B60|¡Eh... eh!
+42A470|¡Eh... eh!
+4103FC|¡Me tiemblan las piernas!
+413D0C|¡Me tiemblan las piernas!
+41761C|¡Me tiemblan las piernas!
+41AF2C|¡Me tiemblan las piernas!
+41E83C|¡Me tiemblan las piernas!
+42214C|¡Me tiemblan las piernas!
+425A5C|¡Me tiemblan las piernas!
+42936C|¡Me tiemblan las piernas!
+42CC7C|¡Me tiemblan las piernas!
+4318D0|(Y puede que\nsea aún más fuerte...)
+43292C|Du... duele, kuwa...
+4334B0|Quizá ya sea hora\nde zanjar esto de una vez
+436B74|¡Uaaah!\n¡He perdido!
+43A4CC|Está bien*s2...*s0\nEstá bien, señor
+43DB8C|¡A mí no\nme engañas!
+444BA8|Depende de eso, ¿no?
+451F94|Depende de eso, ¿no?
+459F40|Depende de eso, ¿no?
+461EEC|Depende de eso, ¿no?
+469E98|Depende de eso, ¿no?
+471E44|Depende de eso, ¿no?
+479DF0|Depende de eso, ¿no?
+481D9C|Depende de eso, ¿no?
+44AFDC|¡Zas!\nHe... perdido...
+4896B4|¡Zas!\nHe... perdido...
+48E6BC|¡Zas!\nHe... perdido...
+44B494|¡Qué bien me lo\nhe pasado!
+451890|¡Qué bien me lo\nhe pasado!
+45983C|¡Qué bien me lo\nhe pasado!
+4617E8|¡Qué bien me lo\nhe pasado!
+469794|¡Qué bien me lo\nhe pasado!
+471740|¡Qué bien me lo\nhe pasado!
+4796EC|¡Qué bien me lo\nhe pasado!
+481698|¡Qué bien me lo\nhe pasado!
+48811C|¡Qué bien me lo\nhe pasado!
+493EA8|¡Qué bien me lo\nhe pasado!
+495CC0|¡Qué bien me lo\nhe pasado!
+44B704|       ¡Clap!
+489B48|       ¡Clap!
+48ED74|       ¡Clap!
+44BB40|¡No, qué va!
+451B50|¡No, qué va!
+459AFC|¡No, qué va!
+461AA8|¡No, qué va!
+469A54|¡No, qué va!
+471A00|¡No, qué va!
+4799AC|¡No, qué va!
+481958|¡No, qué va!
+484660|No quiero
+485BC4|No quiero
+48467C|Lo recuerdo
+485BE0|Lo recuerdo
+484688|Aceptar
+4846A0|¡Vamos!\n¡A jugar a Mushiking!
+485BEC|¡Vamos!\n¡A jugar a Mushiking!
+4846C8|¡Nos esperan...\nnuestros amigos!
+485C14|¡Nos esperan...\nnuestros amigos!
+4846FC|¡Ja, ja!\n¡Es que no hay remedio!
+485C48|¡Ja, ja!\n¡Es que no hay remedio!
+484724|¡Eso!\n¡Que te precipitas!
+485C70|¡Eso!\n¡Que te precipitas!
+484764|¡Rápido, rápido!
+485CB0|¡Rápido, rápido!
+484774|¡Vamos, vosotros dos!
+485CC0|¡Vamos, vosotros dos!
+484788|¡Aaay!\n¡Esperad un poco!
+485CD4|¡Aaay!\n¡Esperad un poco!
+4847A4|(*s1................\n.........*s3 *s0Bah, da igual)
+485CF0|(*s1................\n.........*s3 *s0Bah, da igual)
+4847F4|(En fin, de principio a fin\nha salido como quería el Dr. Nebu)
+485D40|(En fin, de principio a fin\nha salido como quería el Dr. Nebu)
+484840|(Sonríe)
+485D8C|(Sonríe)
+484850|*n*k2, siempre\ntan repentino...
+48488C|¡Eh, eh, eh! ¡Espera,\n*n*k1!
+485DD8|¡Eh, eh, eh! ¡Espera,\n*n*k1!
+4848C4|¡A donde\nestán los amigos!
+485E10|¡A donde\nestán los amigos!
+4848E0|¡Pues claro!
+485E2C|¡Pues claro!
+4848F0|¿Adónde?
+485E3C|¿Adónde?
+4848FC|Que vamos...
+485E48|Que vamos...
+484910|¡Ryota! ¡Yuko!\n¡Vamos!
+485E5C|¡Ryota! ¡Yuko!\n¡Vamos!
+484934|¡Bien!\n¡No hay tiempo que perder!
+485E80|¡Bien!\n¡No hay tiempo que perder!
+484960|Todos...\n¿nos están esperando?
+485EAC|Todos...\n¿nos están esperando?
+48499C|¡Ah!*s1.......*s3 *s0\n¡Sí!
+485EE8|¡Ah!*s1.......*s3 *s0\n¡Sí!
+4849C8|Son los amigos\ninsustituibles de *n*k1
+485F14|Son los amigos\ninsustituibles de *n*k1
+4849F4|Sí. Todos con quienes\nhas combatido hasta ahora...
+485F40|Sí. Todos con quienes\nhas combatido hasta ahora...
+484A30|Los amigos de\n*n*k1...
+485F7C|Los amigos de\n*n*k1...
+484A54|¿Todos...?
+485FA0|¿Todos...?
+484A64|Seguro que todos esperan\nen la sala de juegos
+485FB0|Seguro que todos esperan\nen la sala de juegos
+484A90|Los duelos de Mushiking\nno han terminado
+485FDC|Los duelos de Mushiking\nno han terminado
+484AB8|Esta carta no es,\nni mucho menos, el final
+486004|Esta carta no es,\nni mucho menos, el final
+484AEC|Pero,\n*n*k1
+486038|Pero,\n*n*k1
+484AFC|   *c2*n recibe\n   la *c1carta GC*c2
+486048|   *c2*n recibe\n   la *c1carta GC*c2
+484B30|Esta es...\nla *c1carta GC*c0
+48607C|Esta es...\nla *c1carta GC*c0
+484B54|Por cierto,\nme faltaba dártela
+4860A0|Por cierto,\nme faltaba dártela
+484B88|¡Quién iba a decir que\nel doctor Black se colaría aquí!
+4860D4|¡Quién iba a decir que\nel doctor Black se colaría aquí!
+484BC0|Vaya...\n¡qué situación!
+48610C|Vaya...\n¡qué situación!
+484BDC|Por fin\nhe podido escapar
+486128|Por fin\nhe podido escapar
+484BF8|*n*k1 y\nel doctor Nebu...
+486144|*n*k1 y\nel doctor Nebu...
+484C1C|El despacho del Dr. Nebu*s2...*s0\n*yestá hecho un desastre
+486168|El despacho del Dr. Nebu*s2...*s0\n*yestá hecho un desastre
+484C5C|*y¡Vaya...
+4861A8|*y¡Vaya...
+484C6C|*y¡Hoaaa!
+4861B8|*y¡Hoaaa!
+484C7C|¡Armar jaleo es\ndivertidísimo, hani!
+4861C8|¡Armar jaleo es\ndivertidísimo, hani!
+484CA0|¡To*s3 *s0dos!\n*y¡Parad, kuwa!
+4861EC|¡To*s3 *s0dos!\n*y¡Parad, kuwa!
+484CC0|Doctor Nebu,\n*y¿dónde estás, mushi?
+48620C|Doctor Nebu,\n*y¿dónde estás, mushi?
+484CDC|¡Doctor Black!\n*y¡Pare, por favor!
+486228|¡Doctor Black!\n*y¡Pare, por favor!
+484D0C|¡Grrr!\n*y¡Dame la *c1carta GC*c0!
+486258|¡Grrr!\n*y¡Dame la *c1carta GC*c0!
+484D38|Vamos*s2...*s0\n¡al ataque, hani!
+486284|Vamos*s2...*s0\n¡al ataque, hani!
+484D58|¡Dejad que Honey\nse una al grupo, hani!
+4862A4|¡Dejad que Honey\nse una al grupo, hani!
+484D84|¡Se llevan\nmuy bien, hani!
+4862D0|¡Se llevan\nmuy bien, hani!
+484DA0|Chicos...\n¡qué cosas...!
+4862EC|Chicos...\n¡qué cosas...!
+484DC4|¡Uaaau!
+486310|¡Uaaau!
+484DD0|¡Toma, kuwa!
+48631C|¡Toma, kuwa!
+484DE0|¡Ea, mushi!
+48632C|¡Ea, mushi!
+484DF0|¡Os ayu-ayudamos, kuwa!
+48633C|¡Os ayu-ayudamos, kuwa!
+484E08|¡El doctor Ne-Nebu\nestá en un lío, mushi!
+486354|¡El doctor Ne-Nebu\nestá en un lío, mushi!
+484E34|¡Dame esa *c1carta GC*c0\na mí!
+486380|¡Dame esa *c1carta GC*c0\na mí!
+484E64|¡Socorro!
+4863B0|¡Socorro!
+484E78|¡Rey Mushi!\n¡Rey Kuwa!
+4863C4|¡Rey Mushi!\n¡Rey Kuwa!
+484E8C|¿Qué estáis\nhaciendo, kuwa?
+4863D8|¿Qué estáis\nhaciendo, kuwa?
+484EAC|¡Se oye un\nruido horrible, mushi!
+4863F8|¡Se oye un\nruido horrible, mushi!
+484F18|¡Doc-doctor Black!\n¡Pare!
+486464|¡Doc-doctor Black!\n¡Pare!
+484F38|*y¡Uaaah!
+486484|*y¡Uaaah!
+484F44|¡Venga, *n!\nA un duelo limpio*s3 *s0*y¡ya!
+486490|¡Venga, *n!\nA un duelo limpio*s3 *s0*y¡ya!
+484F8C|¡Quitarle la *c1carta GC*c0\na otro, qué vergüenza!
+4864D8|¡Quitarle la *c1carta GC*c0\na otro, qué vergüenza!
+484FC0|Si quieres la *c1carta GC*c0,\n¡gana 3 veces en torneo oficial!
+48650C|Si quieres la *c1carta GC*c0,\n¡gana 3 veces en torneo oficial!
+485010|Seguiré sin poder\nconseguirla, es lo mismo
+48655C|Seguiré sin poder\nconseguirla, es lo mismo
+48503C|De cualquier forma,\nla *c1carta GC*c0 a mí...
+486588|De cualquier forma,\nla *c1carta GC*c0 a mí...
+48506C|¿A que sí?
+4865B8|¿A que sí?
+485084|¿Qué dices?\n¡Es exactamente lo mismo!
+4865D0|¿Qué dices?\n¡Es exactamente lo mismo!
+4850B4|Cre-creo que no es igual...
+486600|Cre-creo que no es igual...
+4850D4|¡Da igual cuál!\n*y¡Es lo mismo!
+486620|¡Da igual cuál!\n*y¡Es lo mismo!
+4850F8|¿Que no quieres jugarte\nla *c1carta GC*c0 en un duelo...?
+486644|¿Que no quieres jugarte\nla *c1carta GC*c0 en un duelo...?
+485150|¡¿Tan mal te parece\nbatirte conmigo?!
+48669C|¡¿Tan mal te parece\nbatirte conmigo?!
+485198|¡¿Un duelo conmigo\napostando la *c1carta GC*c0?!
+4866E4|¡¿Un duelo conmigo\napostando la *c1carta GC*c0?!
+4851D4|¿Qué dices,\n*n?
+486720|¿Qué dices,\n*n?
+4851E8|¡Me he enterado de que\n*n*y la consiguió!
+486734|¡Me he enterado de que\n*n*y la consiguió!
+485214|La *c1carta GC*c0 que\nyo no logro conseguir...
+486760|La *c1carta GC*c0 que\nyo no logro conseguir...
+485244|Eso... *y¡no puede ser!
+486790|Eso... *y¡no puede ser!
+48525C|¡No-no puede ser...\ndoctor Black...!
+4867A8|¡No-no puede ser...\ndoctor Black...!
+485294|¡Puf!
+4867E0|¡Puf!
+48529C|¡Lo he oído con\n*ymis propios oídos!
+4867E8|¡Lo he oído con\n*ymis propios oídos!
+4852C8|¡Lo he oído!\n¡Lo he oído!
+486814|¡Lo he oído!\n¡Lo he oído!
+4852F8|En realidad... aquella vez\nyo a propósito te...
+486844|En realidad... aquella vez\nyo a propósito te...
+48532C|¿Eh?\n¿Qué*s2...*s0 hizo usted?
+486878|¿Eh?\n¿Qué*s2...*s0 hizo usted?
+48534C|Tengo que\npedirte perdón por algo
+486898|Tengo que\npedirte perdón por algo
+485374|La verdad es que,\ncon *n*k1...
+4868C0|La verdad es que,\ncon *n*k1...
+485394|Sí, justo de eso\nquería hablar...
+4868E0|Sí, justo de eso\nquería hablar...
+4853B4|Esparcí un montón\nde cartas...
+486900|Esparcí un montón\nde cartas...\n

@@ -1,5 +1,8 @@
 # Cambios
 
+## Beta 0.8 (v90)
+- Traducida la escena final (carta GC, Ryota/Yuko/Honey/doctor Black), frases repetidas de torneos y 3 descripciones de bichos que seguían en japonés (+286 textos).
+
 ## Beta 0.8 (v89)
 - «cuarto» sustituido por «despacho» (Mi despacho, Despacho secreto, etc.).
 - Subidos herramientas, glosario, memoria técnica y CSV del guion (carpetas tools/ y docs/).
