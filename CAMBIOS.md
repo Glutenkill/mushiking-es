@@ -1,5 +1,10 @@
 # Cambios
 
+## Beta 0.8 (v92)
+- Etiquetas pequeñas de campo: traducidas 7 más (segundo bloque de la tabla).
+- Logo del HUD y carta: «Dr.NEBU Masters» (como en la carta).
+- PENDIENTE (avisado por el jugador): animación del poder especial (p. ej. trueno de Devilman) con texto japonés; cartel «victoria total» fijo deformado; cartel «victoria total» tras 3 victorias seguidas; cartel japonés al guardar partida; algunos textos rojos parpadeantes; «Defensa» cortada arriba a la derecha; estados blancos pequeños bajo los círculos (ふつう etc.); contador «2ひき目».
+
 ## Beta 0.8 (v90)
 - Traducida la escena final (carta GC, Ryota/Yuko/Honey/doctor Black), frases repetidas de torneos y 3 descripciones de bichos que seguían en japonés (+286 textos).
 

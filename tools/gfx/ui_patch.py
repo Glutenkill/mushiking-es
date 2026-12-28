@@ -1092,6 +1092,8 @@ def etiquetas_campo():
     a0=0x9E8C14
     T=['Bloqueo','Apoyo','Contra','Especial','Aviso','Presión','Final','Bonus','Cura','Defensa','Empate','Caída']
     for i,t in enumerate(T):rawtiny(a0+i*128,t)
+    T2=['Presión','Bloqueo','Bonus','Cura','Defensa','Empate','Caída']
+    for i,t in enumerate(T2):rawtiny(a0+(12+i)*128,t)
     print('etiquetas_campo')
 
 def hoja(o,items):
@@ -1203,7 +1205,7 @@ def derrota():
     objtext(0x1b1e0b8,Z,96,24,'¡Ánimo!',20)
     V=[(0,64,8,0,0),(8,64,8,0,8),(16,64,8,0,16)]
     objtext(0x1b1de58,V,64,24,'¡Victoria!',20)
-    objtext(0x9cae04,[(0,32,16,0,0),(8,32,16,32,0),(16,32,16,64,0),(24,16,16,96,0),(28,8,16,112,0)],120,16,'Dr.NEBU Maestros',14,x0=18,al='l')
+    objtext(0x9cae04,[(0,32,16,0,0),(8,32,16,32,0),(16,32,16,64,0),(24,16,16,96,0),(28,8,16,112,0)],120,16,'Dr.NEBU Masters',14,x0=18,al='l')
     G3=[]
     for r in range(3):G3+=[(r*11,64,8,0,r*8),(r*11+8,16,8,64,r*8),(r*11+10,8,8,80,r*8)]
     for o in (0x1b1c1f0,0x1b1c4c0,0x1b1c7a8,0x1b1ca90,0x1b1cd7c,0x1b1d064,0x1b1d338,0x1b1d614,0x1b1d8e8,0x1b1db58):
