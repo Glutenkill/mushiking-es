@@ -1,0 +1,328 @@
+3EAA6C|La voz de Hitomi es muy baja\ny no se oye
+3EAAA4|*y¡Uf!*s3 *s0\n¡No huyas por tan poco!
+3EAAD0|¡¡!!
+3EAAD8|Esto... perdone\nPero no se oye bien...
+3EAB20|*s2.....
+3EAB44|*s1Pues... yo.....
+3EAB6C|Entonces, no huyas\ny preséntate bien
+3EABA0|¡No me agarres tan fuerte\ndel cuello!
+3EABDC|¡Eh!
+3EABF4|Pues... esto...\nEs que...
+3EAC14|(Venga\n Preséntate)
+3EAC3C|Pues\nTú eras, si no me equivoco...
+3EAC58|Y otra más
+3EAC68|Y-Yuko...
+3EAC80|Hola, perdón la espera
+3EACA8|(¡Qué remedio!)
+3EACC4|(Es que, es que...)
+3EACE0|(¡No hace falta\n que te cortes tanto!)
+3EAD08|(Si somos\n compañeras de clase...)
+3EAD3C|(¡En el *c2cole*c0 quedamos\n en ir las dos!)
+3EAD74|(¡P-pero Yuko\n me has mentido!)
+3EADA8|(...¡Hitomi!\n ¡Date prisa!)
+3EADD0|Ah... Es verdad\n¿Qué hará?
+3EADF4|¿No es Yuko?
+3EAE0C|Mira\nAllí...
+3EAE28|¿Qué pasa?
+3EAE38|....¿Mm?\n¿Eh?
+3EAE50|Parece que aún no
+3EAE64|Pues\nYuko está...
+3EAE80|¡Ryota!\n¡Puntual!
+3EAEA4|(Pues...\n Tengo que *c1perder*c0 aposta, ¿no?)
+3EAED0|¡N-no hace falta decirlo así!
+3EAEF4|¡Vale, pero esta vez\nno me contendré!
+3EAF2C|¡Con esto\npodré ir otra vez al torneo!
+3EAF54|Uau...\n¡E-es verdad!
+3EAF70|(Hitomi está contenta...\n Entonces bien, ¿no?)
+3EAFAC|¡Uaaa!\n¡He perdido!
+3EAFC8|(Ay, me puse en serio sin querer)
+3EAFF0|¡Aaay!\n¡Y-Yuko, duele!
+3EB01C|¡Bien!\n¡He ganado...!
+3EB03C|(Es difícil, pero...\n probaré)
+3EB064|(¡¿Eh?!\n ¿H-he de perder?)
+3EB088|(Yuko, ¿qué?)
+3EB0B4|...¿Qué tal, Hitomi?\n¿Has entendido?
+3EB0E0|(Otra vez desde\n el principio)
+3EB10C|(Qué remedio...)
+3EB128|(¡V-vaya!\n ¡Ryota también!)
+3EB14C|¿Qué tal?\n¿Lo has entendido?
+3EB164|Pues ahora te enseñaré\ncómo se juega a Mushiking
+3EB1A0|(T-todavía me\n zumba la cabeza)
+3EB1CC|Pues... llámame\n*n
+3EB1FC|¡Ay!
+3EB208|¡Llámame\n*n a secas!
+3EB224|Q-qué vergüenza, Hitomi\nque me llames maestra
+3EB258|Uf, me va a\nsalir un chichón
+3EB278|¡Ay!
+3EB288|¡¿Eh?! ¡¿Q-qué?!\n¡¿Yuko?!
+3EB2A8|¿A... mí?
+3EB2BC|¡¿De verdad?!\n¡Sí, sí! ¡Juguemos juntas!
+3EB2EC|¿Qué favor es?
+3EB304|Yuko\n¿Qué?
+3EB31C|...decía, pero\ntambién había en el *c2parque marino*c0
+3EB358|Por cierto, el Dr. Nebu\ndijo algo así...
+3EB390|¡Hay Mushiking!
+3EB3B0|Vaya, de todo hay
+3EB3D4|¡Uau!
+3EB3E0|Perdona, esto...\nSe oye muy flojito...
+3EB424|Parece que\nhay alguien más...
+3EB450|Con Yuko y...
+3EB468|...¿Mm?\n¿Eh?
+3EB47C|¡Ryota!\n¡Qué puntual!
+3EB540|Buena sensación
+3EB54C|¡Ryota!\n¡No es tan fácil!
+3EB580|¡Hay que ganar mucho\ny volver a ser campeón!
+3EB5B0|Para contarle historias\nde campeones fuertes
+3EB5DC|(Eso seguro que...\n no era de Mushiking)
+3EB614|(...Aoi)
+3EB62C|Habrá que volver a contarle\nhistorias de campeones fuertes
+3EB674|¡Y *n*k2\ntambién vendrá!
+3EB698|Ah... Sí\n¡Eso está bien!
+3EB6B4|Esta vez sin que\nlo diga mi hermano Takuma
+3EB6E0|¡Otro día iremos\na visitar a Aoi!
+3EB714|¡¿Q-qué?!
+3EB724|Decidido
+3EB730|¿Por qué de repente?
+3EB750|*y¡Bien!
+3EB75C|Sí...
+3EB770|Con nuestra edad\ny lleva tanto ingresada
+3EB7B4|Aun así, Aoi\nlo pasará mal, ¿no?
+3EB7EC|Si Aoi se porta bien\nse curará pronto
+3EB824|Quiero...\nCurarme pronto
+3EB84C|D-doctor... ¿Cuándo\npodré salir del hospital?
+3EB884|Bueno, vamos a empezar\ncon el reconocimiento
+3EB8B8|G-gracias por venir hoy
+3EB8D4|N-no... No\nes nada...
+3EB90C|No, no pasa nada\nPues hasta luego
+3EB930|Ah, s-sí, gracias\npor venir hoy
+3EB95C|Pues nosotros\nnos vamos ya
+3EB984|Vaya
+3EB98C|Ah, el médico
+3EB9A4|Aoi, ya es hora\ndel reconocimiento
+3EB9D8|       Clac
+3EBA04|¡Ha sido culpa de esta campeona\npor hablar tan alegremente!
+3EBA3C|Ja... ja, ja, ja\nNo te preocupes por eso
+3EBA74|¡P-perdón por\nechar a perder el ambiente!
+3EBA98|¡Ah! ¡P-perdón!\nNo quería... Es que...
+3EBAD8|*s1Ah...
+3EBAE8|Como no veo a nadie...\n*n, qué suerte...
+3EBB20|Los días en el *c2hospital*c0\nsiempre son iguales...
+3EBB58|Yo no tengo nada
+3EBB6C|Pasan muchas cosas\ny parece muy divertido...
+3EBB9C|No es eso... Es que parecía\ndivertido y pensé...
+3EBBD4|Ah... no...\nNo es eso
+3EBBF8|¿Qué pasa? ¿La campeona\nha dicho algo raro?
+3EBC40|*s1.......
+3EBC54|(Algo...\n Aoi...)
+3EBC7C|¿Eh?\n(¿Q-qué, Yuko?)
+3EBCA0|Y Rey Mushi...
+3EBCD0|Si te vale mi historia\nte la cuento cuanto quieras
+3EBD08|¡Quiero oír esa historia!\n¿Me la cuentas?
+3EBD3C|Hasta ser campeón\nhan pasado muchas cosas
+3EBD74|*n*k1 no se queda\nsin historias que contar
+3EBDA0|Ya... Pero\ny es que...
+3EBDD0|Eso pensaba...
+3EBDEC|Y así quizá soñaría con\nser fuerte yo también
+3EBE24|Así que, al menos, quería oír\nhistorias de gente fuerte
+3EBE58|Quiero mejorar en Mushiking pero\nen el *c2hospital*c0 no puedo...
+3EBEA0|Pero soy muy débil...\nTodos me ganan...
+3EBED8|Y jugar a\nMushiking, que tanto me gusta...
+3EBEFC|Y el otro día, tras mucho tiempo\nme dieron permiso para salir y...
+3EBF40|S-sí
+3EBF50|Ya veo... Aoi lleva\ningresada muchísimo tiempo
+3EBFA0|Yo... ¡quiero\nser fuerte!
+3EBFC4|Ah... esto... eso...\nYo...
+3EBFF0|¿Pero por qué querías\nconocer al campeón?
+3EC028|M-mucho gusto
+3EC03C|J-ja, ja, ja\n¡Mucho gusto!
+3EC058|Uau... ¡De verdad ha venido\nel campeón!
+3EC090|¡Es *n*k2,\n*c1Dr. NEBU Masters*c0!
+3EC0C0|Esta persona es el\n*c1Gran Jugador*c0 de Mushiking y
+3EC0FC|Como prometí,\nla he traído
+3EC118|¿Sí?
+3EC120|Perdón la espera
+3EC134|S-sí\nYo soy Aoi, pero...
+3EC158|Pues... esta es...\nla habitación de Aoi, ¿no?
+3EC190|J-ja, ja
+3EC19C|E-esto...\n¿Quiénes sois?
+3EC1C0|Con permiso
+3EC1E0|Toc, toc
+3EC1EC|Pues según mi hermano Takuma\nes esta habitación
+3EC21C|(G-gracias,\n Yuko)
+3EC240|(Kei, qué bien)
+3EC25C|Ah, gracias
+3EC270|¡Pues\nnosotros iremos en su lugar!
+3EC2A4|Bueno, es verdad,\npero...
+3EC2BC|No pasa nada, ¿no?\nNo estás ocupado
+3EC2E8|¡¿Eh?! ¡¿Yo?!\n¡¿En lugar de Takuma?!
+3EC318|¡Aquí está *n*k2,\ncon la carta *c1Dr. NEBU Masters*c0!
+3EC354|Y es *c1Gran Jugador*c0
+3EC378|Ahora mismo, aquí
+3EC388|Claro, claro... Pero\n¡ya está bien!
+3EC3BC|Y tampoco puedo dejar\na los niños que me esperan
+3EC3EC|Ah, sí\nSentía que os debía...
+3EC410|Has dejado a Kei\nplantada tanto tiempo, ¿no?
+3EC444|Más bien... vosotros dos,\n¿no os divertís en la cita?
+3EC474|¡Uf!*s3 *s0\n¡No es nada!
+3EC498|Por eso, ¿no?...
+3EC4B0|¡Sin mis gafas de verdad\nno veo nada!
+3EC4F0|*s1...*s0Ya está bien
+3EC514|¡Yuko!\n¡Devuélveme las gafas ya!
+3EC544|*y¡Uah!*s3 *s0\n¡Las gafas! ¡Las gafas!
+3EC568|Zas
+3EC570|*y¡U*s3 *s0¡Uah!
+3EC5A0|T-Takuma... ¿Tanto\npiensas en mí...?
+3EC5D4|Y cada vez pensaba\nque te lo debía...
+3EC604|Hasta ahora, como campeón\nsiempre estaba fuera
+3EC648|Si hay una niña enferma que\nquiere ver a Takuma, no me importa
+3EC68C|...decía, pero
+3EC6A0|Si fuera una invitación de\nuna chica normal, ¡ni hablar!
+3EC6E0|Oye, Kei
+3EC6F4|Hermano Takuma, si es por eso\nKei lo entenderá
+3EC744|Y-Yu... Yu...
+3EC764|¿Qué cuchicheáis\nahí?
+3EC784|(Así que...\n Cuento contigo, *n*k1)
+3EC7B0|(Pues sí...)
+3EC7C8|(J-ja, ja...)
+3EC7E0|(No poder tener cita porque\n voy a ver a una chica...)
+3EC81C|(S-sí, pero...\n Es difícil decirlo, ¿no?)
+3EC854|(¡R-Ryota!)
+3EC86C|(Es lo que llaman\n *c1doble reserva*c0)
+3EC8A4|(Puse el día de la visita y el de\n la cita en el mismo día)
+3EC8E8|(V-verás, esto es  entre nosotros)
+3EC90C|¿¿?
+3EC914|Sonrisa
+3EC91C|Mirada
+3EC924|Eh... Ah...\nE-eso es...
+3EC94C|¿Qué clase de\nasunto sin importancia?
+3EC980|Es que tengo un asunto\nsin importancia*s1...*s0 y no puedo ir
+3EC9BC|E-esto...
+3EC9D0|¿Pero?
+3EC9D8|Y entonces me llegó\nesta petición, pero...
+3ECA08|Parece que esa chica quiere\nhablar con el campeón de Mushiking
+3ECA4C|En realidad... yo había prometido\nvisitar a una chica
+3ECA90|Ja, ja\nNo es eso
+3ECAA8|¡No tengo ningún\nproblema de salud!
+3ECAD0|¿Eh...\n¿Al *c2hospital*c0?
+3ECAF4|En realidad, quiero que\n*n*k1 vaya al *c2hospital*c0
+3ECB28|Ryota, no pasa nada,\npero me gustaría que aceptaras
+3ECB64|(¡Q-qué\ndisparate...!)
+3ECB8C|¡Qué falta de respeto!
+3ECBAC|¡Hay que aceptar\nrápido!
+3ECBD4|¡*n*k1!\n¡Si Takuma te lo pide así!
+3ECC00|Ay...\n¡Ryota!
+3ECC28|B-bueno, es verdad\nPrimero hay que hablar
+3ECC60|¡\nA-ah...
+3ECC74|¿De verdad?\n¡Me salvas!
+3ECC90|Solo puedo pedírtelo a ti\n¿Qué dices? ¿Aceptas?
+3ECCD4|¡¿Y-yo\nsustituir a Takuma*s1...*s0?!
+3ECD04|Verás\nNecesito algo de ayuda
+3ECD2C|¿Eh? ¿A mí?
+3ECD3C|Solo tengo que hablar\ncon *n*k1
+3ECD6C|E-eh\nNo es eso
+3ECD88|Takuma\nparece que no
+3ECDA0|¿Pero?
+3ECDAC|Ji, ji, ji, algo así\nPero...
+3ECDD4|¿Una cita*s1...*s0\nen el *c2parque marino*c0?
+3ECE00|...O sea que
+3ECE14|Ja, ja, ja\nYuko
+3ECE2C|¡Ay!\nKei
+3ECE40|Hola
+3ECE74|Eh, parece que todos\ndisfrutáis hoy de Mushiking
+3ECEB8|Murmullo, murmullo
+3ECEC8|Bullicio, bullicio
+3ECED8|Hitomi dice que va mal\nsiendo ella quien pierde
+3ECF20|*y¡Eres una\nfanfarrona, *n*k2!
+3ECF3C|Ja, ja, ja\nLo cruel es...
+3ECF58|*s3 *s0¡Q-qué cruel!
+3ECF78|En realidad, nosotros\nllevábamos rato mirando
+3ECFAC|¿Qué,\nRyota?
+3ECFD0|*s3 *s0¡Yuko! ¡Ryota también\nse ríe de esto!
+3ED008|Ji, ji
+3ED014|Pff, pff
+3ED020|Bueno, sinceramente...\nNo va muy bien
+3ED058|¡Uf!
+3ED060|No\nNo pongas excusas
+3ED078|No...\nYo, bien que...
+3ED09C|*y¡No!
+3ED0B0|Maestro\nTienes que enseñarle bien...
+3ED0E0|*s3 *s0¡Q-qué!
+3ED0F8|*y¡Enseñas mal,\n*n*k2!
+3ED11C|Hitomi no es débil\nSeguro que...
+3ED154|Tranquila, Hitomi\nNo te preocupes
+3ED17C|No gano a nadie\ny nunca...
+3ED1A0|S-sí... Desde que gané\nal maestro la otra vez
+3ED1E4|De verdad, contra *n*k2\nsí que es fuerte
+3ED208|Pero Hitomi...
+3ED224|Un vistazo... ¿eh?
+3ED238|¡¿L-lo habíais visto?!
+3ED250|Es verdad, maestro*s1...*s0\nantes perdió
+3ED288|¡M-me han dado\nmás ganas!
+3ED2B0|*s3 *s0¿D-de verdad?\n¡Maestro!
+3ED2D8|Ha mejorado\nde verdad
+3ED2F4|Eh, el maestro lo aprueba\nHitomi
+3ED320|Maestro *n\n¿Cómo va Hitomi?
+3ED350|Ja, ja, *n*k1\nHola, Hitomi
+3ED378|Eh\nLos dos
+3ED38C|(M-maldición)
+3ED3AC|¿Me llevaré bien\ncon el maestro?
+3ED3DC|¡H-he ganado!
+3ED3F4|¡Uaaa! ¡He perdido!
+3ED40C|Uaaa...\n¡Otra vez he perdido!
+3ED430|¡Bien, he ganado!
+3ED444|Pues...\n¡Voy!
+3ED464|(J-ja, ja...)
+3ED47C|S-sí\n¡Maestro *n!
+3ED494|J-ja, ja,\nya basta de «maestro»...
+3ED4CC|¡Maestro! Hoy también\n¡por favor!
+3ED4F8|¡Ryota!\n¡No es tan fácil!
+3ED534|C-claro, vale
+3ED54C|¿Q-qué...?
+3ED560|Es verdad...
+3ED574|P-perdona\nSin querer...
+3ED5A8|¿Mm?\n(¿Q-qué, Yuko?)
+3ED5D0|Y Rey Kuwa,\nentonces...
+3ED5F0|¡Vale! Te contaré\nmuchas historias
+3ED624|Hola, mucho gusto\nAoi... ¿verdad?
+3ED658|Bueno, es verdad que\nsolo juego a Mushiking, pero...
+3ED690|¡¿Eh?! ¡¿Yo sustituyo\na Takuma?!
+3ED6C8|(J-ja, ja, ja...)
+3ED6E4|(¡Ryota!)
+3ED72C|¿¿?\n¿Al *c2hospital*c0...?
+3ED750|(¡N-no me digas eso!)
+3ED774|¡Ay!
+3ED780|¿Yo... ayudo\na Takuma?
+3ED7AC|¡¿A-a mí?!
+3ED7C8|¡P-pero...!
+3ED7D8|*s3 *s0¡¿A-así era?!
+3ED7F4|*y¡N-no!
+3ED804|Ryota\n¿Qué?
+3ED81C|¡¿Eh?! ¡¿Eh, eh?!\n¡¿Por qué os reís?!
+3ED854|Mmm, pues...\nNo va demasiado bien
+3ED890|¡Hitomi, di algo\ntú también!
+3ED8B4|Ah... esto...\nYo, bien que le enseño...
+3ED8E8|*s3 *s0¡¿Es culpa mía?!
+3ED908|¿Eh?\n¿Será que*s1...*s0 lo habéis visto?
+3ED930|(¡Qué rabia!)
+3ED948|¡Ay!\n¡He perdido!
+3ED978|(J-ja, ja...)
+3ED990|Qué vergüenza, ya basta\nde «maestro»...
+3EDA40|Voy aún
+3EDA4C|Nunca lo vi
+3EDA5C|Iba
+3EDA68|(...Q-quizá pienso demasiado)
+3EDA8C|(Me parece alguien conocido...\n Alguien muy importante...)
+3EDAD4|(...¿Por qué será?\n Esa cara, esa voz...)
+3EDB04|(*c2Johnny Mushiking*c0)
+3EDB24|(He oído\n rumores)
+3EDB48|*c2Johnny Mushiking*c0
+3EDB64|Este es... Este es...\nEl hombre de la leyenda... Johnny
+3EDB98|¡Acordaos de esto!
+3EDBB0|Ugh... Ugh...\nUgh...
+3EDBD0|¿Puedes no acercarte\nal Dr. Nebu durante un tiempo?
+3EDC08|Ugh...
+3EDC14|¡Me daré por\nganador!
+3EDC3C|Doctor Black, lo prometió, ¿no?\nSi eran 10 seguidas perfectas
+3EDC80|U-uuugh...\nOtra vez... ¡Otra vez...!
+3EDCB4|Hasta me quedo sin voz
+3EDCD0|...Ya que estamos

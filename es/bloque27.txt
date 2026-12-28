@@ -1,0 +1,421 @@
+3C4280|Segunda vez
+3C4288|Primera vez
+3C4294|No quiero
+3C42B0|¡Confirmemos\nalgo antes!
+3C42D0|Seguro que sabes quién será\ntu rival en la final...
+3C4310|¡Pero el rival de la final\nes duro!
+3C4334|¡Bien!\n¡Ya ha llegado!
+3C4350|Pero ahora toca la semifinal,\n¡así que hay que concentrarse!
+3C4394|¡Como era de esperar!\n¡*n*k1!
+3C43AC|Ganar también la segunda\nronda con solvencia...
+3C43D4|El rival de la segunda ronda...
+3C43F0|Antes tenemos que\nconfirmar al rival...
+3C442C|¿Qué tal la segunda ronda?
+3C4444|La primera ronda\nsalió bien, pero...
+3C4468|¡Anunciamos los cruces\ndel torneo!
+3C4494|Pues, entonces,\ncon emoción y nervios...
+3C44B4|¡Cuidado con la habilidad especial\ndel rival!
+3C44D8|Hay muchos bichos con\npoca vida, así que...
+3C4508|Y los bichos con fuerza\n100 y 120...
+3C4538|Tienes que tener dos tipos:\ncartas de 100 y de 120
+3C4570|Por eso, en este torneo...
+3C458C|Solo se pueden usar\nlas de 100 y 120
+3C45C0|La fuerza del bicho\nde la carta Mushi
+3C45DC|Eso de «solo nivel ligero»
+3C4600|¿Quieres oír la explicación\nde «solo nivel ligero»?
+3C4630|¡Es solo nivel ligero!
+3C4650|El torneo de hoy...
+3C4664|¿Has confirmado\nlas reglas del torneo?
+3C468C|¡Prepárate bien\ny participa en el torneo!
+3C46BC|La próxima vez que\nhaya un torneo...
+3C46DC|No puedo reprochar mucho,\npero me ha decepcionado
+3C4710|Bueno, *n*k2\ntambién tendrá sus motivos
+3C473C|...Sí
+3C4748|Oye, ¿no vas a ir al torneo\noficial que tanto esperabas?
+3C4784|¡De ahora en adelante, antes de\njugar en otra sala, ve al torneo!
+3C47CC|¡Hay que preparar\nlas monedas de duelo!
+3C47F8|Los torneos de Mushiking\ntampoco son gratis
+3C4824|¡Uf!\n¡Tonto, tonto, tonto!
+3C4860|¡¿Eh?! ¿No tienes ni\nuna moneda de duelo?
+3C4890|Pensaba que perdería...
+3C48B0|¡Pero ya llega la hora\nde las ofertas!
+3C48E0|Sí\n¡Mamá es fortísima!
+3C4904|*s1Mami, qué fuerte eres
+3C4920|*s1Uau...
+3C4930|¿He...\nganado?
+3C4958|¡Uau!\nH-he perdido...
+3C4984|¡Es que yo soy\ndemasiado increíble!
+3C49B0|Así que perder, *n*k2,\nno es vergonzoso
+3C49E4|¡Una!*s3 *s0Que\nsoy riquísimo
+3C4A1C|¡Una!*s3 *s0Que\nsoy guapísimo
+3C4A54|¡Una!*s3 *s0Que\nsoy fuertísimo
+3C4A88|¿Verdad que\nhay motivos de sobra?
+3C4AB4|Bueno, es el\ncurso natural
+3C4AD8|¡Uaaah!\n¡He perdido!
+3C4AF0|Y por supuesto, tampoco\ndescuides los estudios
+3C4B1C|Bueno, no te desanimes\ny sigue entrenando
+3C4B4C|B-bueno, *n tampoco\ndaba la talla aún
+3C4B74|¡Mua, ja, ja, ja!
+3C4B88|¡Catapum!\nPerdí... con el profesor...
+3C4BB8|(Viendo esta escena\n perder tampoco está mal)
+3C4BF4|(Perder da rabia, pero...)
+3C4C18|*s1Je, je...
+3C4C28|Sí*s2 *s0Nao juega muy bien\nal duelo Mushi
+3C4C64|*s1¡Yupi!\n¿Me has visto, Mami?
+3C4C88|Sí\nEnhorabuena, Nao
+3C4CA4|*s1....¿Eh?\n¿He... ganado?
+3C4CCC|¡Ugh...\n¡He perdido!
+3C4CE4|¿A qué carta\nse referirá...?
+3C4D08|Esa carta rara que le gusta\na Kazuaki...
+3C4D34|La *c1carta GP*c0 no es una\ncarta rara, ¿eh?
+3C4D64|¡Así no puedo conseguir\nla carta rara!
+3C4D88|Pero si sigo ganando\nme va a ir mal
+3C4DB0|Uuuh...
+3C4DC0|*c1Dr. NEBU Masters*c0\ntambién es un flojo
+3C4DF0|¡Catapum!\n¡He perdido...!
+3C4E08|La próxima vez esfuérzate\ny gana, ¿vale?
+3C4E34|Perdona,\n*n
+3C4E4C|Si hago favoritismos, sería\ninjusto para los demás
+3C4E74|...En condiciones normales querría\nque esta niña pasara de ronda
+3C4EB4|(Qué chasco)
+3C4EC4|Vaya, vaya\nQué cosas, he ganado yo
+3C4EF8|H-he perdido...\n(Qué chasco)
+3C4F1C|(Lo asombroso es que no\n siento ningún interés)
+3C4F4C|(¿Qué pondrá...?\n *s2.......)
+3C4F80|(*c2¿Cuaderno de Densuke*c0?)
+3C4FA0|Tengo que anotar\nesta hazaña, je, je
+3C4FCC|En el *c2cuaderno de la leyenda*c0\nde Densuke
+3C4FF0|¡Vaya!\n¡No hay tiempo que perder, que sí!
+3C501C|¡Por fin he ganado\nal rival!
+3C503C|*s2He ganado...\nDensuke...
+3C5064|¡Ja! ¡Ja!\n¡Ja, ja, ja, ja!
+3C5080|¡Uaaah!\n¡He perdido!
+3C5094|Ji, ji, ¡bien!\n¡Victoria!
+3C50B0|Uaaaah
+3C50BC|Venga, venga, no te desanimes\nPronto habrá otro torneo
+3C5100|Bueno*s2...\nEs cuestión de experiencia
+3C512C|¡Ni pensaba\nque podría ganar!
+3C515C|¡Kyaa! ¡Kyaa!\n¡He ganado! ¡He ganado!
+3C5184|Uaaah\nHe perdido
+3C519C|¡Ánimo!
+3C51B0|Pues\n*n*k2
+3C51BC|Nao\n¿vamos con mamá de compras?
+3C51E0|Pues... entonces
+3C51F8|Mamá\nha perdido
+3C5210|*s1Mami...\n¿Has perdido?
+3C5234|*s1¿Eh?
+3C5240|Vaya, como imaginaba,\n*n*k2 es fuerte
+3C526C|¡*n*k1\nEnhorabuena!
+3C5298|Así que mejor no pienses que\neste es tu verdadero nivel
+3C52D0|Fiesta todos los días,\nasí que es normal estar cansado
+3C5314|Ahora que lo pienso, ayer\nhubo fiesta hasta tarde
+3C534C|...Ah\nSe me había olvidado
+3C5368|¡Que yo, el rico, pierda!\n...Uuuh
+3C539C|¡I-imposible!\n¡Yo, tan rico...!
+3C53CC|¡*n*k1\n¡Bien hecho!
+3C53E0|¡Je, je, je!\n¡Le he ganado a Yoshinobu!
+3C5408|(¡Buf...!)
+3C541C|(...Quizá sea mejor ir preparándose\n para los exámenes del colegio)
+3C5460|(¿Habría sido mejor\n perder aposta...?)
+3C5490|A partir de ahora también habrá\nque apretar con los exámenes...
+3C54CC|No imaginaba que *n\nfuera tan listo...
+3C54FC|Uuuuuh...
+3C5510|¡Uau,\n*n*k1!
+3C5524|¡Bien!\n¡He ganado yo!
+3C5544|Bueno, *n*k2\nAsí que hasta luego
+3C556C|*s1M-Mami, tonta
+3C5588|¡Ay! ¡Qué hora es!\n¡Se acaban las rebajas!
+3C55C0|*s1M-Mami\nQuiero ver cómo sigue el torneo...
+3C55F0|Venga, Nao\nDemos prisa
+3C5610|Vale, vale\nSe acabó Mushiking
+3C5638|*s1Pues...\n¿He... perdido?
+3C565C|¡Con esto\npasas de ronda!
+3C5678|Uf\n¡He ganado!
+3C568C|(Quería una *c1carta rara*c0...)
+3C56B4|*s2....*s0\nPero a ti no te la doy, ¿eh?
+3C56E4|¡Ay!\n¡Otra *c1carta rara*c0!
+3C5710|¡Mi carta es*s2....*s0*y
+3C5734|¡Ojalá pierdas en el camino\ny saques una carta rara!
+3C5764|¡Ojalá pierdas!\n...No es que lo piense, pero
+3C579C|Vaya\nBueno, yo doy lo que doy, ¿eh?
+3C57C4|*s1....
+3C57D0|¡Hala!\n¡Lo he logrado!
+3C57E8|Gracias\nÁnimo también en el próximo duelo
+3C5810|Aunque sepa que es un halago,\nme alegra
+3C5840|Vaya, vaya, tan joven\ny ya con halagos
+3C5878|No, no es eso\nLa abuela Taeko también era fuerte
+3C58B8|Uf, no hay quien pueda\ncon un niño tan animado
+3C58E8|¡Bien hecho!\n¡*n*k1!
+3C58FC|¡Bien!\n¡He ganado!
+3C5914|E-esto...\nHasta otra
+3C5934|*s2Y la leyenda...
+3C594C|P-pero...\nDensuke también era fuerte
+3C5978|H-he perdido
+3C5988|¡Bien!\n¡Estupendo! *n*k1
+3C59AC|¡Bien! ¡He ganado!
+3C59C4|Total, que me has ganado\n¡así que gana todo el torneo!
+3C5A1C|*y¡Uf!
+3C5A28|Ah, no\nEs que... esto...
+3C5A48|Pero, ¿por qué Ryota\nestá tan contento?
+3C5A80|Como era de esperar,\n*n*k2 es fuerte
+3C5AA0|Uaaaah
+3C5AAC|¡*n*k1\nha ganado!
+3C5ACC|¡Sí!\n¡Mamá se esforzará!
+3C5AF0|Ánimo
+3C5AFC|Pues...
+3C5B18|¿*n*k2, no?\nEn-can-ta-da
+3C5B38|Sííí
+3C5B54|¡Por no organizar una fiesta\nen un día como hoy!
+3C5B94|Así que tienes que dar las gracias\na mis conocidos
+3C5BD4|¡Porque podrás luchar con\nun *c1Gran Jugador*c0!
+3C5C18|Así que en este gran escenario,\nuno tan magnífico como yo...
+3C5C58|Hoy da la casualidad de que no\nhay fiesta de ricos
+3C5C94|*n*k2\nTienes suerte
+3C5CB0|(Hasta aquí me llega el sermón\n del profesor Tokunaga...)
+3C5CF4|El deber del estudiante\nestá en los estudios
+3C5D20|El duelo Mushi está bien,\npero no descuides los estudios
+3C5D5C|Vaya, *n\n¿participabas en el torneo?
+3C5D7C|*s1Pues\nhay que esforzarse
+3C5D9C|*s1......Pues...
+3C5DB4|Mami tardará más\nen ir a las rebajas
+3C5DE4|¿Y si no gano,\nqué pasa?
+3C5E00|Sí, Nao, si ganas\nte dan cosas buenas
+3C5E38|*s1Pues...\n¿Esto es un torneo?
+3C5E5C|Yo siempre soy\nbastante despreocupado, ¿eh?
+3C5E84|¿Ah, sí?
+3C5E94|¡Y-yo siempre\nvoy en serio!
+3C5EB8|Por cierto, en los torneos\ntodos luchan en serio, ¿eh?
+3C5F08|¡P-por favor!
+3C5F20|Luchemos con ganas y\nsin remordimientos
+3C5F54|¡Voy en serio!
+3C5F6C|Abuela, también\n¡es un torneo especial!
+3C5F90|Vaya, vaya\n¿Eres tú mi rival, *n?
+3C5FB4|¡Vamos a empezar\nel duelo, que sí!
+3C5FD8|Venga, venga, venga, venga
+3C5FEC|(¿Qué será...?)
+3C6004|(¿«Gran comienzo»...?)
+3C6020|*y¡Gran comienzo, que sí!
+3C603C|¡La genial leyenda\nde Densuke...!
+3C6064|¡Aquí, victoria rotunda\nsobre el eterno rival!
+3C6094|¡Ya llega, ya llega, ya llega!\n¡Por fin llega, que sí!
+3C60D4|Por eso...\n¡Que es *c1Dr. NEBU Masters*c0!
+3C610C|¡Voy a avergonzar\na Masters!
+3C613C|¡Hoy no me\ncontendré como siempre!
+3C617C|Solo que\nme he adelantado un poco
+3C61A0|Pero para ganar el torneo\ntarde o temprano tocará...
+3C61D4|Así que el rival\nes *n*k2
+3C6204|¡Volved a confirmar la\nparticipación y las reglas!
+3C6238|Primero, aquí...
+3C6250|¡Otra vez aquí en *c2Haneda Land*c0\nempieza un torneo oficial!
+3C6298|¡Hola a todos, hola!
+3C62BC|(Eso de ahora...)
+3C62D0|*y(¡)
+3C62DC|¡Clap, clap, clap, clap!\n¡Clap, clap, clap, clap!
+3C6304|¡Uau, uau, uau, uau!\n¡Uau, uau, uau, uau!
+3C632C|¡Un gran aplauso!
+3C6344|Al jugador *n, ganador\ndel torneo de *c2Haneda Land*c0
+3C6378|¡Por último, recibamos otra vez\nlos ánimos de todos!
+3C63B4|Aunque vamos a cerrar este torneo\ncon el mayor ambiente...
+3C63F0|¡Claro que habrá ambiente!
+3C640C|Dicen que no hagamos ruido, pero\ncon lo que nos sueltan...
+3C644C|¡Eh, eh, Takuma! ¡Pero qué\nhas hecho!
+3C648C|¡El rival de *n\nes este Densuke, que sí!
+3C64B8|¡Eh, eh!\nEso no vale, que sí
+3C64D8|¿E-en serio? ¡Con razón\nTakuma se fijó en él!
+3C6510|¡¿Tiene la\n*c1carta Dr. NEBU Masters*c0?!
+3C654C|Dicen que solo se consigue\nsi te reconoce el Dr. Nebu
+3C6590|¡Tonto!\n¿No lo sabes?
+3C65AC|¡¿Ese *n es\ntan impresionante?!
+3C65D8|¡Que Takuma lo nombre\ncomo su rival!
+3C660C|¡Increíble!\n¡Increíble!
+3C6624|*y¡Declaración de rival!
+3C6644|Dirigida a\n*n*k2...
+3C665C|¡Poderosa declaración de regreso!\nY a la vez...
+3C669C|Takuma, que descansaba desde\nque perdió en el torneo anterior...
+3C66DC|¡Atención, esto es...!
+3C66F0|¡Lucharé contigo\ncon todas mis fuerzas*s2....*s0!
+3C6734|Y creo que en algún lugar de\nHaneda City lucharé contigo
+3C677C|Pensaba que pronto, contigo,\nllegaría un día así
+3C67BC|Has ganado por fin\nuno de los torneos, pero
+3C67EC|M-muchas gracias
+3C6808|¡Primero, enhorabuena!
+3C6834|¡Parece que\nva a hacer un anuncio!
+3C6858|¡Eh! Takuma, que hace nada estaba\ntan cariñoso con la jugadora Kei...
+3C689C|¡Primero, la primera\n*c1carta GP*c0 conseguida!
+3C68D4|¡El jugador *n!
+3C68E4|Reconocido por el Dr. Nebu,\nuno de los pocos
+3C6918|Con el título de\n*c1Dr. NEBU Masters*c0
+3C694C|¡Pero! ¡Aun así!\n¡Aun así, no sé por qué...
+3C6970|Siendo el jugador *n\ncon poco tiempo en Mushiking
+3C699C|¡Fue increíble!
+3C69C4|¡El jugador *n\nsiiiií!
+3C69E0|Tras un duelo intenso,\nla gloria brilló para...
+3C6A1C|¡Aunque haya un respiro,\nno bajemos la tensión!
+3C6A54|¡Bien, pues sigamos\ncon lo siguiente!
+3C6A88|Ja, ja\nNo pasa nada
+3C6A9C|...Ah, sí\nPerdón
+3C6AB8|¿Podemos volver con\nel anuncio de resultados?
+3C6AF8|Pareja de enamorados
+3C6B14|Vaya, vaya, vaya\nNo quiero ser aguafiestas, pero
+3C6B44|(Qué hermano Takuma\n Podría no hacerlo delante de todos)
+3C6B84|N-no pasa nada
+3C6B94|¡Uf! ¡Quitar las gafas de golpe!\n¡Qué cruel! ¿Por qué...?
+3C6BD8|*s1...Sí
+3C6BE8|¡D*s3 *s0¡Devuélveme las gafas!\n¡No veo nada!
+3C6C18|¡Uah!*s3 *s0¡Yuko!
+3C6C34|Beso
+3C6C48|¡Ryota\n¡Perdón!
+3C6C64|*y¡Uah!*s3 *s0\n¡M-mal asunto!
+3C6C88|Kei*s1...
+3C6C98|Takuma*s1...
+3C6CA8|Aquí*s3...*s0está Kei
+3C6CC8|Tengo Mushiking\ny a todos...
+3C6CF8|Aunque pierda de cualquier forma\nno me desanimaré, es imposible
+3C6D3C|Pero... ya estoy bien
+3C6D58|Solo era divertido...\nese sentimiento
+3C6D90|Solo disfrutábamos de Mushiking\nKei, Yuko y yo...
+3C6DD4|Debí recordar antes\nese viejo sentimiento...
+3C6E10|Haber estado abatido hasta ahora\nme parece muy absurdo
+3C6E50|Al ver a *n*k1\ny a Kei
+3C6E64|Jugando a Mushiking\ncon todo su empeño
+3C6E94|T-Takuma...
+3C6EA8|Es gracias a Kei,\na quien tanto quiero
+3C6ED8|Eso me ha hecho\ncaer en la cuenta
+3C6EF8|Y que esa diversión existe\ngracias a todos los que luchan
+3C6F38|Que jugar a Mushiking\nes divertidísimo
+3C6F74|Había olvidado algo\nverdaderamente importante
+3C6F9C|Yo, que me adulaban por todas partes\ny ganaba duelo tras duelo...
+3C6FE0|Pero ya lo entiendo
+3C7000|Por qué Kei se alejó\nde mi lado
+3C703C|Que perdí contra Akira\ny me encerré en mí mismo
+3C7074|...Desde entonces\nlo he pensado mucho
+3C70A8|De verdad\neres un tonto...
+3C70C8|¡Tonto! ¡Tonto!\nPero... pero...
+3C70EC|Kei... te he preocupado\nPero ya estoy bien
+3C7128|¡Takuma! ¡Takuma! ¡Takuma!
+3C7148|¡Vaya, vaya!
+3C7158|¡Kei!
+3C7160|¡Takuma!
+3C7180|T-Takuma...
+3C7194|Sobre todo Kei...
+3C71B4|¡Todos estábamos preocupados!
+3C71D4|¡Q-q-q*s3 *s0\n*y¡Qué «chan» ni qué nada!
+3C720C|Ja, ja, ¿os he preocupado?\nYa estoy bien
+3C7250|¡H-hermano Takuma!
+3C7264|Buen duelo\nKei
+3C727C|Clap, clap, clap, clap
+3C7290|(Takuma...\n Takuma...*s3 *s0Taku...)
+3C72C4|¡Fuiste fuerte,\nKei!
+3C72E0|¡Kei\nestuviste genial!
+3C7300|¡Muy bien!\n¡Kei!
+3C731C|(¿Ha venido...?\n ¿Ha venido Takuma?)
+3C736C|¡Esta vez no ha ganado por poco!\n¡Un gran aplauso a nuestra reina!
+3C73B4|La jugadora Kei siempre logra\nbuenos resultados en los torneos
+3C73F0|Clap, clap, clap
+3C7400|¡Uau, uau!
+3C740C|¡La jugadora Kei!
+3C7420|¡Aquí en *c2Haneda Land*c0, su terreno!\nLlamada «la reina de Haneda Land»
+3C746C|¡Primero, el subcampeón!
+3C7484|¡Amigos, el momento esperado*s2...*s0\nanuncio de resultados!
+3C74BC|¡Venga, venga, venga, venga!
+3C74D0|(Takuma... yo...\n yo...)
+3C74FC|¡Una fuerza increíble...!
+3C7518|Increíble... y eso que acaba\nde empezar con Mushiking...
+3C7550|*y¡Ha ganado!\n¡Increíble! ¡Increíble!
+3C7580|En el torneo oficial\n*n*k1...
+3C759C|¡Bien, bien!\n¡Ha ganado! ¿¡Ha ganado!?
+3C75D4|¡Bien!
+3C75E0|(*s1......Takuma*s0)
+3C7600|(Lucharé las veces que haga falta)
+3C761C|(Hasta que Takuma\n se recupere...)
+3C7648|(....Estoy bien)
+3C7664|*s1(...Takuma\n *s0no está)
+3C768C|Je, je, gracias\nEl duelo fue muy divertido
+3C76B4|Pero *n*k2\ntambién fue fuerte
+3C76D0|Ji, ji
+3C76DC|Así que un *c1Gran Jugador*c0\nno es de adorno
+3C7714|¡Como era de esperar\nde Kei!
+3C7730|¡Uaaa!\nH-he perdido
+3C7748|¡Te mostraré la fuerza de\n«la reina de Haneda Land»!
+3C777C|(¡Un duelo por mí!)
+3C779C|(No un duelo\n por Takuma...)
+3C77C8|(*s2....\n ...No, esto no es así)
+3C77F8|(Takuma*s2...*s0¿me ves por algún lado?)
+3C7824|Pero no te\ncontengas
+3C7844|Pero hoy*s2...*s0\n¡solo hoy no puedo perder!
+3C7880|Como era de esperar de alguien\nreconocido por el Dr. Nebu
+3C78A8|Y eso que acabas de empezar\ny ya llegas a la final oficial
+3C78EC|...Al final\nes *n*k2
+3C7908|¡Aquí\nconfirmas participación y reglas!
+3C7950|¡Uau!\n¡Uau!
+3C7964|¡Empieza aquí, en *c2Haneda Land*c0,\nel torneo oficial de Mushiking!
+3C79A8|¡Señoras y señores!\n¡Gracias por esperar!
+3C79CC|(¡Me esforzaré en ganar\n y animaré a Takuma!)
+3C7A10|(Por eso yo...\n ¡No puedo perder hasta entonces!)
+3C7A48|(¡No!\n ¡Takuma vendrá sin falta!)
+3C7A74|(*s2....)
+3C7A84|(*s2.......*s0\n Takuma... todavía no viene)
+3C7ABC|Seguro que Kei\ntambién lo piensa
+3C7AE0|Antes del duelo*s3 *s0durante*s3 *s0\ny después... ¡a disfrutar!
+3C7B28|Es broma, es broma\n¡Es el torneo oficial de Mushiking!
+3C7B60|¡Q-qué dices!
+3C7B70|¡Si lo hubiera sabido\nno te habría dicho el sitio!
+3C7B94|¡Uf! Si es así, a\n*n*k2...
+3C7BBC|¡Es broma!\n¡Luchemos disfrutando al máximo!
+3C7BF4|*n*k2\nes puro
+3C7C0C|Si te toca contra mí\nen el torneo, contente un poco
+3C7C4C|¡Todo esto es gracias a\nesta Yuko, ¿eh?!
+3C7C74|Bueno, bueno, vosotros dos\nsi podéis participar en este torneo
+3C7CB0|¡Q*s3 *s0¡Qué! ¡Pero Ryota\nen aquel momento...!
+3C7CE4|Ja, ja, es verdad, y la cara\nque puso *n*k1 entonces
+3C7D1C|Despatarrado en el pupitre, ¿verdad?
+3C7D38|Ja, ja, hace nada vosotros dos\neste en el pupitre del cole...
+3C7D74|Qué largo se me ha hecho...
+3C7D94|Por fin...\nha llegado este día
+3C7DB0|¡Uaaa!\n¡He perdido!
+3C7DD0|¡Kyaa! ¡Nooo!\n¡He perdido!
+3C7DF4|P-profesor...\nEs fuerte...
+3C7E18|(¡Qué rabia...! Pero)
+3C7E38|Uf...\nHe perdido...
+3C7E5C|Uf...
+3C7E68|¡Uaaa!\nHe perdido...
+3C7E88|(Abatida)
+3C7E98|¡He perdido!\n(Abatida)
+3C7EB8|¡Aaah!\n¡He perdido!
+3C7ED0|Uaaaah
+3C7EDC|¡Uaaah!\n¡He perdido!
+3C7F0C|Je, je\n¡Perdona, Yoshinobu!
+3C7F30|(¡Buf...!)
+3C7F44|(¿Habría sido mejor\n perder aposta...?)
+3C7F78|¡Bien!\n¡He ganado!
+3C7F94|¡Yeah!\n¡Lo logré!
+3C7FA8|¡Yupi!\n¡He ganado!
+3C7FC4|N-no\nLa abuela Taeko también era fuerte
+3C7FF8|Je, je\n¡He ganado!
+3C8010|E-esto...\nNosotros nos vamos...
+3C803C|P-pero...\nDensuke también era fuerte
+3C8068|¡Bien, he ganado!
+3C8080|¡Bien!
+3C808C|(¡No hace falta hablar de estudios\n aquí, en un sitio así!)
+3C80D4|¡Yo siempre\nluchó en serio!
+3C8100|¡Sí! Abuela Taeko\n¡Hagamos un duelo divertido!
+3C8138|(¿Qué será...?)
+3C8150|Por eso...\n¡Que soy *c1Dr. NEBU Masters*c0!
+3C8184|G-gracias
+3C81A0|¡Bien hecho!
+3C81AC|H-he perdido...
+3C81C4|Y-Yuko
+3C81D8|¡Pero Ryota\nen aquel momento...!
+3C82AC|Seguro que sabes quién es\nel rival de la final...
+3C82E8|¡Es duro!
+3C82F4|Pero\nel rival de la final es...
+3C8310|¡Ya ha llegado!
+3C8328|¡Bien!
+3C8330|¡Hay que\nconcentrarse!
+3C8350|Pero ahora toca\nla semifinal
+3C8388|Ganar también la segunda ronda\ncon solvencia...
+3C83AC|El rival de la segunda ronda...
+3C83CC|Antes tenemos que\nconfirmar al rival...
+3C8404|¿Qué tal la segunda ronda?
+3C841C|La primera ronda\nsalió bien, pero...
+3C843C|¡Anunciamos los cruces\ndel torneo!

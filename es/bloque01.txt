@@ -1,0 +1,253 @@
+3798D0|????
+3798DC|Nahmin
+3798E8|Nishiyama
+3798F8|Akira
+379900|Takuma
+379908|Kumagoro
+379914|Takeru
+37991C|Noboru
+379924|Kei
+37992C|Yoshinobu
+379938|Kimihiro
+379944|Masayoshi
+379950|Catherine
+37995C|Sr. Tokunaga
+37996C|Nao
+379974|Taiyo
+379980|Aoi
+379988|Hitomi
+379990|Kazuaki
+37999C|Yoshito
+3799A4|Taeko
+3799AC|Densuke
+3799B8|Honey
+3799C0|Rey Kuwa
+3799C8|Rey Mushi
+3799D0|Johnny
+3799DC|Doctor Black
+3799EC|Dr. Nebu
+3799F8|Yuko
+379A00|Ryota
+379A18|SP: duelo CPU
+379A34|Tech Arena
+379A44|Marine Park
+379A54|Haneda Land
+379A64|Sakaeya
+379A70|Refugio de Johnny
+379A84|Hospital
+379A90|Casa de Yuko
+379A9C|Casa de Ryota
+379AAC|Ciudad Haneda
+379ABC|Santuario
+379AC4|Colegio
+379ACC|Láminas
+379ADC|Mi casa
+379AE8|Mansión de Black
+379B00|Sótano del lab
+379B10|Cuarto de Nebu
+379B20|Lab. Mushiking
+379BCC|pers.
+379BF8|<vacio>
+379C00|<vacio>
+379C08|<vacio>
+379C10|¡Vamos al oeste de Haneda!
+379C30|¡Vamos al este de Haneda!
+379C50|Ya es de noche, vuelve a casa.
+379C74|¡Esto es Tech Arena!
+379C94|¡En Marine Park también hay duelos!
+379CBC|¡Bienvenidos a Haneda Land!
+379CD8|Esto es Sakaeya.
+379CF0|¡El refugio de Johnny!
+379D0C|Esto es el hospital.
+379D28|Esta es la casa de Yuko.
+379D48|La casa de Ryota, mi mejor amigo.
+379D6C|Haneda, el fin del mundo
+379D8C|Un santuario junto al mar.
+379DAC|Este es el colegio.
+379DC0|¿Habrá lámina de Johnny?
+379DE4|Esta es mi casa.
+379E00|¡La mansión del doctor Black!
+379E1C|Lo del «sótano» suena emocionante.
+379E40|A explorar el cuarto del Dr. Nebu
+379E5C|¡El soñado laboratorio Mushiking!
+379E80|¡Elige adónde ir!
+379E98|Se guardará lo que\nllevas jugado.
+379EC4|Ver las láminas que tienes.
+379EE4|Cambia las *c2cartas Mushiking*c0\nsobrantes por láminas.
+379F24|Dar por terminado el día.
+379F4C|Salir de casa.
+379F68|*n, ¡ya estás en casa!
+379F7C|(No disponible por decisión de los\ncreadores. Lo sentimos)
+379FB4|(Estamos preparando la tienda.\nEspera a que abramos)
+379FF4|Ya tienes todas las *c1láminas*c0.
+37A01C|Es de noche, no puedes salir.
+37A040|¡Hasta luego!
+37A070|Recibes 5 monedas de duelo.
+37A098|Recibes 4 monedas de duelo.
+37A0C0|Recibes 3 monedas de duelo.
+37A0E8|Recibes 2 monedas de duelo.
+37A110|Recibes 1 moneda de duelo.
+37A138|No te caben más\nmonedas de duelo.
+37A164|¡El laboratorio Mushiking\nte ha mandado una lámina!
+37A198|Salir: apaga la consola.\nSeguir: pulsa el botón A o B.
+37A1E0|¿Quieres seguir jugando?
+37A1FC|Partida guardada.
+37A21C|No apagues la consola\nni saques el cartucho.
+37A25C|¿Seguro que quieres guardar?
+37A27C|Guardar
+37A28C|El Dr. Nebu me ha llamado hoy.\n¡Al *c2laboratorio Mushiking*c0!
+37A2DC|Ya puedes usar\nla *c2agenda*c0.
+37A310|¿Luchar contra este jugador?
+37A334|Buscar un rival para luchar.
+37A358|Salir de la sala de juegos.
+37A37C|¡Aquí se puede jugar a Mushiking!
+37A3A0|No puedes luchar: aún no cumples\nlas condiciones del duelo.
+37A3E0|¡Vaya!\n¡No tengo monedas de duelo!
+37A40C|Ahora no hay rivales.
+37A434|Elige un rival.
+37A458|¡A ver si repetimos!\n¡Adiós!
+37A480|Salir del refugio.
+37A49C|¡Ya entrenaremos otro día!\n¡Adiós!
+37A4C0|¿Inscribirte en el torneo oficial?
+37A4E0|Inscribirse en el torneo oficial.
+37A500|Salir sin inscribirse\nen el torneo oficial.
+37A530|Puedes inscribirte\nen el torneo oficial.
+37A55C|No tienes cartas que puedan\nparticipar en el torneo.
+37A58C|Eh, ¿ya te vas?\nQuédate a jugar un poco más.
+37A5C0|¿¡Cómo!?\n¿De verdad no vas al torneo?
+37A5EC|Terminar el duelo contra la CPU.
+37A610|Puedes enfrentarte a personajes\na los que ya hayas vencido.
+37A650|¡Otro duelo pronto!
+37A668|30 julio\n*c1¡Torneo!\n*c2Lugar\n*c0«Sakaeya»\n*c2Límite\n*c0・Kabutos y ciervos
+37A6C0|23 julio\n*c1¡Torneo!\n*c2Lugar\n*c0«Tech Arena»\n*c2Límite\n*c0・Peso libre
+37A720|16 julio\n*c1¡Torneo!\n*c2Lugar\n*c0«Marine Park»\n*c2Límite\n*c0・Peso medio
+37A77C|9 julio\n*c1¡Torneo!\n*c2Lugar\n*c0«Haneda Land»\n*c2Límite\n*c0・Peso ligero
+37A7D4|2 julio\n*c1¡Torneo!\n*c2Lugar\n*c0«Sakaeya»\n*c2Límite\n*c0・Solo ciervos
+37A824|25 junio\n*c1¡Torneo!\n*c2Lugar\n*c0«Tech Arena»\n*c2Límite\n*c0・Peso libre
+37A884|18 junio\n*c1¡Torneo!\n*c2Lugar\n*c0«Marine Park»\n*c2Límite\n*c0・Peso medio
+37A8E0|11 junio\n*c1¡Torneo!\n*c2Lugar\n*c0«Haneda Land»\n*c2Límite\n*c0・Peso ligero
+37A93C|4 junio\n*c1¡Torneo!\n*c2Lugar\n*c0«Sakaeya»\n*c2Límite\n*c0・Solo kabutos
+37A990|A veces\n*c1¡Torneo!\n*c2Lugar\n*c0«Tech Arena»\n*c2Límite\n*c0・Peso libre
+37A9EC|A veces\n*c1¡Torneo!\n*c2Lugar\n*c0«Marine Park»\n*c2Límite\n*c0・Peso medio
+37AA44|A veces\n*c1¡Torneo!\n*c2Lugar\n*c0«Haneda Land»\n*c2Límite\n*c0・Peso ligero
+37AAA0|\n*c1¡Campeón!*c0
+37AAB0|\nCae: final
+37AAC0|\nCae: semis
+37AAD4|\nCae: ronda 2
+37AAE4|\nCae: ronda 1
+37AAF4|\nSin jugar
+37AB04|¡Tranquilidad! Si observas al rival,\nno vas a perder.
+37AB44|Creo que será más o menos así.\n¡Mucho ánimo!
+37AB78|Aunque según la situación\npuede que cambie de patrón...
+37ABB8|Su forma de luchar...
+37ABD0|Al empezar el duelo...
+37ABF0|¡Si aún no hemos luchado\nni una vez, no puedo saberlo!
+37AC38|*c1Ryota*c0\nA ver... este rival...
+37AC6C|Usa un mazo cuyo primer bicho\ntiene habilidad de Papel.
+37ACA0|Usa un mazo cuyo primer bicho\ntiene habilidad de Tijera.
+37ACD4|Usa un mazo cuyo primer bicho\ntiene habilidad de Piedra.
+37AD08|Creo que intentará\nganar a tu habilidad especial.
+37AD30|Elige la primera mano según la\nvida y las ventajas de los bichos.
+37AD78|Parece que abre según lo que\npuede con tu habilidad especial.
+37ADC0|Suele abrir buscando empatar\ncon tu habilidad especial.
+37ADF8|Muchas veces abre\ncon su habilidad especial.
+37AE20|Mmm, a este no soy capaz\nde analizarlo.
+37AE50|Combina ataques muy variados...\nEsto va a ser complicado.
+37AE90|Usa patrones difíciles de prever.\nTen cuidado...
+37AED8|Decide según las ventajas, con una\nestrategia defensiva.
+37AF20|Decide según las ventajas, con una\nestrategia ofensiva.
+37AF68|Mmm, juega a su aire,\nsiguiendo alguna regla fija.
+37AFA8|Equilibra muy bien\nel ataque y la defensa.
+37AFE0|Parece que tira\nbastante a la defensa.
+37B014|Parece que tira\nbastante al ataque.
+37B048|Muchas veces usa\nuna estrategia defensiva.
+37B078|Muchas veces ataca\ncon una estrategia ofensiva.
+37B0AC|Parece que ataca\ncon un patrón muy simple.
+37B0E4|Más que una estrategia...\nencadena habilidades sin parar.
+37B264|*c1Afinidad
+37B28C|¡La cetonia ha ido!
+37B2AC|　　　　　　　　　　　　　　　　　gana.
+37B2E8|<vacio>
+37B2F8|Llamas a 10 mariquitas.\n¡*c1Bonus de empate*c0!
+37B338|¡*c1Hab. especial*c0!
+37B350|¡*c1Superhabilidad*c0!
+37B374|¡*c1Hab. final*c0!
+37B394|¡*c1Hab. doble*c0!
+37B3A8|¡*c1Hab. combinada*c0!
+37B3C0|Llamas a tu pareja.\n¡*c1Relevo logrado*c0!
+37B3EC|Llamas a las abejas.\n¡*c1Última fuerza*c0!
+37B418|Llamas a las abejas.\n¡*c1Sello de habilidad especial*c0!
+37B448|Llamas a las mariposas.\n¡*c1Cura*c0!
+37B478|Llamas a las mariposas.\n¡*c1Cura de contraataque*c0!
+37B4B0|Llamas a la mariposa azul.\n¡*c1Meter prisa*c0!
+37B4E4|Ji, ji, ji...\n¡Has picado!
+37B500|¡Bien, cetonia!\n¡*c1Aviso de habilidad*c0 logrado!
+37B530|Llamas al abejorro.\n¡Y además *c1baja el ataque*c0!
+37B568|Llamas al abejorro.\n¡*c1Baja el ataque*c0!
+37B59C|Sin hembra, del disgusto\nbaja el ataque. ¡*c1Amor*c0!
+37B5D8|La hembra anima y sube el ataque.\n¡*c1Fuerza del amor*c0!
+37B60C|Llamas a 9 mariquitas.\n¡*c1Bonus de empate*c0!
+37B648|Llamas a 8 mariquitas.\n¡*c1Bonus de empate*c0!
+37B684|Llamas a 7 mariquitas.\n¡*c1Bonus de empate*c0!
+37B6C0|Llamas a 6 mariquitas.\n¡*c1Bonus de empate*c0!
+37B6FC|Llamas a 5 mariquitas.\n¡*c1Bonus de empate*c0!
+37B738|Llamas a 4 mariquitas.\n¡*c1Bonus de empate*c0!
+37B774|Llamas a 3 mariquitas.\n¡*c1Bonus de empate*c0!
+37B7B0|Llamas a 2 mariquitas.\n¡*c1Bonus de empate*c0!
+37B7EC|Llamas a una mariquita.\n¡*c1Bonus de empate*c0!
+37B824|Llamas a la mantis.\n¡*c1Sello de efectos*c0!
+37B858|Llamas a la cuarta luciérnaga.\n*c1Pero se vuelve a casa
+37B88C|Llamas a la tercera luciérnaga.\n¡*c1Sube la defensa*c0!
+37B8BC|Llamas a la segunda luciérnaga.\n¡*c1Sube la defensa*c0!
+37B8EC|Llamas a una luciérnaga.\n¡*c1Sube la defensa*c0!
+37B91C|Llamas a la cetonia.\n¡*c1Rompe el empate*c0!
+37B94C|La mantis lo atrapa
+37B964|¡Vaya!\n¡Me han visto el farol!
+37B984|Llamas a tu pareja, pero...\n¡*c1relevo fallido*c0!
+37B9B8|¡Ya!
+37B9C4|¡Ya!
+37B9D0|¡Ya!
+37B9DC|¿¡Qué tal!?\n¡Mi *c1habilidad final*c0!
+37BA04|Ha entrado. ¡Perfecto!
+37BA1C|¡*c1Superhabilidad*c0!\n¡Qué pasada!
+37BA48|¡Ha entrado!
+37BA54|*c1¡Falta técnica!*c0\n¡El ataque no ha *c1subido*c0!
+37BA9C|Con la *c1técnica combinada*c0\nel ataque *c1apenas ha subido*c0.
+37BADC|¡*c1Técnica combinada*c0 lograda!
+37BAF8|¡*c1Potente *c0*c1técnica combinada*c0!
+37BB20|Con la *c1habilidad combinada*c0\nel ataque *c1apenas ha subido*c0.
+37BB64|Afinidad *c1△*c0
+37BB80|¡*c1Habilidad combinada*c0 lograda!
+37BBA0|Afinidad *c1○*c0
+37BBBC|¡*c1Potente *c0*c1habilidad combinada*c0!
+37BBE8|Afinidad *c1◎*c0
+37BC04|¡El abejorro *c1baja el ataque*c0!
+37BC30|¡*c1Última fuerza*c0 activada!
+37BC4C|¡Las abejas *c1sellan la habilidad*c0!
+37BC74|¡Las mariposas\nte han *c1curado las heridas*c0!
+37BCA4|¡*c1Bonus de empate*c0 activado!
+37BCC8|¡*c1Fuerza del amor*c0 activada!
+37BD10|¡*c1Aviso de habilidad*c0 clavado!
+37BD38|¡Las mariquitas también atacan!
+37BD58|¡La cetonia también ataca!
+37BD74|¡Las abejas también atacan!
+37BE3C|La mantis lo atrapa.\n¡*c1Sello de efectos*c0!
+37BE6C|¡La mantis lo ha atrapado!
+37BF84|Ciervo sierra jirafa
+37BFA0|Carácter: ofensivo\nSupertécnica: Bloqueo Toro
+37BFCC|El ciervo sierra mayor del mundo.\nBravo y fuerte, a veces le sobran\nsus largas y afiladas pinzas.
+37C03C|Escarabajo Hércules
+37C054|Carácter: equilibrado\nSupertécnica: Taladro Giratorio
+37C08C|El kabuto más grande y fuerte.\nPinza al rival con dos cuernos.\nAdora la savia de las palmeras.
+37C100|Gran ciervo Grandis
+37C11C|Carácter: defensivo\nSupertécnica: Golpe Demoledor
+37C154|El mayor de los grandes ciervos.\nDestaca por su cuerpo robusto,\npero es muy precavido.
+37C1CC|Escarabajo del Cáucaso
+37C1E4|Carácter: ofensivo\nSupertécnica: Taladro Giratorio
+37C21C|El mayor kabuto de Asia. Peleón\ny fuerte. Como vive en las alturas,\nno aguanta bien el calor.
+37C290|Escarabajo elefante
+37C2A8|Carácter: equilibrado\nSupertécnica: Ataque Dragón
+37C2DC|El kabuto más pesado del mundo.\nCubierto de vello corto.\nEs fuerte, pero muy tranquilo.
+37C348|Gran ciervo volante
+37C358|Carácter: defensivo\nSupertécnica: Ataque Dragón
+37C390|El lucánido típico de Japón y el\nmás popular. Fuerte, precavido y\npacífico. Vive muchos años.

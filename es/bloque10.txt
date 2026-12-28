@@ -1,0 +1,291 @@
+3878D4|¿Qué tal\nasí?
+3878F0|¿Intento leerle\nla jugada?
+387908|¿Pruebo con\neste bicho?
+387924|*c2¡Esto no ha\nhecho más que empezar!*c0
+387948|*c1¿Y si voy\na lo grande?*c0
+387970|Eh...\nEncantada
+387988|¿Qué debería\nsacar...?
+3879A8|Me he liado
+3879BC|Contra Piedra...\nTijera... ¿no?
+3879E4|Voy a cambiar\nel chip...
+387A00|*c2¿Vuelvo a mi\nforma de siempre?*c0
+387A20|*c1¡Tengo que\ndefenderme como sea!*c0
+387A44|*c1Cambio de\nplan...*c0
+387A64|¡Venceré al virus\ny en el duelo!
+387A84|Creo que tengo\nalgo de fiebre...
+387AA0|Hoy me\nencuentro bien
+387ABC|¡Tengo que\nanticiparme!
+387AD4|¡Yo...\nno voy a perder!
+387AF0|*c2Respiro\nhondo...*c0
+387B10|*c1¡Solo defendiendo\nno se gana!*c0
+387B3C|¡Voy a ir\na saco!
+387B5C|¡Allá voy!
+387B68|¡Bien! ¡Esta!
+387B78|¡Jo!\n¿Me ha calado?
+387B94|¡Venga,\notra vez!
+387BAC|*c2¡Vale,\ntranquilo!*c0
+387BCC|*c1¡Venga!\nCambio de plan*c0
+387BEC|Esto es un duelo\nde bichos, ¿no?
+387C08|A ver...
+387C1C|Mmm...
+387C2C|¡Vaya!\n¿Me ha pillado?
+387C4C|Pues entonces\ncon este bicho
+387C64|*c2Voy a pensarlo\nbien*c0
+387C84|*c1Así no voy bien\nCambiaré de plan*c0
+387CB0|¡Estudios y duelos\nson puro coraje!
+387CD0|¡No te\ncontengas!
+387CE8|¡Esto aún\nva para largo!
+387D00|¿Mmm?\n¿Me ha calado?
+387D18|¡Venga!\n¡A tope!
+387D2C|*c2¡Voy a\nrecomponerme!*c0
+387D4C|*c1¡Aquí toca\naguantar!*c0
+387D70|*c1¡Ahora toca\natacar a lo grande!*c0
+387D94|Hi!\n¡Empecemos!
+387DB0|¿Error?
+387DC0|¡Piensa bien\ny a luchar!
+387DDC|¡Mushiking ser\nmuy divertido!
+387DFC|¡El siguiente\nbicho es fuerte!
+387E1C|*c2¡Hoy va\nmuy bien!*c0
+387E3C|*c1¡Yo cambiar\nde plan!*c0
+387E60|¡Allá vamos,\nbichos míos!
+387E80|¡Muy bien!\n¿Qué tal esto?
+387E9C|¡Un bicho grande\nno lo es todo!
+387EBC|¡Huy!\n¿Me ha calado?
+387ED8|¡Uf! ¡Y yo quería\nganar solo con uno!
+387F00|*c2¡¡Mm!!\n¡Sin ponerse nervioso!*c0
+387F24|*c1¡Maldita sea!\n¡No me vencerán!*c0
+387F44|*c1¡Adelante!\n¡Aquí remato!*c0
+387F68|*c1¡Cambio\nde plan!*c0
+387F90|(Je, je)
+387F9C|(Mirada)
+387FA8|...Al revés...
+387FBC|El segundo...
+387FD0|*c2Desde el principio*c0
+387FEC|*c1...Defender*c0
+388000|¡Empieza una\nfiesta divertida!
+388020|Seguro que gana\nel que tiene dinero
+388048|¡Ay! ¡Que mancho\nel traje caro!
+38806C|¡De nada sirve\nprever mis golpes!
+388090|Esta ventaja\nte la regalo
+3880B0|*c2¡Voy a\nrehacer el plan!*c0
+3880D0|*c1¡Ataque monetario!\n¡Toma ya!*c0
+3880F8|*c1Venga, jugaré\ncontigo un rato*c0
+38811C|¡Soy la reina!\n¡No puedo perder!
+388140|Ji, ji.\n¡Atrévete!
+38815C|¡No pienso\nperder jamás!
+388178|¿Huy? ¿Me has\ncalado la mano?
+38819C|¡Mira mi\nverdadera fuerza!
+3881C0|*c2¡No lo haces mal!*c0
+3881DC|*c1¡Uf!\n¡Qué peligro!*c0
+3881FC|*c1¡Serás...!\n¡Allá voy!*c0
+38821C|*c1¡Cambio de plan!*c0
+388238|¡Muy bien!\n¡Allá voy!
+388250|Jo,\ndame un respiro
+38826C|Así no vas\na llegar lejos
+38828C|¡Aquí le\ndoy la vuelta!
+3882A0|Tsk, por eso los\nfuertes son tan...
+3882C4|*c2Otra vez a\nempezar de cero*c0
+3882E8|*c1¡Venga!\n¡Ven a por mí!*c0
+388300|*c1¡Bah! ¡Cambio\nde plan!*c0
+388324|Vamos a ver\nqué sabes hacer
+388344|¿Serás tú capaz\nde ganar?
+38836C|¡Los flojos\nque no jueguen!
+38838C|¿Me estás\ncalando la mano?
+3883A4|¡Me has hecho\nsacar el segundo!
+3883C4|*c2¡Lo bueno\nempieza ahora!*c0
+3883E4|*c1¡Tsk! ¡No es\nque esté huyendo!*c0
+38840C|*c1¡Luego no\nvayas a llorar!*c0
+388428|*c1¡Voy a\ngirar esto!*c0
+388440|Muy güenas
+388450|¿Ma equivocao?
+388464|...Sí, sí,\nasín no lo sé
+388488|¿Asín está bien?
+38849C|¿No ma calao\nla mano?
+3884BC|Ay, no seas\nasín...
+3884D8|*c2Vamos con\ncalma...*c0
+3884F4|*c1Aquí toca\naguantar*c0
+388510|*c1¡Ánimo, vamos...!*c0
+38852C|¡Venga! ¡Que sea\nun buen duelo!
+388548|¡No te preocupes\npor el resultado!
+388568|¡Mi especialidad\nes anticiparme!
+38858C|¡Ahora empieza el\nverdadero duelo!
+3885AC|*c2¡Sí, está\nsiendo un buen duelo!*c0
+3885D0|¿Estás disfrutando\ndel duelo?
+3885F0|*c1¡Voy a ir\nya!*c0
+38860C|El juego de mentes\nya ha empezado
+388630|Johnny...\nyo...
+38864C|Gana el fuerte.\n...Nada más
+388670|Ya sé lo que\nestás pensando
+388690|¡Tsk! No quería\nusarlo, pero...
+3886B0|*c2¿Podré seguir\nasí...?*c0
+3886D4|*c1Va siendo hora...\nAllá voy*c0
+388704|Hola...\nVamos a esforzarnos
+388720|Mmm...\n¿Será por aquí?
+388738|Ahá...\nYa veo...
+38874C|Jo...\n¿Ya me ha calado?
+388768|¿Qué tal con\neste bicho?
+388788|*c2Voy a pensarlo\notra vez*c0
+3887AC|*c1Huy, huy...\nHay que ir con ojo*c0
+3887D4|*c1¡Voy a\ngirar esto!*c0
+3887F4|*c1Cambio de\nplan*c0
+388810|¡Densuke es\nel número uno!
+388830|¡Aaah!\n¡No pienso perder!
+388848|¡Uoooh!\n¡Voy a por todas!
+388864|¿Eh?\n¿Me estás calando?
+38887C|¡Yaaah!\n¡Ven a por mí!
+38889C|*c2¡Toma ya!\n¡Voy con esto!*c0
+3888C4|*c1¡Maldición!\n¡Toca aguantar!*c0
+3888EC|*c1¡¡Toma, toma!!\n¡Allá que voy!*c0
+388914|¿Ganarme a mí?\n¡Ni en sueños!
+388938|*c1¡Especial*c0\ny a rematar!
+388958|¡¡La fuerza\nes la justicia!!
+388978|¡Venga, adelante!\n¡Déjalo K.O.!
+388998|Uf...\nTodo según lo previsto
+3889B8|¡Como me salga la\n*c1especial*c0, gano!
+3889D8|¡Primero irá\nmi especial!
+3889F8|¡Repito\nla misma mano!
+388A18|¡Muy bien, allá voy!
+388A2C|¡Prueba\nmi especial!
+388A50|¡Voy a ganarle\na la mano anterior!
+388A70|¡Voy a ganarle\na la habilidad especial!
+388A90|¡Me la juego\ncon la habilidad especial!
+388AB0|¡Voy a igualar\ntu especial!
+388AD4|¡Otra vez\nla misma mano!
+388AF0|¡Con la habilidad especial\nhabrá empate!
+388B10|¡Voy a ganar a\nla mano anterior!
+388B2C|¡Voy a ganar a\ntu especial!
+388B4C|¡Especial!\n¡Aguanta esta!
+388B68|¡Primero piedra!\n¡Piedra, papel...!
+388B8C|¡Otra vez\nla misma mano!
+388BA8|¡Ahora papel!\n¡Piedra, papel...!
+388BC8|Si repito mano,\n¡tú pierdes!
+388BEC|¡Si sacas tu\nespecial, pierdes!
+388C10|¡Es la habilidad especial!\n¡Va a doler!
+388C30|¡Voy a ganar a\ntu especial, bicho!
+388C54|Ahora...\n¡la misma, bicho!
+388C74|¡Si ahora usas la\nespecial, pierdes!
+388C98|¡Voy a ganar a la\nanterior, bicho!
+388CB4|¡Voy a ganar a\ntu especial, bicho!
+388CD8|¡Especial, bicho!\n¡Toma, bicho!
+388CF8|¡Voy a ganar a\ntu *c1especial*c0!
+388D20|Voy a sacar la\nmisma técnica
+388D44|¡Voy a sacar la\n*c1especial*c0!
+388D64|¡Ganaré a la que\nacabas de sacar!
+388D84|Ahora voy a sacar\n*c2«Papel»*c0
+388DAC|Ahora voy a sacar\n*c2«Tijera»*c0
+388DD8|Ahora voy a sacar\n*c2«Piedra»*c0
+388F2C|Piedra, papel...
+389058|Adelante
+389074|Ai
+38907C|Kento
+3890A0|Fondo
+3890AC|Volver
+389104|Cancelar
+389110|Siguiente
+389168|Empezar
+3892FC|Láminas
+38934C|Mi cuarto
+389384|¡Sí!
+38938C|Pues empecemos\nya la clase.\n¿Estáis listos?
+389998|Un momento,\npor favor, hani
+38B024|Vaya...\nYa se ha acabado
+38B044|Ah... esto...\nHa sido buen duelo
+38B070|Buen duelo.\nCada vez eres más fuerte
+38B0A4|Ya...\notro duelo
+38B0B8|¡Bah!\n¡No vuelvas a retarme!
+38B0E8|¿Ya está?\n¿Qué tal otro más?
+38B114|¡Lo he pasado bien!\n¡La próxima, en serio!
+38B13C|Un duelo de ricos...\n¿Lo has visto bien?
+38B168|*s2....*s0Fin
+38B180|¡Te voy a enseñar el orgullo\nde los bichos pequeños!
+38B1AC|¿Por qué no pruebas tú también\ncon bichos pequeños?
+38B1DC|Oh!\n¿Ya se ha acabado?
+38B1FC|Buen duelo,\n*n
+38B214|Gracias... por el duelo
+38B22C|¡Sí!\n¡Ha sido un buen duelo!
+38B250|Je, je.\nHasta otra
+38B26C|Vuelve a enseñarme cosas\nde los duelos, ¿vale?
+38B298|Ji, ji, ji, ji
+38B2AC|¡Bien, gracias!\n¡Repetimos otro día!
+38B2D4|Vuelve a jugar a Mushiking\ncon esta abuelita
+38B300|¡Nos vemos!\n¡Mi eterno rival!
+38B330|¡Lo he pasado bien, hani!\n¡Vuelve a retarme, hani!
+38B368|¡Buen duelo, kuwa!\nQuiero más, kuwa...
+38B398|¡Qué divertido, bicho!\n¡Otra vez, bicho!
+38B3BC|Ha sido un buen duelo\n¿Echamos otro?
+38B3E8|Ji, ji.\nOtro día repetimos
+38B400|¿Vas a retar al Rey Mushi?\n¡Qué bien, bicho!
+38B42C|Hi! Soy Catherine.\n¡Encantada!
+38B454|¡Sí!\n¡No voy a perder!
+38B470|¡Me chifla\nMushiking!
+38B490|Vaya...\n¿Te vale con una señora?
+38B4B4|En el torneo perdí...\n¡pero ya no!
+38B4E0|¡Tenía ganas de este\nduelo! ¡Allá va!
+38B50C|Yo no\nvoy a perder
+38B524|¡Ya no pierdo ni de broma!\n¡Ven a por mí!
+38B550|¡Muy bien!\n¿Vamos a saco?
+38B574|Vaya, ¿quieres retarme?\n*n*k2, ¡allá voy!
+38B59C|Bah.\n¡Verás un duelo de ricos!
+38B5C4|*s2....*s0Duelo
+38B5DC|¡Te voy a enseñar el orgullo\nde los bichos pequeños!
+38B608|¡A partir de ahora\nno me contengo, nyon!
+38B62C|¿Vas a luchar\ncontra el maestro?
+38B650|¿Eh...?\nBicho... ¿duelo?
+38B670|¿Y si me lo tomo\nya en serio?
+38B690|El virus ya no me\nafecta para nada
+38B6BC|Esto...\nUn placer, maestro
+38B6E8|Ji, ji, ji.\nQue salga una carta rara
+38B70C|¡Ya no soy\nel mismo de antes!
+38B738|Vaya,\n¿te vale conmigo?
+38B758|¡Muy bien!\n¡Te voy a dar caña!
+38B784|¡Eeeh!
+38B790|¡Encantada, hani!
+38B7A8|¿Vas a retar al Rey Kuwa?\n¡No perderé, kuwa!
+38B7D4|¿Ya dominas los duelos, bicho?\n¡Verás al Rey Mushi en serio!
+38B818|¿Retarme a mí?\n¡Qué descaro!
+38B83C|¡Muy bien!\n¡Yo seré tu rival!
+38B91C|La fuerza de mis bichos\nes la mayor del mundo
+38B94C|¡Contempla al nuevo y\nmejorado Densuke!
+38BAC4|¡Ya no soy\nel mismo de antes!
+38BBEA|¿Cómo?\n¡Qué descaro!
+38BD94|Ji, ji, ji, ji.\n¿Te ha salido carta rara?
+38BDBC|Ji, ji, ji.\nQue salga carta rara
+38C5E0|¡Vuelve a jugar\nconmigo otro día!
+38C610|Yo...\n¡no pierdo!
+38C9CC|Te toca Densuke, ¿eh?\nAhora es más fuerte, ¡ojo!
+38CA00|Takuma, el eterno campeón.\n¡No te puedes confiar!
+38CA44|Tu rival es Kumagoro, uno de\nlos fuertes de Haneda
+38CA80|Takeru es algo bruto,\npero sabe luchar
+38CAB8|Ya conoces a la reina de\nHaneda Land, ¿verdad?
+38CAF4|Kimihiro habla poco,\npero es muy duro
+38CB24|Uf... ¿Qué tal?\n¿Te ha servido de práctica?
+38CB58|Masayoshi es de los mejores\ncon bichos pequeños
+38CBC8|Otra vez
+38CBD4|Terminar
+38CBE4|¡Yo me voy a una cita!\n¡Hasta otro día!
+38CC20|Antes del duelo, mira la\n*c1especial*c0 de ambos
+38CC60|Si te cae la *c1habilidad*c0 rival,\n¡sufrirás un gran daño!
+38CCAC|¡La *c1habilidad especial*c0 hace mucho\nmás daño que otros ataques!
+38CCF4|¡Eso es!\n¡Papel es la *c1habilidad especial*c0!
+38CD18|¿Cuál es ahora la *c1habilidad*c0?\n(¡Prueba con la cruceta!)
+38CD60|El botón más grande de los tres\nes su *c1habilidad especial*c0
+38CDAC|Todos los bichos tienen\nuna *c1especial*c0
+38CDE8|Por último, te doy un\ntruco para los duelos
+38CE1C|Pues con esto acaba\nla práctica 
+38CE4C|¿Quieres practicar otra vez\ndesde el principio?
+38CE80|Creo que te vendría bien\nvolver a practicar
+38CEC0|Vaya... has fallado.\n¡Te lo explico otra vez!
+38CF00|Practicando en el juego\nte saldrá bien
+38CF40|¡Para sacar *c2Papel*c0\npulsa *c1derecha*c0 en ⑩!
+38CF78|¡Para sacar *c2Tijera*c0,\n*c1izquierda*c0 en ⑩!
+38CFA8|¡Para sacar *c2Piedra*c0,\n*c1arriba*c0 en ⑩!
+38CFD4|Has fallado varias veces.\nPulsa los botones con calma
+38D018|¡¡Perfecto!! ¡Muy bien!\n¡Ya lo tienes!
+38D058|¡Allá vamos!\n¡Empieza la práctica!
+38D084|Gáname a piedra, papel o tijera\ny logra un *c2pleno*c0
+38D0C8|Yo te diré qué\nvoy a sacar...
+38D100|¿Entendido? ¡Pues\nempieza la práctica!
+38D13C|¡Durante el duelo no se\nusan otros botones!
+38D174|Para sacar *c2Papel*c0\nes *c1derecha*c0 en ⑩
+38D1B0|Para sacar *c2Tijera*c0\npulsa *c1izquierda*c0 en ⑩
+38D1F0|Para sacar *c2Piedra*c0\npulsa *c1arriba*c0 en ⑩

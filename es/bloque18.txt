@@ -1,0 +1,415 @@
+39F740|¡¿Eh?!
+39F74C|Bien, datos puestos.\n¡Esta carta ya es tuya!
+39F78C|Clic, clic, clic, clic...
+39F7A4|Ah, sí
+39F7B0|¿Me dejas esa\ncarta un momento?
+39F7E0|Mmm... ¡Vale!\n¡Decidido!
+39F800|¡Entonces,\n¿qué carta es esta?!
+39F830|¡
+39F834|Qué raro, esta carta no la\ntenía en aquel momento...
+39F87C|¿Eh...? ¡¿Estaba entre las cartas\nque se esparcieron?!
+39F8D4|Es que esto es...
+39F8EC|...¿Eh?\n¿Cómo que la devuelves?
+39F918|Vaya, esto es...\n¡La *c1carta Dr. NEBU Masters*c0!
+39F954|Esto...\nSe la devuelvo
+39F970|¿Eh? ¿Qué pasa?
+39F984|No, qué va...\n...¡Ya está! ¡Dr. Nebu!
+39F9B4|Como nos ayudasteis antes,\n¡llegué a la reunión importante!
+39F9F8|Pero vosotros\nsois especiales
+39FA18|Ja, ja, tranquilos
+39FA2C|¡Qué emoción!
+39FA40|¡Ahora estamos en el cuarto\ndel Dr. Nebu!
+39FA70|R-Ryota... ¿qué te pasa?
+39FA94|...A-ah, uaaah...\n*y¡Increíble!
+39FABC|Vamos, vamos,\npasad y poneos cómodos
+39FAD4|Este es el cuarto\ndonde siempre estoy
+39FAF8|Vaya...
+39FB08|¡Uy, Ryota!\n¡Espérame!
+39FB30|J-ja, ja
+39FB40|Es que esto...
+39FB54|R-Ryota... ¿qué te pasa?
+39FBF8|¡Ryota, *n, os lo\nencargo, Kuwa!
+39FC2C|¡Q-qué injusto,\nsolo tú! ¡Espera, Kuwa!
+39FC6C|¡Voy a comer el «Pastel\ndulce de Sakaeya», bicho!
+39FCA0|Aaaah\nRey Mushi, un momento
+39FCC0|Es que tengo hambre\ny suenan las tripas, Kuwa
+39FCF0|Ese ruido es otro, Kuwa
+39FD08|¿Ha vuelto a llegar alguien?
+39FD20|¿
+39FD24|Gruuuñ
+39FD30|¿B-bicho?
+39FD3C|Gruñ
+39FD44|¡El sensor de la tripa\nha reaccionado, bicho!
+39FD78|A *n, que nunca ha\nestado en este *c2Sakaeya*c0
+39FDAC|Sí, ¡son los superrobots bichos\ndel *c2laboratorio Mushiking*c0!
+39FDEC|¡¿Eeeh?!\n¡¿R-robots?!
+39FE0C|¡Son Rey Mushi y Rey Kuwa!\nAunque no lo parezca, son robots
+39FE40|E-estos de aquí... ¿quiénes son?
+39FE58|  Os guiaremos con gusto
+39FE78|Yo, Rey Kuwa
+39FE8C|Si tenéis tiempo,\ncon este Rey Mushi
+39FEAC|¡Mirad, mirad!\n¡Jugad con nosotros!
+39FED0|Hay un montón\nde juegos divertidos
+39FEF4|A-ah, uaaah
+39FF08|  En la sala de juegos de la azotea\n  ¡Bienvenidos!
+39FF3C|Esta es la azotea de *c2Sakaeya*c0
+39FF58|¡Bienvenidos, bienvenidos!
+39FF70|¡Kuwa, kuwa, kuwa, kuwa!
+39FF84|¡Bicho, bicho, bicho, bicho!
+39FF98|*yBum, bum, bum, bum...
+39FFB4|...¡Uah! ¡Uah!\n¡Uaaaah!
+39FFD8|Te vas a asustar un poco...\nMira detrás de ti
+3A000C|Ja, ja, ja, entonces...
+3A0030|Por cierto, *n*k1,\n¿es tu primera vez aquí?
+3A0060|Esta es la azotea\nde *c2Sakaeya*c0
+3A0098|¡¿Eeeeh?!
+3A00A8|U-uaaah
+3A00BC|...¡Ah! ¡Uah!\n¡Kyaaaah!
+3A014C|Otra vez
+3A015C|Entendido
+3A017C|Elige rival y\nprueba Mushiking
+3A01B4|Bien,\n*n*k2
+3A01C0|¡Jugamos con el modo\n*c1«Eliminatoria»*c0!
+3A0208|Por eso, al jugar a Mushiking,\nelige *c1«Luchar con amigos»*c0
+3A024C|En Ciudad Haneda los duelos\nentre amigos son muy populares
+3A0288|Te explico las reglas\npropias de Ciudad Haneda
+3A02B8|Bueno
+3A02D4|¿Has entendido bien lo que\nte explicó el Dr. Nebu de Mushiking?
+3A0310|Eso mejor te lo cuenta\nel encargado Nishiyama
+3A0338|Luego están las reglas propias\nde Ciudad Haneda
+3A036C|¿Ya no tienes\nmás dudas?
+3A0390|¡Si es explicar Mushiking,\ndéjamelo a mí!
+3A03C4|¡Ah, Dr. Nebu!
+3A03D8|¡Eh!
+3A03E0|Bueno, ya me imaginaba esto\ny le llamé antes
+3A0418|¿Sabes cómo\nse juega a Mushiking?
+3A043C|Por cierto,\n*n*k2...
+3A0454|Amigos... ¿eh?
+3A0468|Dice que el rival no es\nun enemigo, ¡sino un amigo!
+3A0498|Je, je, yo también oí lo mismo\ncuando vine a *c2Sakaeya*c0 la primera vez
+3A04E8|¡Eso es! ¡Quienes luchan\nen Mushiking son todos amigos!
+3A052C|¿Amigos...?
+3A0540|¿Y si ya juegas a Mushiking\ncon tus amigos?
+3A0578|S-sí
+3A0584|Bueno...\n*n*k2
+3A0598|V-vaya...
+3A05A8|Sí, Rey Mushi y Rey Kuwa\nson un poco despistados
+3A05E8|¡¿T-todavía hay más?!
+3A0604|Estampar un helado en la cara\nde una niña... y luego...
+3A0648|Ir a buscar a unos padres\nperdidos y perderse ellos
+3A068C|Mmm, desenchufar la máquina\nde Mushiking...
+3A06CC|¿Qué fue lo que\nhicieron mal Rey Mushi y Rey Kuwa?
+3A0700|Vaya\n¡Así que era eso!
+3A0718|El encargado Nishiyama y el\nDr. Nebu se llevan muy bien
+3A0750|Ah, *n*k1
+3A075C|¿Por qué el\nDr. Nebu...?
+3A0778|me dijo
+3A078C|«Va para allá un nuevo\n*c1Dr. NEBU Masters*c0, ¡te lo encargo!»
+3A07DC|Antes me llamó el\nDr. Nebu por teléfono
+3A0804|E-encargado Nishiyama,\n¡¿cómo sabe el nombre de *n*k1?!
+3A0834|Encantado\n*n*k2
+3A0848|E-encantado
+3A085C|¡Encargado Nishiyama!
+3A086C|Ah
+3A0874|Es porque el Dr. Nebu les ha\nimpuesto castigo por sus fallos
+3A08B4|Pero ¿por qué hay aquí robots\ndel *c2laboratorio Mushiking*c0?
+3A08F4|*n*k1\n¿Te has asustado?
+3A0918|Vaya\n¡Así que era eso!
+3A0934|¿Por qué te ha llamado\nel Dr. Nebu...?
+3A095C|¡Vaya!
+3A09A8|¿Qué es un luchador Mushi?
+3A09C0|¿Qué es un duelo Mushi?
+3A0B1C|*c1¡Carta Campeón Máximo!*c0\n(o *c2carta GC*c0)
+3A0CCC|*c1¡Carta Gran Jugador!*c0\n(o *c2carta GP*c0)
+3A0DB0|¡Con eso entras en el\ngrupo de *c1luchadores Mushi*c0!
+3A0DE0|A partir de ahora,\n*n*k1 también
+3A0EA0|*n*k1, cuando vayas\na la sala de juegos
+3A0FFC|¡Es una *c1combinación*c0\nbastante potente!
+3A1FD0|Bien, *n*k1\n¿qué no entiendes?
+3A2060|Desde 2. vez
+3A206C|Desde cero
+3A207C|Eso haré
+3A2088|¡No quiero!
+3A2094|Lo dije
+3A20A0|No lo dije
+3A20B0|Es el lab.
+3A20E0|Lo sé
+3A20EC|No lo sé
+3A20F8|Aún no
+3A2104|Me adapto
+3A2110|*y¡Te haré saber quién manda!
+3A2130|Por mucho que vengas,\nes inútil...
+3A2154|¿Otra vez has venido\na perder conmigo?
+3A2184|Oh
+3A218C|¡Ua, ja, ja, ja!\n¡Ua, ja, ja, ja, ja!
+3A21B4|Cuando quieras, te acepto
+3A21D0|Si te da rabia,\n¡gáname a mí!
+3A21F8|Ugh...
+3A2204|Los *c1Dr. NEBU Masters*c0\ntampoco son para tanto
+3A2238|Perder tan fácil contra mí
+3A2258|Pero bueno, qué cosas
+3A2270|¡Es mi...\n*yvictoria!
+3A22A8|¡Ay!
+3A22B4|(Quizá esté bien\n empezar a jugar...)
+3A22E0|(Hacía tiempo\n en mi querido *c2Sakaeya*c0)
+3A230C|(Cuántos recuerdos...)
+3A2324|(Pero ¿y este\n ambiente...?)
+3A2350|Qué va, no es para tanto...
+3A2368|¡Hasta el encargado Nishiyama\nlo elogia!
+3A2384|(Nunca me lo habían dicho...)
+3A23A4|(¡Q-que todos\n digan que soy genial...!)
+3A23D8|¡Me he quedado temblando!
+3A23F4|¡Qué\nduelo tan genial!
+3A2414|Uau, qué pasada
+3A2428|Mira qué alboroto
+3A2444|Puede que sea de verdad
+3A2460|Vaya, *n*k2 quizá\nsea de verdad...
+3A248C|Ha sido un duelo\nde verdad buenísimo
+3A24C0|Ja, ja, ja, gracias
+3A24D8|Pero fíjate...\n¡Era muy fuerte!
+3A24FC|S-se ha escapado
+3A2510|*yPum, pum, pum, pum...
+3A252C|¡Zanjaremos esto otro día!
+3A254C|Otro día, un duelo de verdad
+3A2568|¡no lo reconozco!
+3A2580|Esta derrota de ahora
+3A25A4|¡Ya está tan lejos!
+3A25C8|¿Adónde ha ido Doctor Black?
+3A25E4|...¿Eh?
+3A25F4|¡Reconócelo!
+3A2604|Dando vueltas por el\n*c2laboratorio Mushiking*c0...
+3A263C|Como prometimos
+3A264C|Bien, Doctor Black
+3A2660|J-je, je\n¡He ganado!
+3A2678|Como era de esperar, *n*k1
+3A2688|N-no puede ser...
+3A2698|¡Bien! ¡He ganado!
+3A26B0|¡*n!\n¡Un duelo como es debido!
+3A26D8|Bueno, ya basta, ¿no?
+3A26F4|¡Ua, ja, ja, ja!\n¡El chico de las gafas tiene razón!
+3A2724|¡Le encantan las *c1cartas raras*c0\ny es rival del Dr. Nebu!
+3A2764|Había oído rumores, ¡pero este\nera el Doctor Black!
+3A27A8|Murmullos...
+3A27BC|*y¡¿Doctor Blaaack?!
+3A27D8|¡Maestro Mushi!
+3A27E8|¡El oscuro!
+3A27F4|*y¡Porque soy Doctor Black!
+3A2810|Porque mi identidad es el\nmaestro Mushi oscuro...
+3A2848|(Los *c1Dr. NEBU Masters*c0 no\n son solo gente fuerte...)
+3A288C|*y¡Para el rival\nno hay carencias!
+3A28B0|¡Así que eres *c1Dr. NEBU Masters*c0!
+3A28DC|Ju, ju, ju... Ya veo.\nConque te llamas *n
+3A290C|(¡R-Ryota!)
+3A2928|Bueno, pues eso...\n¡Un saludo!
+3A2954|(¿Los *c1Dr. NEBU Masters*c0\n eran algo tan genial?)
+3A299C|¡Sin saber por qué,\nes bastante mono!
+3A29CC|¡Uau! ¡Uau! ¡Uau!
+3A29E8|¡Yo también!
+3A29F8|¡Uau, yo nunca\nhabía visto uno!
+3A2A18|¡Increíble! ¡Es un auténtico\n*c1Dr. NEBU Masters*c0!
+3A2A60|¡¿Eh?!
+3A2A78|¿Eh?
+3A2A80|¡Es *c1Dr. NEBU Masters*c0,\nreconocido por el Dr. Nebu!
+3A2AC4|Y es que *n*k1\n
+3A2ADC|¡¿E-eeeh?!
+3A2AF0|El que luchará no soy yo,\nes *n*k1
+3A2B18|¿Qué\ndices?
+3A2B30|Bien, Ryota,\nyo te animo
+3A2B5C|(...El encargado Nishiyama\n tampoco quiere pararlo)
+3A2B90|¡Esto se anima!
+3A2BA8|Ja, ja, ja\nPor fin, esta tienda...
+3A2BD0|¡Q-qué *ydisparate!\n¡Encargado Nishiyama, esto es...!
+3A2C14|¡Uuuuh!
+3A2C24|¡Oooh!\n¡Así, así!
+3A2C44|(¡¿Eh?!)
+3A2C54|¡Acepto\nese duelo!
+3A2C6C|(¡¿Eh?!)
+3A2C7C|¡Vale!
+3A2C88|Oye, Ryota...
+3A2CA0|¿Qué tal?...\nQué disparate...
+3A2CD0|¿Y qué tal así?
+3A2CE4|Murmullos
+3A2CF4|¡Oooh!
+3A2D00|¡Claro: tiene razón\nquien gane en Mushiking!
+3A2D38|¡¿C-cómo?!
+3A2D4C|¡Ahora mismo\nvoy a demostrarlo!
+3A2D78|¡Yo no he dado vueltas\nalrededor del *c2laboratorio Mushiking*c0!
+3A2DBC|..................\n.............Silencio
+3A2E04|¡Todos, todos, todos\n*y¡callaos ya!
+3A2E30|*y¡Ea, ea, ea!
+3A2E54|U-u-ugh...
+3A2E70|¿Quién será\nese hombre?
+3A2E8C|Ese señor de negro...
+3A2EA4|Cuchicheos
+3A2EB8|Barullo
+3A2ECC|¡E-encargado Nishiyama!
+3A2EE0|Ja, ja\nYo también lo he oído
+3A2F00|¡Señor, ¿qué hacía?!
+3A2F1C|¿Qué estaría haciendo?
+3A2F30|¿Este señor de negro?
+3A2F48|¿Dando vueltas alrededor del\n*c2laboratorio Mushiking*c0?
+3A2F84|¡Yo también!
+3A2F90|¡Yo también!
+3A2F9C|¿Q-qué pasa?
+3A2FB4|¡Yo también lo oí!
+3A2FD4|¡Yo lo oí!
+3A2FE8|Ju, ju, así ya puedo centrarme\nen Mushiking sin preocuparme...
+3A3034|¡Bien, bien!\n¡Qué niños tan comprensivos!
+3A3068|(Ahora nadie\n se ha enterado de esto)
+3A30A0|(Por eso, chicos, vamos\n a guardar el secreto)
+3A30DC|¡Murmuraba cosas!
+3A30FC|¡P-pero...\nsí estaba el señor!
+3A3128|¡¿Q-q-qué?!\n¿Cómo que...?
+3A3150|¿Y si lo guardamos\nen secreto?
+3A3170|De vosotros
+3A317C|Conmigo
+3A3184|Por eso, esa historia
+3A319C|Si todos se enteran, yo también\nme veré en un apuro...
+3A31E0|Oíd... Esto\nque quede entre nosotros
+3A320C|A-aaah...
+3A3220|*y¡Ua, ja, ja, ja!\nEres sincero, pero...
+3A3250|En realidad, lo dije
+3A3268|Mentí...
+3A3280|...Perdón
+3A3294|J-ja, ja...
+3A32A8|¿Eh?
+3A32B0|¡Ryota! ¡Ryota!
+3A32C8|*y¡Entonces\nera mentira!
+3A32E8|¿O es mentira?
+3A3300|¡¿Es verdad\neso?!
+3A3318|*y¡Vosotros!
+3A3328|H-hiii...
+3A3340|Grr...\n¡Vosotros...!
+3A3360|Pues... esto...\nVerá...
+3A3380|*y¡¿No lo dije?!
+3A3394|¡Que yo daba vueltas por el\n*c2laboratorio Mushiking*c0!*s2...
+3A33D8|¡Vosotros!
+3A33E8|¡Sí!
+3A33F4|*y¡Eh!
+3A3400|(¡V-viene hacia aquí!)
+3A341C|Uaaah
+3A3428|*y¡Pum!*s3 *s0¡Pum!*s3 *s0\n¡Pum!*s3 *s0¡Pum!
+3A345C|(¡N-nos ha visto!)
+3A3474|¡Mirada fulminante!
+3A3480|(¡Uy, Ryota!\n ¡Hablas muy alto!)
+3A34A8|¡Es el señor temible que\ndaba vueltas por el *c2laboratorio*c0!
+3A34F0|¡Ah!
+3A34F8|¡Va, tómatelo en serio!
+3A3514|...Perdón
+3A3528|.......
+3A3538|¿Pensabais que no\nse sabría...?
+3A3558|Ejem... ¿Se sabía?
+3A3570|J-ja, ja...
+3A3584|(Miradita...)
+3A3594|Pues... esto... ¿ropa negra?
+3A35B4|¡¿E-eeh?!
+3A35C8|¿Profesión?
+3A35DC|9696 (negros) años... ¿creo?
+3A3600|E... este...
+3A3610|¿Edad?
+3A3620|Fukuzo negro
+3A3634|A... este...
+3A3644|¿Nombre?
+3A3650|Sí, es verdad
+3A3664|¿Eh... en casa\nde *n*k1?
+3A3680|Pero qué raro...
+3A369C|Si sigo de bobo, ni yo tendré\nya más chistes
+3A36DC|Por favor...\nya para
+3A3704|¿Q-qué pasa?
+3A371C|¿Eh?
+3A3724|¿Eh?
+3A3738|Ese señor de negro estaba\nen mi casa y me preguntaba quién era
+3A377C|¡Ah!\n¡Es verdad! ¡Estaba!
+3A37A4|Mmm...
+3A37B4|Me suena haberlo\nvisto en algún sitio
+3A37DC|Pero... qué raro
+3A37FC|¡Qué va! Un tipo tan raro\nno hay en el colegio
+3A3828|Ese señor de negro...\n¿no lo hemos visto antes?
+3A3860|Ganar quizá sea muy duro\nPero aun así...
+3A3898|Los que están aquí ahora\nno tienen esas cartas
+3A38C8|¡Ese señor de negro solo\nusa *c1cartas raras*c0 desde antes!
+3A390C|Entonces, ¿te habías fijado?
+3A3928|...¿pero?
+3A3938|Por eso es normal que nadie\npueda ganarle, pero...
+3A3978|Y esas cartas son\nmuy, muy fuertes
+3A39B8|Son cartas que solo salen con\nmuy poca probabilidad
+3A39F0|Las *c1cartas raras*c0 son,\nentre las cartas Mushiking
+3A3A28|*n*k1, ¿sabes\nqué son las *c1cartas raras*c0?
+3A3A50|Seguro que nunca has visto\n*c1cartas raras*c0
+3A3A84|Normal, todos los que\nestán aquí ahora
+3A3AB0|Oye, Ryota\n¡Ese señor es fuerte!
+3A3ADC|¿Qué tienen de injusto los bichos\ngrandes? ¡Son cartas Mushi legales!
+3A3B24|¡¿Q-qué dices?!
+3A3B3C|¡Es injusto! ¡Con el primer y\nel segundo bicho grandes!
+3A3B78|¡He ganado!\n¡He vuelto a ganar!
+3A3BA8|¡Uaaaah!
+3A3BB8|*y¡Mira, mi habilidad especial\nha salido, ja!
+3A3BE4|¡Zas, zas, zas!
+3A3C04|¡Vale!\n¡No me rindo!
+3A3C18|¡Yo! ¡Duelo!
+3A3C2C|¡Ua, ja, ja, ja!\nBien, ¿quién es el siguiente?
+3A3C58|P-perdí...\n¡Buaaa!
+3A3C80|*y¡Ua, ja, ja, ja!\n¡Otra vez gano yo!
+3A3CCC|*n*k1\n¡Vamos a ver!
+3A3CE4|Hay mucho alboroto
+3A3CFC|...¿Eh?
+3A3D0C|Cuchicheo, cuchicheo...
+3A3D24|Ja, ja, ja, es broma\n¡Es broma!
+3A3D4C|Ryota sabe que no es\nporque seamos fuertes
+3A3D88|¡Ay, no te burles!\nEn fin, los *c1Dr. NEBU Masters*c0
+3A3DCC|¡Alguien reconocido por el\nDr. Nebu es distinto!
+3A3E08|¡Anda, no digas eso!\nSi ya has ganado varias veces
+3A3E4C|¿S-será?...
+3A3E64|¡Seguro que\nhay algo!
+3A3E84|¡Anda ya!\n¡Lo ha reconocido el Dr. Nebu!
+3A3EC4|¡Q-qué va...\n¿Talento yo?...
+3A3EEC|*n*k1 quizá tenga talento\npara Mushiking
+3A3F24|¿Ya? Qué\nrápido
+3A3F40|*n*k1, ¿qué tal?\n¿Te vas acostumbrando a Mushiking?
+3A3F70|¡Buuu!
+3A3F78|¡Ay!
+3A3F84|T-tampoco es para tanto...
+3A3F9C|(Primera vez que me lo dicen...)
+3A3FC0|Je, je, gracias
+3A3FD4|¡Bien! ¡He ganado!
+3A3FEC|(Los *c1Dr. NEBU Masters*c0 no\n son solo gente fuerte...)
+3A4030|(¡R-Ryota!)
+3A404C|(¿Los *c1Dr. NEBU Masters*c0\n eran algo tan genial?)
+3A4098|Oye, Ryota\nentonces yo te animo
+3A40D0|(El encargado Nishiyama\n tampoco quiere pararlo...)
+3A4100|¡R-Ryota! ¡Encargado Nishiyama,\nesto es...!
+3A4138|(¿Eh?)
+3A4144|Oye, Ryo...
+3A415C|¿Qué tal?... Ay, el señor\nqué cosas dice...
+3A4194|¡P-pero...\n¡el señor estaba!
+3A41BC|U-uaaah...
+3A41D0|¡Ryota! ¡Ryota!
+3A41F0|...¿Eh?
+3A4200|S-sí
+3A420C|A-ay...
+3A4224|Esto, esto, esto
+3A4234|(¡Uy, Ryota!\n ¡Hablas muy alto!)
+3A4268|...P-perdón
+3A4280|Ejem...\n¿Se sabía?
+3A42A0|Pues... esto...\n¿pastor?
+3A42C0|961 (negros) años... ¿creo?
+3A42E0|Fukuzo Kuro
+3A42F8|Sí, es verdad
+3A430C|¿Q-qué pasa?
+3A4320|Oye, Ryota\n¡Ese señor es fuerte!
+3A434C|Sí
+3A4354|Ryota sabe que no es\nporque seamos fuertes
+3A4390|¿S-será?...
+3A43A8|J-je, je...\n¿Talento yo?...
+3A4444|No lo sé
+3A4450|Fatal
+3A4460|Genial
+3A4470|¡Sí! ¡Sí!\nGracias, encargado Nishiyama
+3A449C|Ja, ja, ¡qué bueno eres!\n¡Otra vez a ese ritmo!
+3A44D4|¡He ganado!\n¡Encargado Nishiyama!
+3A44F0|¡Uau, he ganado!
+3A4504|Más bien soy yo\nel que aprende
+3A452C|Al verle esforzarse tanto\nal encargado Nishiyama
+3A4564|Es que, mira...
+3A4578|Ustedes dos\nse tienen mucha confianza
+3A459C|Cuando tengo dudas, lo\nconsulto con el encargado Nishiyama

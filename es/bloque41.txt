@@ -1,0 +1,270 @@
+40A278|Ji, ji, ji, ji
+40A28C|Hola a todos\nOtra vez juntos
+40A2CC|Lo que dijo *n\nla otra vez es verdad
+40A2F4|Piensa como lo pienses\nEse tío está equivocado
+40A320|*s2...*s0No*s3 *s0No pasa nada
+40A344|Quizá me pasé un poco\nhablando mal
+40A368|J-ja, ja\nDe tu hermano
+40A390|(¡Yuko!\n ¡Yuko!)
+40A3B4|¡No lo he olvidado!
+40A3CC|El rencor por la bofetada\nde Takeru...
+40A3F8|*y¡Yo tampoco!
+40A408|*y¡Hoy vengo\ncon muchas ganas!
+40A430|Qué pronto\nhabéis llegado
+40A444|¡Buenos días!
+40A454|(Ah... mira\n Todos nos están mirando)
+40A488|(«El que gana es el importante»)
+40A4AC|(Lo dijo\nTakeru, ¿no?)
+40A4D8|(¡Eso, si me ganas\n en un torneo oficial!)
+40A508|(Pero...)
+40A51C|(Vale, no pasa nada)
+40A534|(Takeru, gracias)
+40A554|¡Gracias!\n¡Takeru!
+40A56C|Si no das la mano pensarán\nque eres pequeñito
+40A5A0|Con tanto ambiente\nalrededor...
+40A5CC|Takeru, vamos
+40A5E0|Aún no nos\nhabíamos dado la mano
+40A600|Y con Takeru, en cambio...
+40A620|Porque al terminar el combate\nnos damos la mano, ¿no?
+40A658|Oye, el combate ya acabó...\n¡Démonos la mano*s3 *s0!
+40A690|Y además, ¿Takeru?
+40A6A8|Y además...
+40A6B8|¡Es gracias a todos!\n¡Muchas gracias!
+40A6DC|Quienes me ayudaron\ncon mi entrenamiento...
+40A708|Esta victoria no\nla logré yo sola
+40A738|S-sí\nAsí es
+40A750|¡Bien!
+40A778|¡Es el resultado de entrenar\ncon todos vosotros!
+40A7A8|¡Kyaaa!\n¡He ganado! ¡He ganado!
+40A7CC|¡Uf, he perdido!
+40A804|¡Porque tú...\nEres mi amigo!
+40A834|¡Tendrás que disculparte\ncon Yuko y Noboru!
+40A86C|Por eso te ganaré\nTakeru
+40A890|¡Si somos amigos, llevarse\nbien es lo normal!
+40A8BC|¿Verdad? ¡Con esto\nya sois amigos!
+40A8E4|Y cuando termine\nnos damos un fuerte apretón
+40A910|Combatimos\ncon todas nuestras fuerzas
+40A930|Porque ahora vamos\na jugar a Mushiking
+40A95C|Yo también*s2...*s0 creo que\nme llevaré bien con Takeru
+40A998|¡Eso lleva a ganar\nel *c2parque marino*c0!
+40A9D8|¿Que no está*s2...*s0?
+40A9F4|(¡Cuentan conmigo  sin preguntar!)
+40AA18|(Es que si con eso no gano\n ¿qué hago?)
+40AA58|Ja, ja, si puedo...\nIntentaré hacerlo, supongo
+40AA8C|¡Te enseñaré que esa forma\nde pensar es errónea!
+40AAD0|Noboru\n¡Déjamelo a mí!
+40AB9A|Bueno\nSeguro que ya lo sabes...
+40AC18| ¡Hay que apretarse\n los machos!
+40AD78|Quizá convenga\nelegir bien el mazo de técnicas
+40ADB0|Por eso los combates de clase media\nsuelen ser muy técnicos
+40ADF0|No tiene un poder de ataque\ntan fuerte como el escarabajo grande
+40AE24|Ni tiene habilidades supremas\ncomo el escarabajo pequeño
+40AE50|Tiene que haber dos tipos\nde cartas, 140 y 160
+40AE88|Por eso\nen este torneo...
+40AEA4|Solo se pueden usar los\nde 140 y 160
+40AED8|«Solo clase media» significa que\nla fuerza del bicho de la carta
+40AF18|¿Quieres oír la explicación\nde «solo clase media»?
+40AF48|¡Ah, solo clase media!
+40AFA8|Cuando vuelva a un torneo\nvendré bien preparado
+40AFE0|Bueno, qué remedio
+40AFF8|...Maldición
+40B008|Quizá tenga sus\nmotivos, pero...
+40B030|Bueno, *n tendrá\nlos motivos de *n
+40B050|¡¿Vas a dejar\nde participar en el torneo?!
+40B074|Con lo grande que\nle dijiste a Takeru
+40B0A0|¡E*s3 *s0¡Eh!
+40B107|hay que hacerlo bien
+40B1AC|(Está muy seguro...)
+40B1E8|¡Haré que no se\nponga tan chulo!
+40B214|Y de paso\nderrotaré a mi hermano...
+40B23C|Bueno, ya que estamos...\nMe viene perfecto
+40B264|¡¿E-en serio?!\n¡Esto puede pasar!
+40B298|¡Y-yo he podido\nganar a *n...!
+40B2B8|*s2....*s0He ganado
+40B2D0|¡Uaaah!\n¡Noboru... es fuerte!
+40B2F4|He perdido el combate\n¡y encima me pisan!
+40B320|¡Habéis perdido\n¡Largaos todos ya!
+40B34C|*s1Kei...
+40B35C|*s1Takuma...
+40B36C|Cuando quieras te doy\nclase*s1...*s3 *s0¿vale?
+40B3AC|Ji, ji, ji\nSi te vale conmigo... Kei
+40B3D0|¿Será gracias a las clases\nparticulares con Takuma...?
+40B400|Esto también seguro que...
+40B414|Ji, ji, perdona\n*c1Dr. NEBU Masters*c0
+40B448|¡Como pensaba\nKei es fuerte*s2...*s0!
+40B474|¡Uah!\nHe perdido...
+40B608|(No lo sé, pero quizá\n sea buena persona)
+40B64C|¿Qué tal un apretón de\nmanos tras el combate?
+40B66C|Ah\nQué buen combate
+40B688|¡Ay, ay, ay!\n¡He perdido!
+40B6A4|Bien, bien
+40B6B0|Uuuh\nBuaaa, buaaa
+40B6C8|(¡*yNo es que el Doctor Black\n la haya criado!)
+40B704|(E-esto... Aoi\n no es que...)
+40B738|A una niña tan estupenda...
+40B754|¡Yo, yo...\n¡Qué contento estoy!
+40B788|Gracias
+40B798|Es gracias a tu\napoyo, señor
+40B7B8|¡Ay! El señor de negro
+40B7D0|¡*s3 *s0*y¡Bien hecho,\nniña!
+40B7F4|¡Qué\nfuerte soy...!
+40B80C|¡Ay!\n¡He ganado!
+40B824|¡Uah!\n¡He perdido!
+40B838|(Se está pasando de emocionado)
+40B858|S-sí... Más que ganar o perder\nel recuerdo del combate en sí...
+40B894|¿No te acuerdas?
+40B8A8|¿S-será que...?
+40B8C0|¡¿C-c-cómo?!
+40B8D8|¡¿Has ganado al\nmaestro *n?!
+40B918|¿Eh*s2... s-sí\nHitomi ganó
+40B94C|¿Eh... ah...\n¿Ya terminó el combate?
+40B978|Hitomi, ¡no tenías\nque ganar ahora!
+40B9AC|(Cuaderno de la leyenda...)
+40B9C8|¡Lo anotaré bien en el cuaderno\nde la leyenda, que sí!
+40BA08|¡Ja, ja, ja, ja, ja!
+40BA1C|¡Y además, capítulo 2!
+40BA34|¡Esta leyenda de Densuke...\n¡por fin empieza, que sí!
+40BA74|¡He ganado!
+40BA84|¡Ja!\n¡Ja, ja, ja, ja, ja!
+40BA9C|¡Uah, uah!\n¡¿Densuke me ha ganado?!
+40BBC4|¡Pero si no ganas\nno lo acepto!
+40BBF4|Bueno, siendo *n\nes normal, ¿no?
+40BC18|Tsk, ¡no lo diga quien\nme ha ganado!
+40BC48|B-bueno... Si Noboru\nparticipa, algún día seguro...
+40BC88|«Total, yo qué...» Pienso así
+40BCB0|Cada vez que combato y que voy\na un torneo pienso así, qué remedio
+40BCE8|Uf\nNo, esto no puede ser
+40BD04|¡Bien!\nPerdona, Noboru, pero...
+40BD34|¡Uah, ahora\nque venía lo bueno!
+40BD6C|Yuko, no empujes
+40BD8C|¡Venga, vamos todos!\n¡Va a empezar el siguiente combate!
+40BDC4|*y¡Uah, uah, uah!
+40BDF4|Claro, Kei\nPor ti yo...
+40BE24|¿Volverás a entrenar\nsolos tú y yo?
+40BE5C|Por eso...\nHay que entrenar más
+40BE88|Ja, ja, en un torneo\nque se note quién gana es inevitable
+40BEC4|Oye, Takuma\n¿Cómo puedo llegar a ganar?
+40BEF8|¡F-fuerte!\n¡Qué trampa, ser tan fuerte!
+40BF24|¡Uau, *n*k1!\n¡Has mejorado!
+40BF44|¡He ganado a Kei!
+40C0CC|(Me pareció que su expresión\n cambió un momento, pero...)
+40C12C|....¡
+40C138|¡He ganado!\n¡Al *c1GP*c0 Kimihiro!
+40C18C|¡Suéltame!\n¡Suéltame!
+40C1A8|Paso, paso, paso
+40C1B8|¡Eh! ¡¿Qué haces?!
+40C1D0|Zas
+40C1D8|Estorba al torneo\nAsí que retírese
+40C210|¡Piii!\nEl señor de ropa negra
+40C22C|¡Exacto!\n¡Ganó la niña!
+40C254|¡Ahora aquí decidiré yo\nquién ha ganado!
+40C288|¡No\nle cedo la victoria!
+40C2A4|¿Por qué\na la niña...?
+40C2CC|*y¡Eh!
+40C2D8|¡Uah, uah!\n¡Eres muy fuerte!
+40C2F4|¡Bien!\n¡He ganado a Aoi!
+40C318|(Ojalá el próximo torneo\n no estés tan nerviosa...)
+40C350|Maestro *n\n¡Esfuérzate la próxima también!
+40C374|Ah... eh... esto...
+40C394|...¿Eh?\nHe perdido, ¿verdad?
+40C3B8|¡Quería terminar pronto!\nY solo pensaba en eso... Je, je
+40C3F4|Ah, no, no es eso...\nEs que estaba nerviosísima...
+40C430|Eh... ah...\n¿Estaba llorando?
+40C458|¿T-tanta rabia\nte dio...?
+40C498|¡Bien!\n¡He ganado!
+40C4B4|(Mejor no apuntarlo\n en el cuaderno...)
+40C4E8|(D-de este combate...)
+40C50C|(¿Estará bien\n Densuke...?)
+40C544|¡Hoy pasan muchas cosas\n¡Rápido, rápido!
+40C574|¡Venga, venga!\n¡No os quedéis embobados!
+40C590|E-esto...\n¿Densuke?
+40C5B0|L-la leyenda de Densuke...
+40C5E0|¡Bien!\n¡He ganado a Densuke!
+40C70C|¡Yo tampoco\nperderé!
+40C728|¡Le demostraré a *n y\na mi hermano!
+40C754|¡Que yo también puedo\nhacer algo si participo!
+40C78C|Bueno, aunque no creo que\nvaya a ganar el torneo ni de broma
+40C7C4|Je, je\nAl final he participado
+40C7E8|¡¿Eh?!\n¡¿Noboru?!
+40C804|(¿Eso es de verdad\n una clase de Mushiking...?)
+40C848|¡Te lo mostraré!
+40C85C|¿Será por las clases particulares\nsolo con Takuma...?
+40C894|(¡¿K-Kei entrenando?!\n No hay que confiarse...)
+40C8D4|¡Yo también he entrenado\na tope!
+40C904|¡Pero no creas que solo tú\nhas mejorado!
+40C948|*c1Dr. NEBU Masters*c0 también\nha subido de categoría
+40CAE4|(Q-qué incómodo)
+40CAFC|Eh...
+40CB08|E*s1 *s0eh*s2...*s0\nEncantada
+40CB30|¡Pues vamos!
+40CB48|¡Vaya!\nEl señor...
+40CB60|¡Déjate ganar\npor Aoi!
+40CB80|¡Eh!\n¡*c1Dr. NEBU Masters*c0!
+40CBA8|¡Niña!\n¡Ánimo!
+40CBC8|...Hay uno muy sano
+40CBEC|...Ah, y allí también
+40CC04|¡Estoy como nueva!
+40CC20|Aoi, ¿estás bien de cuerpo?
+40CC44|(Vaya, vaya\n Está muy nerviosa)
+40CC90|¡Hay que sentarse bien!
+40CCA8|¡Hitomi!\n¡No solo hay que soltar aire!
+40CCE8|Tambaleo
+40CCF0|Ha*s1...*s0ha*s1...\nHa*s1...*s0ha*s1...
+40CD40|Relájate\n¿Vale? ¿Puedes?
+40CD68|En estos momentos, primero\nrespira hondo y...
+40CD98|¡H-Hitomi!\n¡Tranquila!
+40CDB4|¡Q*s3 *s0¡Q*s3 *s0¡Qué nervios!
+40CDDC|¡E*s3 *s0¡El tan esperado\ntorneo o*s3 *s0¡oficial!
+40CE0C|(¡¿Q-qué es el capítulo 1?!)
+40CE2C|¡Leyenda de Densuke,\ncapítulo 2!
+40CE4C|¡Vamos!
+40CE68|¡Es broma!
+40CE7C| *s1*c2«Esta fue en la práctica*s0\n *s1la final»
+40CEB4|¡Chocar aquí\nes lo más dramático, que sí!
+40D030|¡Uf!\nNoboru me ha derrotado
+40D058|Perdí el combate y encima\nYuko es muy dura...
+40D0B8|(Quizá sea\n buena persona de verdad)
+40D0E8|Después del combate...\n¿Qué tal un apretón de manos?
+40D11C|Ah... esto...\nHa sido un buen combate
+40D144|¡Vaya!\n¡He perdido!
+40D184|Hitomi, ¡no tenías que ganar\nahora!
+40D1B4|(¿Qué escribirán  de mí?)
+40D1D4|¡Buaaa!\nHe perdido contra Densuke...
+40D224|No te desanimes\npor perder esta vez...
+40D25C|¡Bien!\n¡Perdona, Noboru!
+40D280|¡Uah, uah!
+40D28C|¡He ganado a Kei!
+40D2C8|(Ahora la cara de Kimihiro\n parece que ha cambiado un poco...)
+40D304|(¿Eh...?)
+40D318|¡He ganado al *c1GP*c0\nKimihiro!
+40D34C|¡Aoi, perdona!\n¡He ganado!
+40D374|(Ojalá el próximo torneo\n vaya normal)
+40D3A8|¡P-perdón!\n¡No sabía que te dolía tanto!
+40D3F8|(¿Estará decaído\n Densuke...?)
+40D44C|¡Bien!\n¡He ganado!
+40D478|¡Yo también quiero demostrar\nalgo! ¡No perderé!
+40D4B8|(¡¿K-Kei entrenando?!\n No hay que confiarse...)
+40D4FC|(Qué apuro)
+40D514|¿Kimihiro...?
+40D52C|Kimihiro\nEncantada
+40D544|¡H-Hitomi!\n¡¿Estás bien?!
+40D568|(Ja, ja, ja...)
+40D634|De todos modos...\nVeamos quién es el rival
+40D664|Si no\nseguro que perdemos
+40D68C|Tranquilo\nCon calma
+40D6A4|*n*k1 ya sabrá\nquién es, pero...
+40D6D8|El rival de la final...
+40D6EC|¡Bien!\n¡Has llegado a la final!
+40D714|Bien...\n¿Quién será el rival de semifinales?
+40D760|En tu primer torneo de clase media\nhas llegado aquí fácilmente, pero
+40D798|¡Semifinales!
+40D7AC|Tras ganar bien el combate 2\nahora lo siguiente es...
+40D7DC|A ver, ¿a quién\napoyo...?
+40D808|El rival del combate 2 es...\n¡Vaya!
+40D82C|Veamos quién\nes el rival
+40D848|Claro, antes de eso
+40D85C|Esfuérzate también en el combate 2
+40D874|¡Como se esperaba de *n*k1!\n¡Superas la primera ronda!
+40D92C|Por eso los combates de clase media\nsuelen ser muy técnicos
+40D968|No tiene un poder de ataque\ntan fuerte como el escarabajo grande
+40D994|Ni tiene supertécnicas\ncomo el escarabajo pequeño

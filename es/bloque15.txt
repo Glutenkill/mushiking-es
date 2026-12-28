@@ -1,0 +1,14 @@
+386A04|*c1Agradecimientos*c0\n\nNebuya　Tomonori　　Nishiyama　Tarou\nIkeda　Hiroteru　　Kusakado　Hideo\nYamamoto　Satoru　　Takeuchi　Masao\nNagai　Kazuhiko　　Sakurai　Ito　\n　Satou　Emiko　　Takahashi　Tsuyoshi\nImai　Hiroyuki　　Ikeda　Shinichi\n\nAkiyama　Kouki　　　　　　　　　　\n
+386B24|*c1Promoción*c0\n\n　　Gotou　Fumio　　Iwasaki　Gorou　\n　Oosawa　Naoko　　Ogura　Yoshiko　　\n　　Itou　Tomoko　　Odaka　Yumiko　　\n　　Ishizawa　Nana　　　　　　　　　　　\n\n　Takahashi　Mitsuru　　Asami　Kazuhiro　\nOouchi　Takayoshi　　Kurosawa　Hitoshi　\n　　Nagumo　Yasushi　　Nagasawa　Youko　\n
+386C5C|\n\n*c1Sonido*c0\n\nMotoyama　Atsuhiro\n　　Wada　Takafumi\n
+386C98|\n*c1Programación*c0\n\n　Satou　Hisashi　\n　Masaki　Tsutomu　\n　Fukuda　Naoki　\nYamamoto　Shunji\nKikkawa　Yoshiyuki\n　Itou　Yoshiaki\n
+386D20|*c1Diseño gráfico*c0\n\n　Kadoma　Takeshi　\nHoriguchi　Masao　\n　　Shiba　Yoshiaki\n　Inui　Satoyuki\n　　Ishiguro　Seiichirou\n　Matsuda　Jun　\nOkamoto　Kousei\n　Hatsuya　Satoshi　\n
+386DE0|\n\n*c1Planificación*c0\n\nWatanabe　Makoto\nSoejima　Takeshi\n
+386E18|\n\n*c1Dirección*c0\n\nTashiro　Hiroshi　\nUmeki　Motohiro\n
+386E54|\n\n\n*c1Producción*c0\n\nUemura　Hiroshi\n\n\n*c1Traducción*c0\n\nGlutenkill\n
+37BCE4|Aosuji *c1se impacienta*c0 y ataca
+3868CE|\n¡Aún te falta saber más sobre\n*c2Mushiking*c0! ¡Ánimo!
+387802|a luchar\ncontigo!
+38A8D8|Elige el número del\nevento que quieras ver
+389084|Busto
+389174|Recursos

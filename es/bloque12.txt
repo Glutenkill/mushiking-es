@@ -1,0 +1,341 @@
+3903A0|Ojo con las reglas\ndel torneo...
+3903C0|Seguro que te contestan bien
+3903E0|Si tienes dudas,\npregunta en la tienda
+390414|Pero según la tienda\nhay reglas distintas
+390448|Esto es todo
+39045C|*c1«Kabutos y ciervos»*c0
+39047C|*c1«Torneo de ciervos»*c0
+3904A0|*c1«Torneo de kabutos»*c0
+3904C4|*c1«Peso libre»*c0
+3904E4|*c1«Peso medio»*c0
+390500|*c1«Peso ligero»*c0
+39051C|Por cierto, en Haneda los\ntorneos principales son
+390550|torneos por parejas\no de 3 contra 3
+390584|También los hay que no son\npor eliminación
+3905C0|Hasta hay torneos\nsolo para chicas
+3905F4|Torneos para novatos que\nnunca han ganado uno
+390634|Combate de parejas con\nun bicho cada uno
+39065C|Se forma un dúo
+390678|También hay torneos con\nlímite de jugadores
+3906AC|Torneos solo de kabutos\no solo de ciervos
+3906D4|O divididos por fuerza del bicho
+3906F8|Por ejemplo, si se limitan\nlas cartas
+39072C|En los torneos oficiales\nhay varias reglas
+390758|Tampoco digas en alto\nqué mano has sacado
+390790|Por supuesto, mientras otros\nestán luchando,
+3907C0|*c1no se admiten consejos\nde otros en el duelo*c0, ¡ojo!
+390804|En los torneos oficiales,
+390814|parece más habitual el\n*c1torneo eliminatorio*c0
+39084C|Por cierto,\naquí en Haneda
+39086C|gana quien consiga más\npuntos de duelo
+3908A8|Y en el mes que\ndura el torneo...
+3908C8|con cada victoria ganas\n«puntos de duelo»
+390904|Es un torneo largo que\ndura un mes
+390940|El otro es el *c2ranking*c0
+390964|Es un torneo duro: no puedes\nperder ni una vez
+390998|O sea, para ganar
+3909B0|El que pierde, lo siente,\npero ahí acaba
+3909E4|Solo el que gana pasa\nal siguiente duelo
+390A0C|Se llama\neliminación directa
+390A30|Uno es el *c1eliminatorio*c0
+390A50|Hay dos tipos de\ntorneo oficial
+390A70|Quizá haya un torneo\ncerca de tu casa
+390AB0|Mira la *c1información de\ntiendas y torneos*c0
+390ADC|Si en tu tienda no hay,\nen la web de Mushiking
+390B18|Pregunta en una tienda con\nMushiking si hay *c1torneo*c0
+390B68|En todo el país se celebran\nlos *c1torneos oficiales*c0
+390BA4|En Mushiking no solo hay\nduelos normales
+390BD0|porque puede que no aguante\ny caiga
+390C00|Si un bicho pequeño recibe\nla especial rival,
+390C30|mejor usarlo al personalizar\nbichos medianos o grandes
+390C6C|Es un efecto que\nrecupera vida
+390C98|Si atacas tras sufrir\nla especial rival,
+390CC8|*c1Cura de contraataque*c0
+390CE4|También anula *c2aviso de\nespecial*c0 o *c2fuerza del amor*c0
+390D28|Un efecto que exige pulsar\nen la cuenta 10
+390D64|Como la cuenta se acorta,
+390D84|tu técnica entrará\nseguro
+390DA8|Y si el rival falla\nal pulsar,
+390DD8|Va bien contra quien apura\nhasta el final para pulsar
+390E14|Y para activarlo basta\ncon ganar: muy fácil
+390E50|Un efecto que acorta la\ncuenta del rival
+390E88|Al activarse,
+390E9C|no tiene mucho sentido\nbajar el ataque rival
+390ED4|Los grandes atacan tanto que\ntumban enseguida al rival
+390F18|Esta carta no va mucho\ncon bichos grandes
+390F50|Junto a *c2sube la defensa*c0\nel efecto es enorme
+390F8C|Si la activas, el gran ataque\nde los grandes no asusta
+390FD0|Úsala con un pequeño\ncontra un grande
+391010|Baja la potencia de la\ntécnica rival que perdió
+39104C|*c1Baja el ataque*c0
+391064|Que piense «mal»,*s3 *s0\n¡mete presión!
+3910A8|Al activarlo,
+3910C4|no se recupera\nmucha vida
+3910F8|*c1Cura*c0 sale antes que *c2Cura\nde contraataque*c0, pero
+391138|tu bicho recupera\nvida
+391164|Cuando se activa\n*c1Cura*c0,
+391180|Es eficaz usarlo\nen esos momentos
+3911A4|No hay que pensar en cuando\nse vaya la hembra
+3911D8|Actívalo cuando\nvayas a caer
+3911F8|Para decir *y¡ya!*s3 *s0\nme la juego
+391224|Al activarlo\nsube tu ataque
+391254|Va bien usarlo\nen esos casos
+391274|Si hay empate de habilidades,\nsuele haber más empates
+3912AC|Es un efecto fácil de usar
+3912CC|Basta ganar tras un empate\npara que se active...
+391308|y atacas con más potencia\nsegún los empates
+391340|Con *c1Bonus de empate*c0
+391360|¡Haz pensar al rival y\nllévalo a tu ritmo!
+39139C|Así el duelo\nserá tuyo
+3913C0|quizá puedas controlar\nla mano del rival
+3913FC|Si aprovechas bien\nesa cualidad,
+39141C|sirve cualquier botón si\npulsas en la cuenta 10
+39145C|Su gran\nparticularidad
+391480|aún más\neficaz
+3914A0|Si la usa quien sabe leer\nal rival, esta carta
+3914D8|es un efecto que sube\nmuchísimo el ataque
+391510|*c1Aviso de habilidad*c0: si ganas\ncon la habilidad como avisaste
+39154C|no sufrirás daño en los\nempates siguientes
+391580|Si activas *c1Rompe el empate*c0\nentonces, tendrás ventaja
+3915C4|Si empatan las habilidades,\nsuele haber más empates
+3915FC|Una carta que evita el daño\ncuando hay empate
+391640|*c1Rompe el empate*c0
+391658|puedes luchar
+391670|con la defensa ya subida\ndesde el principio
+3916A4|Al luchar contra el\nsegundo rival,
+3916C0|Si activas sube la defensa\nen el primer duelo,
+3916F8|va muy bien en el\nprimer bicho
+39173C|Así es
+391750|Una vez activado, dura hasta\nque el bicho caiga
+391788|La gracia de\nesta técnica
+3917A0|Es un efecto que sube\nla defensa
+3917C8|*c1Sube la defensa*c0: si ganas\nvarias manos seguidas
+3917FC|la mantis se queda\nmucho tiempo
+391824|Si lo activan pequeños\no medianos,
+39184C|es muy\neficaz usarlo
+39186C|Contra jugadores que usan\nmuchos efectos
+3918A4|puedes sellar los\nefectos del rival
+3918D4|Al activar\n*c1Sello de efectos*c0
+3918F8|¡Ahí se ve la\nmaña de *n*k1!
+39191C|Ir a por todas y muchas\notras cosas
+391960|Personalizar *c2Rompe empate*c0\npara acorralar más
+3919A4|seguro que puedes\nbuscar empates
+3919C4|Al activarlo, sellas\nla especial y luego
+3919EC|Va bien cuando empatan\nlas habilidades
+391A1C|Igual que *c2Rompe empate*c0\n(Tijera)
+391A4C|*c1Sello de habilidad especial*c0 impide\nusar la habilidad especial al rival
+391A90|La ocasión de activarlo llega\npronto, es fácil de usar
+391AC4|Si un pequeño se enfrenta\na un grande,
+391AF0|ponlo en el primer bicho:\nse activará a menudo
+391B34|Una carta con la que\npuedes remontar
+391B60|*c1Última fuerza*c0:\nen un apuro...
+391B84|¡Revisa siempre el *c2detalle\nde la carta*c0!
+391BBC|Cuando consigas una\ncarta nueva
+391BD8|Las cartas traen mucha\ninformación para ganar
+391C0C|Vale para las de *c1técnica*c0\ny las de *c2efecto*c0
+391C4C|Si lo haces así, podrás\nsacar esa técnica
+391C80|Mira la frase que empieza\ncon «Para usarla...»
+391CB4|Al conseguir una *c1carta de\ntécnica*c0, en su detalle
+391CEC|Aquí te explico las *c1cartas\nde técnica*c0
+391D24|Y la otra, la *c2carta de\nefecto*c0
+391D50|Una, la *c1carta de técnica*c0
+391D6C|Las cartas de técnica son\nde dos grandes tipos
+391DA8|puedes *y¡perder!*s3 *s0\nasí que ¡ojo!
+391DF4|Si no recuerdas bien la *c1vida*c0\nde tu bicho...
+391E38|porque pierde quien se quede\nantes sin *c1vida*c0
+391E74|Es que en\nlos duelos
+391E8C|la *c1vida*c0 es un\nnúmero clave
+391EC0|Fíjate en la *c1técnica*c0 al\npersonalizar el mazo
+391F04|no podrá\ndominarlas
+391F24|cartas que piden 80 de\n*c1técnica*c0
+391F58|Por ejemplo, un bicho con solo\n20 de *c1técnica*c0
+391F90|que el número escrito\nen la carta
+391FC0|que la *c1técnica*c0\nsea mayor
+391FE0|Para que un bicho use bien\nuna técnica hay requisitos
+392018|Conviene personalizar según\ncada bicho
+39204C|Si tienes la carta\nperfecta
+392068|¡lanzará un *c2ataque*c0 más\nfuerte que los demás!
+3920A0|Si le pones esa\ntécnica al bicho
+3920C0|Es la llamada\n*c1superhabilidad*c0
+3920F0|Cada bicho tiene su\nespecial preferida
+392120|puede ser buena táctica\nganar a base de aguante
+392158|Usando varios\nefectos,
+39217C|a cambio el ataque\nbaja muchísimo
+3921AC|Este tiene muchísima\nvida, pero
+3921E0|Y el otro es el\n*c2superdefensivo*c0
+392214|¡Tumba al rival con\ntu gran ataque
+392244|antes de que te tumben!
+392258|la vida baja\nde golpe
+392280|El ataque sube\nmuchísimo, pero
+3922AC|Es una versión extrema\ndel tipo ofensivo
+3922E4|Uno es el\n*c2superofensivo*c0
+392308|Hay bichos con otros dos\ntipos de *c1carácter*c0
+39233C|Pero en realidad,\nen Mushiking...
+392360|*s2...
+39236C|Atacar o defender depende\ndel jugador
+392398|Con un ataque decente\ny vida decente
+3923D4|Y el punto medio es el\n*c2equilibrado*c0
+392408|puede que tarde\nen tumbar al rival
+392438|pero a cambio tiene\nmenos ataque
+39246C|tiene mucha\nvida
+39248C|Los *c2defensivos*c0 tienen\naguante a tope
+3924C8|Pero a cambio tienen\nmenos vida, ¡ojo!
+392504|Son bichos con un ataque\nexcelente
+39253C|Los *c2ofensivos*c0
+39255C|En Mushiking hay tres tipos\nde *c1carácter*c0
+392598|Cada bicho tiene su\n*c1carácter*c0
+3925D0|así que\nten cuidado
+3925F4|La carta que ibas a usar\n*y¡no vale!
+392624|Así que si no te fijas\nen la *c1fuerza*c0
+392654|Hay torneos solo con *c2bichos\nde fuerza 140 y 160*c0
+39269C|Torneos solo con *c2bichos\nde 100 y 120*c0 o
+3926DC|se usa mucho en\nlos torneos
+392704|Por cierto, este número\nde *c1fuerza*c0
+39272C|Bichos pequeños o grandes,\n¿cuál prefieres?
+39275C|*n*k1,
+392764|¡También valen las cartas\nde técnica potentes!
+39278C|Como su técnica\nes alta...
+3927B0|Tienen poco ataque\ny vida, pero
+3927DC|En cambio, los bichos de\n*c1fuerza*c0 baja
+392808|no pueden usar bien las\ncartas potentes
+39283C|Pero los de *c1fuerza*c0 alta\ntienen poca técnica
+39287C|más ataque\ny vida
+3928A4|Cuanta más *c1fuerza*c0,
+3928C4|Esa es la *c1fuerza*c0\ndel bicho
+3928EC|A la izquierda del nombre\nhay un número, ¿no?
+39291C|En la carta Mushi
+392930|Si su *c1marca*c0 es Papel,\n*c2Papel es la habilidad especial*c0
+392974|Mi querido kabuto\nblanco Grant
+392998|será la *c2especial*c0\nde ese bicho
+3929BC|Y la *c1marca de ventaja*c0\nde la carta...
+3929FC|¡Es la *c1marca de ventaja*c0!
+392A20|¿Sabías que hay una marca de\nPiedra, Tijera o Papel?
+392A58|En la carta, a la izquierda\ndel nombre del bicho
+392A80|Seguro que *n*k1\nda con su favorito
+392AB0|En Mushiking hay muchísimas\n*c1cartas Mushi*c0
+392AE8|Se puede decir que son las\n*c2estrellas de Mushiking*c0
+392B20|Al escanearla puedes\nluchar con ese bicho
+392B54|Un tipo es esta\n*c1carta Mushi*c0
+392B84|Hay dos grandes tipos\nde carta
+392BB0|En las cartas Mushiking
+392BC8|Si tienes una, prueba\na escanearla
+392C00|Si te dan estas cartas,\ntambién se escanean
+392C3C|Son cartas muy\nvaliosas
+392C5C|Se consigue reuniendo\n3 *c2cartas GP*c0
+392C90|*c1¡Carta Campeón Máximo!*c0\n(o *c1carta GC*c0)
+392CD8|Claro que también hay carta,\ny su nombre es...
+392D1C|¡Se llama así a quien ha\nganado *c2tres torneos*c0!
+392D58|*c2GC*c0 significa\n*c1Campeón Máximo*c0
+392D98|Y lo más increíble es\n*s2...*s0¡*c2GC*c0!
+392DD0|Puedes considerarlo un\nluchador muy fuerte
+392DFC|Quien la tiene ha ganado\nun *c2torneo oficial*c0
+392E40|*c1¡Carta Gran Jugador!*c0\n(o *c1carta GP*c0)
+392E88|La prueba de ser *c2GP*c0
+392EA8|Así llamamos a quien gana\nun *c2torneo oficial*c0
+392EE8|*c2GP*c0 significa\n*c1Gran Jugador*c0
+392F24|*n*k1, también eres\n*c1luchador Mushi*c0
+392F44|En ese sentido, yo soy\n*c1luchador Mushi*c0
+392F74|A quien lucha se le llama\n*c1luchador Mushi*c0
+392FB4|Haz *c1duelos Mushi*c0 con\nrivales variados
+392FF0|*n*k1, si vas a\nla sala de juegos
+393014|¡siempre hay rivales para\nun *c1duelo Mushi*c0!
+39304C|En Haneda los *c1duelos\nMushi*c0 arrasan
+393084|Así se llama al duelo\nentre personas
+3930B8|El *c1duelo Mushi*c0
+3930D8|¡El mundo de Mushiking\nse hará enorme!
+393100|¡Crea tus propias\n*c1personalizaciones*c0!
+393144|*n*k1,
+39314C|También es una *c1combinación*c0\nbastante potente
+393180|Parece una desventaja, pero
+39319C|A esta *c1combinación*c0 se le\nllama *c2máximo nivel*c0
+3931E4|La *c1combinación*c0 de Black\nno tiene ningún efecto
+393228| Tijera: Salto en Cruz\n Papel : Lanz. Sísmico
+393260| Bicho : Elefante Actaeon\n Piedra: Golpe Demoledor
+3932A0|Y la combinación\ndel doctor Black...
+3932CC| Tijera: Rompe empate\n Papel : Superlanz. Tornado
+393308| Bicho : Kabuto blanco Grant\n Piedra: Última fuerza
+393338|Por cierto, mi *c1combinación*c0\nes así
+39336C|Esa forma de montarlo es\n*c1personalizar*c0
+3933A0|«Cómo montar\n el mazo»
+3933C4|Crea tu *c1mazo*c0 y disfruta\nde Mushiking
+393400|puedes crear\nun *c1mazo*c0
+393424|En la *c2pantalla de estado*c0\n(botón SELECT)
+39345C|puedes dejarlo hecho
+393478|Así que dejas preparadas\ncuatro cartas
+3934B0|es bastante pesado, ¿no?
+3934CC|Elegir cuatro cartas\nen cada duelo
+393500|A esa combinación se le\nllama *c1mazo*c0
+393538|Escaneas cuatro cartas\ny luchas, ¿no?
+39356C|tres *c2cartas de técnica*c0
+39358C|una *c2carta Mushi*c0 y
+3935AC|Mushiking
+3935BC|así es como va
+3935D4|En una frase:*s3 *s0\n«¡Mete tu *c1habilidad especial*c0!»
+393604|La clave para ganar
+393620|¡puede decidirlo todo\nde un golpe!
+393654|Si esa técnica\nacierta,
+393670|La *c1habilidad especial*c0 es la técnica\ncon más ataque
+3936B0|Esa es la *c1habilidad especial*c0\nde tu bicho
+3936DC|El icono más grande y\nbrillante
+393714|La más fuerte es,\nclaro, la *c1habilidad especial*c0
+393754|En el duelo, Piedra, Tijera y\nPapel tienen su técnica
+393790|Y *c1gana quien deje antes\nsin vida al rival*c0
+3937D0|levanta al rival\ny lo lanza
+393804|Si ganas con Papel, sale un\n*c2lanzamiento*c0
+393838|una presa que estruja\nal rival
+393868|Si ganas con Tijera, sale una\n*c2pinza*c0
+3938A0|golpes que hacen volar\nal rival
+3938E0|Si ganas con Piedra, sale un\n*c2golpe*c0
+393920|El que gana ataca\ncon su técnica
+393950|En Mushiking ambos juegan\na piedra, papel o tijera
+393984|Vas escaneando cartas y\nempieza el duelo
+3939CC|Elige el que quieras\nde tus mazos
+393A00|Si ya tienes un mazo\nhecho,
+393A2C|Potencia todo lo que puedas\nantes de luchar
+393A60|Se puede jugar sin escanear\ncartas, pero
+393A9C|empieza\nel duelo
+393AB4|Al escanear las tres\ncartas de técnica
+393ADC|Y una\ncarta Mushi
+393AF8|La *c1tabla de afinidad*c0\nayuda a elegir
+393B30|En ese caso,\narriba a la derecha
+393B4C|Y escanea las técnicas que\nvayan con ese bicho
+393B90|Primero escanea la carta\nMushi que quieras
+393BC8|Una de Piedra, Tijera y Papel:\nson tres
+393BFC|¡Puedes elegir hasta\ntres cartas de técnica!
+393C30|En Mushiking, para\ncada bicho
+393C54|¡Escanea tus\ncartas Mushiking!
+393C78|Elige\n*c2«Elegir mazo»*c0
+393C9C|Si quieres usar un mazo\nya preparado
+393CD0|*c2«Elegir carta»*c0
+393CEC|Si quieres elegirlas\nde una en una
+393D14|¡Y te llevas una\n*c1carta Mushiking*c0!
+393D40|En Haneda no se usa dinero,\nsino monedas de duelo
+393D80|Cuando tengas rival,\necha la moneda
+393DB4|Y busca\nun rival
+393DD4|Para jugar, ve primero\na la sala de juegos
+393E0C|¡Haz una técnica brutal\ny deja a todos de piedra!
+393E40|Duelos espectaculares\ncon gráficos realistas
+393E70|y tu bicho aparece\nen pantalla
+393E98|Y al escanear la carta\nen la máquina
+393ED0|¡Reúne muchas y crea\nbichos fuertes!
+393EFC|¡Contiene técnicas\ngeniales!
+393F20|La carta lleva datos de\nbichos del mundo...
+393F4C|siempre recibes una\n*c1carta Mushiking*c0
+393F88|Al jugar
+393FA0|Un juego de lucha de bichos\nde las salas de juegos
+393FD8|*c2«Mushiking»*c0
+393FF8|¡Ven cuando quieras!\n¡Te espero!
+394020|Pues si quieres\npreguntar algo más
+394048|Ja, ja. ¿Te ha servido?
+394064|¿No tienes más\npreguntas?
+394088|Hasta otra
+39409C|Huy, me llaman
+3940B8|Dr. Nebu...\n¡Ya es la hora!
+3940DC|Ahora tengo reunión de Mushiking
+3940FC|Ahora estoy en plena\ninvestigación
+39412C|Ja, ja.\nPues otro día
+394154|¿Sobre qué\nquieres saber?
+394188|(Si no tienes más preguntas,\n pulsa el *c1botón B*c0)
+3941C8|*n*k1, ¿qué\nquieres saber?
+3941F0|¡Bienvenido a mi cuarto!
+39420C|*n*k1,\nhola

@@ -1,0 +1,292 @@
+48F920|Seguro que ni le importa\ny se pone morado de meriendas, Kuwa
+48F960|No... pensé que al Rey Kuwa solo\nlo llamaban y le daba rabia, Kuwa
+48F9A0|¿Y el Rey Mushi...?
+48F9BC|A estas horas el Rey Mushi...
+48F9D8|¡Nos han llamado como\ninvitados especiales, Kuwa!
+48FA04|Como es un torneo de solo ciervos\nvino el Rey Kuwa
+48FA54|Gracias por los\nelogios, Rey Kuwa
+48FA84|¡Como esperaba, el señor *n\nes un mushibattler especial, Kuwa!
+48FABC|¡Ah! ¡Rey Kuwa!
+48FB30|¡Torneo oficial de *c2Sakaeya*c0\ninscripciones abiertas!
+48FB94|Haremos un torneo con\nuna restricción especial
+48FBC0|Aquí, en *c2Sakaeya*c0
+48FC04|En *c2Sakaeya*c0
+48FC64|(Yo estoy muy, muy\n rabiosa)
+48FC90|Entonces... lo de ahora\nes la segunda victoria, ¿no?
+48FCC0|¿Eh? Pero lo de ahora\nera la segunda ronda, ¿no...?
+48FCF4|He perdido\ncontra Katherine...
+48FDBC|B-bueno, si me esfuerzo\nen el próximo torneo...
+48FDE8|¡Je, je! ¡He ganado\na Katherine!
+48FE40|(¡No hace falta que\n lo digas tú!)
+48FE6C|¿Cómo\nes eso?
+48FE84|¿Eh? Sí...\nAsí es, pero...
+48FEB0|Me alegra que me alabes,\nRey Kuwa
+4906C0|(¿De qué estará\n hablando?)
+4906F8|(¿Sucesor del Dr. Nebu?)
+490718|¡Hágame\nsu sucesor!
+490748|Si sigo así\ny gano
+490768|¡Dr. Nebu!\n¡He ganado!
+490866|Si sigo ganando\nme voy a meter en un lío
+490BB8|(En la montaña no hay\n Mushiking, pero...)
+490C08|¡Cuanto antes, mejor!\n¡Vamos!
+490C24|¡Ahora me voy a la montaña\na entrenar!
+490C4C|*y¡No me perdono\na mí mismo!
+490C70|Perder en un combate\nentre bichos pequeños...
+490FE8|«Quien te sucede»\n¡soy yo!
+49103C|¡Como *c1GP*c0\nno puedo perder!
+49106C|En este torneo entre\nescarabajos pequeños...
+4913F8|¡Todos!\n¿Estáis preparados?
+491418|¡Hola a todos!\n¡Otro torneo oficial empieza!
+491538|(¿Tendrá efecto ver bichos\n de verdad en el combate?)
+491574|¡Uf!\nPor poco gano
+492C8C|Si ganas\nte dan cosas buenas
+492CB4|Así es, Nao
+494568|Su nombre es...\n¡el jugador *n!
+49458C|¡Se puede decir que ha\nnacido una nueva estrella!
+4945BC|¡Aquí, de la Tech Cup!\n¡De *c2Tech Arena*c0...!
+4945F4|¡Tres victorias en esta Tech Cup\nes de temer!
+494F78|Si lo piensas bien\nquizá te salga bien
+494FAC|El segundo bicho también\nhay que pensar el del rival
+494FE0|Si elaboras la estrategia\nquizá te salga bien
+495014|Piensa bien las ventajas\nde ganar y perder
+49503C|Si el primero es un ciervo\nel segundo solo puede ser un kabuto
+495074|En el segundo hay que\nusar un ciervo
+4950A8|Por eso, si usas un kabuto\nen el primero...
+4950DC|Solo puedes usar un kabuto\ny un ciervo
+495114|En un solo combate...
+495130|«Torneo Kabuto-Ciervo»\nes que
+495150|¿Quieres que te explique\nel «Torneo Kabuto-Ciervo»?
+49517C|¡Es el «Torneo Kabuto-Ciervo»!
+496650|¡Queso, Kuwa!
+496664|¡Queso, bicho!
+4966C4|(Aunque creo que no lo harán)
+4966E4|(Seguramente en Haneda City\n ese torneo...)
+496710|¡Honey solo tiene que venir\nal torneo de abejas, bicho!
+49674C|Perdón, Honey, pero aquí\nlo animamos los dos, Kuwa
+496790|¿Qué tal? ¿Son los invitados\nespeciales perfectos?
+4967C0|Es un torneo Kabuto-Ciervo\nasí que vinieron los dos
+496804|¿Pero cómo es que el Rey Mushi\ny el Rey Kuwa están aquí?
+496844|El señor *n\nda un poco de miedo, Kuwa
+496874|¡Increíble, bicho! ¡Otra vez\nha ganado el torneo oficial!
+4968BC|Al Rey Mushi...
+496E1C|(Seguramente en Haneda City\n ese torneo no...)
+496ED0|Fuera hace frío\nasí que no te resfríes
+496F08|¿No ibas a ir\nal *c2santuario*c0?
+496F3C|¿No habías quedado\ncon tus amigos?
+496F6C|¿Eh?\nPor cierto, hoy es
+496F88|  *c2*n ha\n  recibido el aguinaldo
+496FB0|Toma\neste es tu aguinaldo
+496FCC|*n\n¡Feliz Año Nuevo!
+497074|¡Parece que este año será\nmuy bueno! ¡Estupendo!
+4970B4|¡Bien! ¡*c1Gran bendición*c0!\n¡Qué comienzo de año!
+4970EC| *c2¡Todo va viento en popa!\n *c1GC*c2 ¡quizá no sea un sueño!
+4971DC|¡Oh! ¡*c1Bendición media*c0!\nParece que será un buen año
+497218| *c2En mushibattle puedes esperar\n un año de grandes éxitos
+49725C| *c2¡Parece que será un año\n bastante bueno! *c1Bendición media
+4972B4|Este año podrás esforzarte\nsegún tu esfuerzo
+497350| *c2¿Este año será bastante bueno?\n *c1Bendición*c2, dice
+4973DC|Mmm, ¿es un año un poco bueno?\nUn poco...
+4974B8|  *c2Tu suerte   de este año
+497504|Este año parece que\nhay que bajar la guardia...
+49756C| *c2Quizá este año sea solo un\n poco bueno: *c1Poca bendición
+497604|H-hoy... parece que este año\nserá flojo
+49763C| *c2Es que este año hay mala suerte\n ¿será un año de aguantar?
+49773C| *c2Quizá haya días sin ganar\n ¿un año de resignación?
+4977F0|  *c2Tu suerte\n  de este año es...
+497824|¿Estoy en otra fila que Ryota?\nBueno, a sacar mi papelito
+497860|¡Probemos a sacar un papelito!
+49787C|Ya que hemos\nvenido al *c2santuario*c0
+4978A8|¿Estás en mi misma fila?\nQue salga buena suerte
+4978E0|¿Estoy en otra fila que los demás?\nBueno, a sacar mi papelito
+49791C|Vaya, estoy en tu misma fila\n¿Qué saldrá?
+497954|¡Qué colas hay para el papelito!\n¿En cuál nos ponemos?
+49798C|Ya que hemos venido al *c2santuario*c0\n¡a sacar un papelito!
+4979CC|¡Felicidades!
+4979DC|*n*k1\n¡Feliz Año Nuevo!
+4979FC|¡Parece que este año\nserá muy bueno! ¡Bien!
+497A34|¡Guau! ¡*c1Gran bendición*c0!\n¡Qué comienzo de año!
+497AA4|¡Oh! ¡*c1Bendición media*c0!\n¡Parece que será un buen año!
+497ADC|¡Depende del esfuerzo!\nIntentaré esforzarme
+497B78|Mmm, es un año un poco bueno...\nUn poco...
+497C14|H-hoy... parece que este año\nserá flojo
+497C4C|¿Estoy en otra fila que Ryota?\nBueno, a sacar mi papelito
+497CF4|(H-hu*s3 *s0huyamos)
+497D10|¡Eh, ¿quién está ahí?!*y\n¡Atrapadlo!
+497D48|(¡Ay, no!)
+497D58|  *y¡Pum!
+497D68|La próxima reunión es el 26\ndel mes que viene en *c2Sakaeya*c0
+497DA4|La próxima reunión es el 29\ndel mes que viene en *c2Sakaeya*c0
+497DE0|La próxima reunión es el *c118\ndel mes que viene*c0 en *c2Sakaeya*c0
+497E20|La próxima reunión es el *c127\ndel mes que viene*c0 en *c2Sakaeya*c0
+497E60|Club secreto\n*c1Insector 5*c0 *y¡formado!
+497E98|...Y así\naquí nosotros...
+497EC4|¡Es Noboru,\nde mi misma clase!
+497EE4|¿Habrá alguien en el *c2colegio*c0\nun domingo?
+497F0C|(H-hu*s3 *s0¡huyamos!)
+497F2C|(¡Ay, no!)
+497F40|Es Noboru,\nde mi misma clase
+497F60|¿Habrá alguien en el *c2colegio*c0\nun domingo?
+497FF8|(¿Paz de los bichos? ¿*c1Insector 5*c0?\n Sinceramente, es un misterio...)
+498044|¡*c1Insector 5*c0 protegerá\nHaneda City!
+498084|¡Bien, lo logré!\n¡La paz de los bichos está a salvo!
+4980C0|(¿Q-qué será\n todo esto...?)
+4980E8|Pero ya se retira *c1Amarillo*c0...\n¡Hasta luego!
+498128|La próxima vez es el *c129 de enero*c0\nen el *c2parque marino*c0
+49815C|Como perdí\nte diré el lugar acordado
+498190| *s1*c218 dic.*s0 *s1*n*s0\n *s1*c1Insecto Amarillo*c2 vencido*s0 *s1¡Victoria!
+4981E0|¡Te voy a\n*y derrotar!
+498200|Antes de que lleguen todos\neste *c1Insecto Amarillo*c0
+498238|¡¿Y-Yoshito?!\n¡¿De qué hablas?!
+498260|¡Eh, tú! ¿Vas a molestar\na *c1Insector 5*c0?
+4982A4|Mmm, ¿con quién jugaré\nhoy a Mushiking?
+4982D8|Creo que hoy había quedado\nen *c2Sakaeya*c0...
+498318|(¿Q-qué será\n todo esto...?)
+498340|¡¿Y-Yoshito?!\n¿Qué es eso de molestar?
+498368|¿Con quién jugaré\nhoy a Mushiking?
+498394|Creo que hoy había quedado\nen *c2Sakaeya*c0...
+49843C|(¡¿Yo, esbirro del mal?!\n E-espera un momento)
+498478|¡A un esbirro del mal como tú\nno le entrego Haneda City!*y
+4984B8|Je, je, je, así protegeré\nHaneda City del mal
+4984F0|(Por cierto...\n ¿quién será el jefe?)
+498520|Y el *c1Rosa*c0\nse marchita con esplendor
+498554|La próxima, el *c126 de febrero*c0\nnos reunimos en el *c2hospital*c0
+498590|M*s3 *s0me han vencido...\nJefe... perdóname...
+4985CC| *s1*c229 ene.*s0 *s1*n*s0\n *s1*c1Insecto Rosa*c2 vencido*s0 *s1¡Victoria!
+498618|*y¡Seré tu rival!\n¡A combatir!
+498644|Si molestas a *c1Insector 5*c0\n¡*c1Insecto Rosa*c0!
+498688|¡¿Hitomi?!\n¡¿Qué dices?!
+4986B4|¡Eres tú quien nos apunta*s3 *s0*y\na *c1Insector 5*c0, ¿verdad?!
+4986FC|Por cierto, nunca he visto\nel espectáculo de delfines...
+49873C|Creo que hoy era el\n*c2parque marino*c0, pero...
+49877C|(¡¿Yo, esbirro del mal?!\n ¡Eso es absurdo!)
+4987B8|(Por cierto...\n ¿quién será el jefe?)
+4987E8|¡¿Hitomi?!\n¡¿Qué te pasa?!
+498814|¿Por qué solo juega a Mushiking\nsin ver pingüinos ni nada?
+498858|Creo que hoy era el\n*c2parque marino*c0...
+498900|(¡¿Desorden en el mundo Mushiking?!\n ¡¿De qué hablan?!)
+498940|¡No permitiré desorden\nen el mundo Mushiking!
+498968|¡Ja, ja, ja!\nMientras exista *c1Insector 5*c0
+498994|(Hasta la abuela Taeko\n participa...)
+4989C8|¡Aunque pierda, *c1Insector 5*c0\nes eterno! ¡Ja, ja, ja!
+498A18|La próxima nos reunimos\nel *c126 de marzo*c0 en el *c2santuario*c0
+498A54|Vaya, vaya, he perdido
+498A70| *s1*c226 feb.*s0 *s1*n*s0\n *s1*c1Insecto Plata*c2 vencido*s0 *s1¡Victoria!
+498AC0|Este *c1Insecto Plata*c0\nserá tu rival
+498AF0|Las ambiciones de *c1Insector 5*c0\nson nobles
+498B24|¡Ah!*s3 *s0*y¡Tú eres...!
+498B3C|Quién lo llamó el tercero...
+498B60|¿Habrá venido hoy\nel Dr. Black...?
+498B90|¿Quién aparecerá\nhoy?
+498BB4|(...¡¿Lo de que no está\n permitido soy yo?!)
+498BF0|(Hasta la abuela Taeko era\n de *c1Insector 5*c0...)
+498C30|¡¿Eres tú*y de verdad?!
+498C48|¿Por qué irá el Dr. Black\nal *c2hospital*c0?
+498C88|Hoy dijo que\nsería en el *c2hospital*c0...
+498D24|(¿*c1Insector 5*c0\n es la justicia?)
+498D54|Siempre se acaba\nganando
+498D78|¡Ja, ja, ja!\nLa justicia y *c1Insector 5*c0
+498DA4|(Si hablamos de un jefe\n irascible, seguro que es...)
+498DD4|¿Hay que confiar en el jefe?\nPero el jefe es irascible...
+498E18|La próxima reunión: *c130 de abril*c0\nen la *c2mansión del Dr. Black*c0
+498E60|Ugh... si he perdido\nno hay remedio
+498E8C| *s1*c226 mar.*s0 *s1*n*s0\n *s1*c1Insecto Rico*c2 vencido*s0 *s1¡Victoria!
+498ED8|¡*c1Insecto Rico*c0\nte derrotará!
+498F10|Una vez conocido nuestro secreto\nno te dejaremos ir así
+498F58|¡Yoshinobu!
+498F68|Es un estudiante que me ayudó\nen los exámenes
+498FA8|El *c2santuario*c0 a finales de marzo\ntiene más gente de la que creía
+498FE8|Hoy es aquí\nhay más gente de la que creía
+499018|(No sé si *c1Insector 5*c0\n es la justicia con esto)
+499060|(Estar bajo un jefe irascible\n debe ser un trabajo horrible)
+4990A0|¿Eh? En esta época\nhay bastante gente
+4990D4|Hoy es aquí\nhay bastante gente
+49916C|(¡¿Eh?! ¿¡Hay que esperar\n diez años más!?)
+4991A8|*y１¡Te faltan diez años!
+4991C4|Hmph, ¿quieres ganar a este\njefe de *c1Insector 5*c0?
+499204|(¿Quién será\n el verdadero jefe?)
+49922C|(No sé qué es, pero\n quizá convenga ir)
+499268|El *c125 de junio*c0 en el *c2colegio*c0\nse aclarará todo
+4992AC|Pero aún te espera\nel verdadero jefe
+4992E0|¡Ugh! ¿Se han acabado\nmis ambiciones?
+49930C| *s1*c230 abr.*s0 *s1*n*s0\n *s1*c1Insecto Hermano*c2 vencido*s0 *s1¡Victoria!
+49935C|¡T*s3 *s0*y¡Tú eres...!
+49937C|¡Si gana este *c1Insecto Hermano*c0\n*ycallarás!
+4993C0|¡Exacto! Te hiciste pasar por Noboru\ny *ymetiste a todos!
+499408|¡T*s3 *s0¡Tú...!
+499420|Je, je, je, por fin\nhas llegado hasta aquí
+499424|Hmph, por fin\nhas llegado hasta aquí
+499458|Dicen que el Dr. Black es fan\nde Katherine, ¿será verdad?
+499498|Dicen que su comida favorita\nson los brotes de soja
+4994DC|Dijeron que el jefe\nvendría o no vendría
+499508|(¿Por qué combatía yo con\n *c1Insector 5*c0?)
+499554|(¡¿El verdadero jefe?!\n ¿Quién será?)
+499590|(Aún no sé nada\n de todo esto)
+4995C8|¡Ah!*s3 *s0*y¡No serás...!
+4995EC|¡Ah!*s3 *s0¡Tú!
+499604|Dicen que el Dr. Black es fan\nde Katherine
+499644|¿Por qué le gustarán tanto\nlos brotes de soja al Dr. Black?
+499684|¿E-es por fin\nla aparición del jefe?
+499718|(¡Esa pose del Dr. Black\n me saca de quicio!)
+499754|¡No pudiste!\n*y¡Ja, ja, ja, ja!
+499780|Revelarte el secreto\nde *c1Insector 5*c0
+4997BC|¡Enhorabuena!\n¡*n!
+4997D8|¡Te concedo el título\nde *c1Insecto Destructor*c0!
+49981C|Bueno, no hay premio\npero a ti
+499844|Hmph, la perdición de un\npobretón tampoco está mal...
+499884|A mi edad, poder participar\nen un juego así fue divertido
+4998C4|¡Por eso nos esforzamos\npara mantenerlo en secreto!
+4998F8|Pero si se revela esto\nperdería la gracia, ¿no?
+499940|Por cierto, la otra vez solo\nimité yo a Takeru
+49997C|En realidad esto lo hacíamos\nnosotros como un juego
+4999BC|*y¡Ja, ja, ja! ¡*n!\n¡Enhorabuena!
+4999E4|¡Ahora respóndeme!\n¡¿Qué es *c1Insector 5*c0?!
+499A28| *s1*c225 jun.*s0 *s1*n*s0\n *s1*c1Insecto Negro*c2 vencido*s0 *s1¡Victoria!
+499A78|Ugh*s3 *s0pues entonces*s3 *s0\n*y¡*c1Insecto Negro*c0 será tu rival!
+499ACC|¡Descubriré el secreto\nde *c1Insector 5*c0!
+499B04|¡Pero primero *y*n!\n¡Tendrás que vencerme!
+499B34|¡Nosotros, *c1Insector 5*c0\ndeclaramos aquí su disolución!
+499B74|¿Quién será el verdadero\njefe?
+499B9C|(¡La cara del Dr. Black\n me da mucha rabia!)
+499BD8|¡Ahora responde!\n¡¿Qué es *c1Insector 5*c0?!
+499C18|¡Me vas a contar el secreto\nde *c1Insector 5*c0!
+499C50|¿Quién será el verdadero\njefe?
+499CE0|Rincón
+499D10|Esta noche, buenos sueños\na todos. ¡Feliz Navidad!
+499D44|Bueno, vamos\ndejándolo aquí
+499D78|Hmph, en esta ciudad\nsolo puede ser él...
+499DB8|(¿Eh? No sé quién era\n pero se ha ido)
+499DF0|(Ya veo, eres tú...\n Esto se pone interesante)
+499E30|¡Ug... qu... qu...\n¿Quién eres?
+499E68|¡He ganado por cabeza, suerte\no por habilidad!
+499E9C|¡Bien! ¡Gana Katherine!
+499EC0|Ugh, la próxima vez\n¡déjame ganar a Katherine!
+499F00|¡Miau! ¡*n!\n¡Injusto!
+499F24|Pero yo también te pude ganar\ncon habilidad...
+499F64|Hmph, gracias por\ndejarme lucirme...
+499FA4|Vaya... ¿lo arreglo\ncon un saludo?
+499FD4|¡Eh, eh! ¡No me avergüences\ndelante de todos!
+49A014|¡Con esto devuelvo la deuda\ndel combate! ¡Empatados! ¡Ja, ja!
+49A05C|¡He ganado! ¡He ganado!\n¡Gané yo!
+49A08C|Pero es solo una fiesta\nsolo un juego, ¡ja, ja, ja!
+49A0EC|(Desde aquí, Densuke avanzó\n por el camino de la gloria)
+49A134|¡Ura, ura, ura! ¡He ganado, que sí!\n¡Le toca al «cuaderno de leyendas»!
+49A17C|(Juró vengarse con la rabia\n de haber perdido contra Seiya...)
+49A1C4|¡Ugh... debo apuntarlo\nen el cuaderno...!
+49A1F4|Yo creo que soy fuerte\nPues probemos un poco
+49A238|Hmph... ¿eres bueno\nen mushibattle?
+49A264|¡Gracias, me divierto!\n¡Y Mushiking también!
+49A2A4|¡Guau! ¡Yoshinobu es rico!\n¡Alquilar unos grandes almacenes!
+49A2E0|Qué detalle de los dioses\nelegirme a mí
+49A324|¡Oh! Bienvenido a la fiesta\n*c1Dr. NEBU Masters
+49A360|¡Aquí recupero lo que perdí\nante todos!
+49A3A4|*y¡Ja, ja, ja!\n¿Qué es esto? ¡Ah, *n!
+49A3CC|¡Un duelo romántico entre rivales\ntambién es *yuna locura, que sí!
+49A410|¡Vaya! ¿También aquí\naparece la rival?
+49A444|Yo también jugaré a Mushiking\n¿en qué fila me pongo?
+49A480|¡Guau! Todos ya han\nempezado a jugar a Mushiking
+49A4B4|¡Hoy disfruten Mushiking\ncon todas sus fuerzas!
+49A4F8|Hoy hemos alquilado *c2Sakaeya*c0\npara una fiesta de Mushiking
+49A540|¡Bienvenidos a la fiesta de Navidad\norganizada por mí, que soy rico!
+49A57C|(¿Eh? Al acabar el combate\n se ha ido)
+49A5B0|Yo también quiero jugar\nPero, ¿en qué fila me pongo?
+49A5EC|¡Guau! Todos ya están\njugando a Mushiking

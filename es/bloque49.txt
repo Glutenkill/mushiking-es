@@ -1,0 +1,328 @@
+444984|(Quién iba a pensar que el Dr. Nebu\n diría esto a estas alturas...)
+4449DC|Esto se está poniendo\nmuy serio...
+444A38|¡Ese *n no es un\nchico cualquiera, ¿eh?!
+444A70|¡Guau!\n¡Increíble!
+444A88|¡Eso quiere decir que lo ha\ndeclarado «un genio»!
+444AC4|Si el jugador *n\ngana este torneo
+444AF0|¡Que el Dr. Nebu diga esto*s3...*s0\n¡nunca lo esperábamos!
+444B34|¡¿Qué es esto?!
+444B60|E-eso es... en una palabra*s3...*s0\n¡genio!
+444BC4|*n*k1\nel talento individual
+444BE0|...¿Qué es?
+444C00|Aun así, si *n*k1\nganase este torneo
+444C38|Ha llegado\ntan lejos
+444C5C|Ahora, con una victoria más\nserá *c1GC*c0
+444C7C|Hasta ahora ha ganado torneos\na una velocidad increíble
+444CB4|Significa que esta Tech Cup\nno se gana fácilmente
+444CEC|Incluso\n*n*k1
+444D00|Veamos... lo primero que\npuedo decir es
+444D28|Para el Dr. Nebu es, en el sentido\nestricto, un discípulo, pero
+444D6C|El jugador *n es también\n*c1Dr. NEBU Masters*c0
+444DA0|¿Qué opina el Dr. Nebu?
+444DBC|¡Guau, increíble!
+444DD4|¡Entonces el rumor de que es\ndiscípulo de Johnny era cierto!
+444E08|¡Así que\n*n...!
+444E20|Murmullo
+444E28|¡Le envía ánimos personales\nal jugador *n!
+444E5C|¡Vaya! Johnny dice
+444E78|*n*k2\n¡ánimo!
+444E8C|Creo que esta vez también tiene\nfuerza para ganar el torneo
+444ECC|*s2(....)
+444EDC|¡No era rumor, era verdad!
+444F00|¡Oh! Entonces eso de que es\ndiscípulo de Johnny
+444F34|En realidad Johnny\nha entrenado a *n*k2
+444F6C|No sería justo\npor eso no lo mencioné
+444FAC|Así es...
+444FC0|En ese sentido\nJohnny, ¿qué opina?
+444FE8|Se dice que ha vivido combates\nque pasarán a la leyenda
+445028|Aun así\nya varios...
+445048|Será un combate\nduro, pero
+44506C|Y además, para él la Tech Cup\nes su primera participación
+4450A4|¡El jugador *n!
+4450B4|Y a quien llaman\ndiscípulo de Johnny
+4450DC|Es *c1Dr. NEBU Masters*c0 y
+445104|¡Pero hay otro jugador\nque también destaca!
+445140|Gracias\na los dos
+445164|El tema será\ncómo luchar
+44518C|Cuando se enfrente a Akira\ncon quien no congenia
+4451CC|En realidad, salvo contra Akira\ncasi no ha perdido
+445208|Se tiende a pensar que ha bajado\nde forma últimamente, pero
+445244|Dr. Nebu*s3 *s0no hay que\nolvidar a Takuma
+44527C|¿Quién parará a Akira?*s3 *s0\nTambién es un punto clave
+4452C0|Uno de los temas del torneo\nes «¡Stop a Akira!»
+445300|¿Esta vez también mostrará su\nfuerza y brillará con gloria?
+445344|Akira, que últimamente\ncasi no pierde
+44537C|Hay que prestar\natención a Akira
+4453A0|Quien actualmente es\nel jugador más fuerte de Haneda City
+4453D0|Así es\nlo primero, sin duda
+4453F4|¡Que nos presenten lo más\ndestacado de esta Tech Cup!
+445438|Bien\nentonces, ustedes dos
+445454|Esperamos de todos\ncombates intensos y apasionados
+44548C|Lo haremos junto\ncon el Dr. Nebu
+4454C0|Hoy Johnny comentará\nlos combates del torneo
+4454EC|Soy Johnny Mushiking
+445508|B*s1 *s0u*s1 *s0e*s1 *s0n*s3.*s0as!
+445538|¡Bien, todos!
+44555C|¿¡V-va a participar en el torneo!?
+44557C|¿¡Ha venido Johnny!?
+44559C|¡Johnny!
+4455B4|¡Es Johnny Mushiking!
+4455D0|El mushibattler\nerrante más fuerte
+4455F0|Que no se dejaba\nver...
+445618|¡Nada menos!\nQue hasta ahora no se dejaba ver
+445644|Bien\ny el segundo invitado es...
+44566C|(Si no se gana\n no tiene gracia)
+445694|(...Hmph)
+4456BC|¡Hagámoslo\nentre todos!
+4456E0|¡Un torneo de Mushiking\nmaravilloso, ganes o pierdas!
+445718|¡Espero un combate\nde un nivel altísimo!
+445754|Hoy\nvoy a ahora a ustedes
+445770|Gracias por la presentación\nSoy el Dr. Nebu
+4457A4|Ja, ja, hola
+4457B8|¡Es algo\nmuy fresco en la memoria!
+4457D8|El tremendo combate de hace poco\ncon el Dr. Black también
+445818|El joven líder apasionado del\n*c2Instituto Mushiking*c0, conocido...
+445860|¡Primero\nla presentación del primero!
+445880|¡Tendremos\nsus comentarios!
+4458A4|Y hoy, lo más destacado lo\ncomentarán dos invitados especiales
+4458E4|¡Y esta Tech Cup\ntiene un montón de atractivos!
+445920|Pero, es cierto\n¡ya es casi la hora de empezar!
+445954|¡Chicos\nos estáis pasando!
+445970|Y aún\nno ha empezado nada...
+445994|Eh, eh
+4459B4|Es que\nno hay remedio, bicho
+4459D8|D-dejar la limpieza\npara después...
+445A20|¡Entonces\ncuanto antes, mejor, Kuwa!
+445A48|¡C-claro*s2...*s0\nes la Tech Cup, bicho!
+445A80|¿Qué te inquieta, Kuwa?
+445A98|¡Hay que resolver\nlo que nos inquieta, bicho!
+445AD0|¿Qué hacemos, Kuwa?
+445AEC|E*s3 *s0eso\n¡es grave, Kuwa!
+445B10|¡Me inquieta tanto...\nque no me concentro, bicho!
+445B50|¡Claro... me inquieta, bicho!
+445B70|¿Te inquieta, Kuwa?
+445B8C|El Rey Kuwa se ha cansado\nde limpiar solo ventanas, Kuwa
+445BBC|Estoy cansado de\nlimpiar solo baños, bicho
+445BE0|Je, je, hasta luego
+445BF8|«Pecho fuera, con valor»\n¡no lo olvides!
+445C28|¡Aunque estés al borde del abismo\nno te desanimes!
+445C60|¿Vale?
+445C68|Te espero\nen *c2Tech Arena*c0
+445C8C|Hoy es el gran día\nde *n
+445CB4|Unas palabras\nmaravillosas del señor
+445CD4|*n también\nrecuérdalas
+445CEC|Aunque el señor no esté\ntengo que esforzarme
+445D24|Esas palabras\nson para mí
+445D44|«Pecho fuera, con valor»
+445D68|Pero esas palabras...
+445D84|Desde entonces, el Dr. Black\nde verdad se fue
+445DBC|Ja, ja, no pasa nada
+445DD0|El Dr. Black...
+445DE8|E-es que...\nel otro día...
+445E2C|Hoy te animaré\nen *c2Tech Arena*c0
+445E60|¡He hecho\nmuchos amigos!
+445E88|Desde que\njuego a Mushiking
+445EA8|...Pero todos\nme invitaron
+445ED8|Yo era tímida\ny no tenía amigos...
+445F14|H-hoy es... bueno...\nánimo...
+445F48|E-esto...\nMaestro *n
+445F64|Entonces\nte espero allí
+445F84|...Ánimo... ¿eh?
+445FA0|Bueno, en fin...\nes que... cómo decirlo...
+445FC8|Aunque yo no pude\nayudarte mucho
+445FFC|Se pondrá a prueba el fruto\nde lo que entrenamos
+446034|Por fin... nosotros, siempre en\nel *c2parque marino*c0
+446068|Eh\nhoy es eso, ¿no?
+446080|Si llegas tarde de verdad\nno tiene gracia
+4460B4|Bueno, vamos ya
+4460D4|No te voy a dejar\nabatido antes del torneo
+446100|Es que hoy eres uno de los\nprotagonistas de la Tech Cup
+446134|Al fin y al cabo\n*n*k2 es
+44614C|Cómo me voy a enfadar
+446164|Ah, no, es que...
+44617C|¿Porque *n*k2\nllegó tarde?
+446198|¿Que yo me enfado?
+4461C0|No, a mí me da igual, pero\nme preocupa quien espera más allá
+4461FC|P-perdón
+446208|Qué tarde\n*n*k1
+446238|¡Date prisa o\nRyota se enfadará!
+446268|¡Anda! Yo también\nestaba con prisa
+44629C|Bueno, hasta luego\nNos vemos en *c2Tech Arena*c0
+4462CC|Como invitado especial
+4462E4|Yo también tengo que irme\nme esperan en *c2Tech Arena*c0
+446328|¡Vaya!\n¡Qué hora es ya!
+446348|(El Dr. Nebu*s2...*s0\n no lo sabrá)
+4463BC|(Del Dr. Black\n a Aoi...)
+4463EC|(Y\n eso, en realidad...)
+446410|(Eso era un ánimo de Aoi\n para el Dr. Black)
+44644C|¡Pecho fuera! ¡Con valor!
+446470|Eh... eso es...
+446488|Quizá le venga bien\na *n*k1 ahora
+4464B4|«Pecho fuera, con valor»\nLas palabras de esa niña
+4464EC|Pero no hay que acobardarse\nantes de empezar
+446528|Es un torneo donde participan\njugadores de nivel muy alto
+446564|Bueno, es cierto que la Tech Cup\nentre las de Haneda City
+446598|¡Vaya!\nQué acobardado estás
+4465B8|Hasta que no pruebas\nno puedes saberlo
+4465E8|Pero bueno\nel mushibattle, claro
+446608|Ja, ja, qué opinión más sincera
+44662C|Pero tener confianza\nno es nada malo
+446668|Ja, ja, qué seguridad\nbuena tienes
+446690|¿Qué tal?\n¿Crees que ganarás?
+4466AC|El *c1Campeón Máximo*c0
+4466D0|Si ganas esto, por fin\n*n*k1 también
+4466FC|...Hoy por fin es\nla Tech Cup
+446728|¡Ja, ja, ja!
+446734|E-eso es verdad
+44674C|Bueno, no voy por ahí cada día\nllevando cartas
+446780|Uf...\nMenos mal
+446798|Hoy no he repartido\ncartas por ahí
+4467C8|Ja, ja, ja\ntranquilo
+4467E0|¡Dr. Nebu!\n¡La carta... la carta!?
+446818|Esto ya pasó\nantes, ¿verdad?
+446854|...¡Pff!\n¡Ja, ja, ja!
+44686C|Ah*s2...*s0\n¡Dr. Nebu!
+446888|Si es\n*n*k1
+4469AC|¡Hay que\napresurarse!
+4469F8|¡Me están entrando ganas de pelear!
+446A20|Bien...
+446A30|Hay que comprobar\nel mazo y todo
+446A60|¡Si no, me hago un lío allí mismo!
+446A80|Hay que prepararse\nbien...
+446AAC|H-hoy es\nun torneo importante
+446AD0|*y¡Uy, uy, uy!
+446AE4|(*n\n ¿Listo para empezar?)
+446B04|¡La Tech Cup!
+446B18|Hoy por fin es el torneo oficial\nde *c2Tech Arena*c0...
+446B74|Buaa*s2...*s0\n¡La próxima verás!
+446BA0|¿A... Johnny?
+446BB4|¿Eso de «esto...»?\n¡Qué cruel!
+446BD4|Uugh...\nP-perdí...
+446C08|(...Quería ganar)
+446C24|(Mushiking, aunque pierdas\n es divertidísimo, pero...)
+446C60|(Se burlan de mí con lo de\n *c1Dr. NEBU Masters*c0)
+446CC8|¿Yuko?*s2...*s0¡Uy!
+446CEC|Y justo después\n¡el apretón de manos!
+446D34|Hiii
+446D3C|¡Ay!\n¡He perdido!
+446D54|Ah, e-esto\n¡Lo siento!
+446D70|*c1Carta Dr. NEBU Masters*c0,\nesa cuestión...
+446DA4|*s1¿G-gané?
+446DC8|Me rindo...
+446DE0|E-es que...\nel otro día...
+446E00|J-ja, ja, ja...
+446E2C|Hay que ir rápido o\nRyota se enfadará otra vez
+446E64|¡Anda! ¡Yo también\nestaba con prisa!
+446E8C|(El Dr. Nebu*s2...*s0\n no lo sabrá, ¿verdad?)
+446EB8|(Eso era un ánimo de Aoi\n al Dr. Black...)
+446EF4|S-sí, así es
+446F08|Ja, ja\ncierto, ¿eh?
+446F20|Uf\nmenos mal
+446F34|¡Dr. Nebu\n¡La carta! ¡La carta!*s2...*s3 *s0¿Eh?
+446FF0|¡Hay que darse prisa!
+447004|Ya es casi\nla hora de quedar, ¿no?
+447038|¡Me entran\nganas de poder!
+447060|Bueno...
+447070|¿Habré comprobado\nbien el mazo y todo?
+4470A0|Si me hago un lío allí\nqueda mal
+4470CC|¡Hay que\nprepararse bien!
+4470EC|Hoy es un torneo\nimportantísimo
+447114|*y¡Uuuuuy!
+447124|(*n...\n ¿Estará todo listo?)
+44714C|¡La Tech Cup!
+447160|Hoy por fin\nel torneo oficial de *c2Tech Arena*c0...
+447198|¿Estaré lista?
+4471E4|Vergüenza
+4471F0|¡Allá voy!
+44720C|¡Uno, dos!
+447218|¡V-vamos!\n¡Allá voy!
+447234|B-bueno, qué remedio...
+447254|(Me llaman *c1Dr. NEBU Masters*c0\n y claro...)
+447294|(Solo en esos momentos)
+4472AC|¡Tengo que hacerlo bien!
+4472C4|Como *c1Dr. NEBU Masters*c0\nque soy...
+4472F4|Eso es\n*n*k1
+447304|Venga\n¿ahora qué dices?
+447324|Eh... ¿gesto de ánimo?
+44733C|Estoy esperando el\ngesto de victoria de *n*k2
+447368|*n*k1\nseguro que todos...
+447398|*s1*n!*s3 *s1*n!\n*s1*n!*s3 *s1*n!
+4473C0|¡Eso es! ¡Eso es! ¡Eso es!
+4473F0|Venga, haz algo\npor la afición
+447418|¡Uy!
+44742C|Más que eso
+447440|Ah, no, Yuko\nes algo importante...
+447478|¡Venga! ¡Por hoy\nsáltate eso!
+4474A8|No se debe olvidar\nla cortesía...
+4474D4|Cuanto más estrecha\nes la relación
+447500|Eh, eso es\n«Hasta entre amigos, cortesía»
+447534|¡Qué dices!\n¡Ahora te pones modosito!
+447570|Eh... esto...\nHasta ahora... bueno...
+4475A0|Je, je\n¡Lo hiciste!
+4475B8|¡*n*k1!
+4475D8|Si me apetece, te entrenaré\nen mushibattle
+447614|Aunque, *n, aún\nte falta madurar
+447644|*c1Campeón Máximo*c0...\n¡Enhorabuena!
+44767C|*n\nes que... cómo decirlo...
+44769C|Tengo la promesa de combatir\ncon la señorita en el *c2parque marino*c0
+4476E4|Bueno\nme voy ya
+447708|Y también hice\npreocuparse a la señorita
+447734|(¿No era el\n Dr. Black?)
+447760|(Y además\n quien dijo que se iba era...)
+447790|Yo estoy mucho\nmejor en Haneda
+4477BC|Hoy ha habido un torneo\ntan interesante
+4477EC|Y además, ¿adónde vas a ir\nsi te vas de Haneda?
+447828|...¿Dejarlo?
+447838|Ah, eso\n*s1........*s0eso lo dejamos
+44786C|¡¿Se fue de Haneda City?!
+447894|Eh*s2...*s0 es que*s2...*s0\nel Dr. Black...
+4478D0|¡Eh, Dr. Nebu!
+4478E4|¡Mi combate contigo\nfue mil veces mejor!
+447928|Pero la final fue algo\nsosa, le faltó emoción
+447964|¿Qué pasa? ¿Acaso no puedo\nver un torneo?
+44799C|*y¡Ja, ja, ja!\n¡Así es, así es!
+4479D4|E-esa voz es...
+4479F0|¡Nada menos que el de verde\nse ha ido de viaje!
+447A1C|Quizá se vea\nal Johnny Mushiking
+447A58|Dijo que se iba de viaje\npor todo el país ahora...
+447A90|Dijo que para animar los torneos\nde Mushiking de todo el país
+447AC8|Dijo eso\ny se fue
+447AE8|*c2«Tengo algo\n pendiente por hacer»*c0
+447B18|Viendo el ambiente\nde esta *c2Tech Arena*c0
+447B44|Ah, sí, Johnny\nse fue de repente hace un rato
+447B84|¡Ni yo, siendo quien soy\npodía imaginarlo!
+447BB4|Que te convirtieras en\n*c1Campeón Máximo*c0
+447BE4|Y así, en un abrir y cerrar de ojos
+447C04|Os pedí muchos favores\ny me ayudasteis
+447C38|Nunca os lo agradeceré\nlo suficiente
+447C64|Enhorabuena\na *n*k1...
+447C80|Bueno, hasta otra\nluchemos otra vez
+447CAC|Claro\nyo también soy una de ellas
+447CD0|Tú, ahora, estás siendo\nfelicitado por todos
+447D0C|Con el sentimiento de afrontar\nMushiking con todas tus fuerzas
+447D4C|Cuando Takuma se desanimó\nvosotros lo salvasteis
+447D8C|Y a título personal\ntambién tengo que daros las gracias
+447DC0|*n*k2\nenhorabuena
+447DD4|A-ah\nperdona, Kei
+447DEC|¡Takuma!\n¡Déjame hablar a mí también!
+447E1C|Una escena tan feliz*s2...*s0\nno se ve fácilmente
+447E60|Casi todos\nte están felicitando
+447E90|No es eso*s2...*s0\nhablo de este ambiente
+447EC8|Eso es normal
+447EE4|No hablo del día en que\nserás *c1GC*c0
+447F14|Intuía vagamente\nque llegaría un día así
+447F48|¡Otra vez el apretón de manos!
+447F60|Del «Caballero de la remontada»\ny el nuevo campeón...
+447F94|¡Vaya, aquí!
+447FC8|¡El Rey Kuwa y compañía\nse retiran aquí, Kuwa!
+447FF4|Es que\nes demasiado peligroso
+448010|Uf\nque peligro, bicho
+448030|*y¡Mfmfmfmf!
+448048|Pues allá voy, Honey...\n......*y¡Mof!
+44807C|¡Mal, Kuwa!
+44808C|¡Mal, bicho!
+44809C|¡Voy a cantar mi\ncanción Honey-Honey, Honey!
+4480D4|Honey también quiere, señor *n,\ncelebrar su victoria
+448104|¡Felicidades, señor *n, Honey!
+448120|¡Vamos! ¡No hay que alborotar\nen un día de fiesta, Honey!
+4481B4|¡Así se piensa más\nen el señor *n, bicho!

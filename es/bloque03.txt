@@ -1,0 +1,41 @@
+37E78C|Efecto:\npone nervioso al rival
+37E7B4|Cura de contraataque
+37E7C8|Tras sufrir la habilidad rival, al\ncontraatacar llama a las mariposas\npara que curen las heridas.
+37E828|Efecto:\nrecuperas vida
+37E844|Gran Rueda
+37E854|Sujeta al rival, gira como una\nrueda y, ya débil, lo arroja.
+37E89C|Llave del Diablo
+37E8B0|Estampa al rival desde arriba,\nlo aprieta con fuerza y lo remata.
+37E8F4|Cura
+37E900|Tras sufrir un golpe, al atacar\nllama a las mariposas\npara que curen las heridas.
+37E960|Cien Puños
+37E970|Lanza golpes en cadena a una\nvelocidad invisible y acaba\ncon uno definitivo.
+37E9C0|Salto en Cruz
+37E9D0|Lanza al rival retorciéndolo, lo\natrapa girando cuando cae,\nlo arrastra y lo inmoviliza.
+37EA30|Látigo Ciclón
+37EA44|Distrae al rival, lo atrapa, gira\ny lo lanza como un tornado.
+37EA90|Vendaval
+37EA98|Se echa atrás y, al menor descuido,\natraviesa su punto débil.
+37EAD8|Sello de efectos
+37EAE8|La mantis atrapa al aliado del\nrival para que no pueda\nusar su efecto especial.
+37EB48|Efecto:\nanula el efecto especial rival
+37EB84|Bonus de empate
+37EB94|Con cada empate llega una mariquita\na animar y, cuando atacas,\nse suma al ataque.
+37EBF4|Efecto:\nmás ataque según\nlos empates
+37EC28|Baja el ataque
+37EC38|Llama al abejorro para que aturda\nal rival con su aguijón y le\nquite fuerzas.
+37EC8C|Efecto:\nbaja la potencia de la técnica\nrival que ha perdido
+37ECC0|Sube la defensa
+37ECD0|Llama a las luciérnagas\npara reforzar la defensa.
+37ED08|Efecto:\nsube la defensa
+37ED28|Fuerza del amor
+37ED34|Viene una hembra a animarte.\nMientras está, ganas fuerza,\npero al irse te desinflas.
+37ED94|Efecto:\nmás ataque mientras te anima
+37EDC4|S.A.S
+37EDD0|Hace girar al rival sobre el cuerno\ny lo lanza.\nTambién llamado Giro Aéreo Satán.
+37EE1C|Golpe Total
+37EE34|Lanza al rival hacia arriba, toma\nimpulso y lo manda muy lejos.
+37EE74|Puente del Bosque
+37EE88|Salta en arco, lo estampa contra el\nsuelo y lo aprieta con fuerza.
+37EED0|Lanz. Sísmico
+37EEE8|Sacude el suelo para hacerlo volar,\nlo atrapa y lo lanza.

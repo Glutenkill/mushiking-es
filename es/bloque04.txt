@@ -1,0 +1,84 @@
+37EF30|Ataque Submarino
+37EF44|Levanta humo, excava veloz\ny desde bajo tierra\nhace volar al rival.
+37EF8C|Halcón
+37EF98|Lanza al rival girando, lo caza en\nel aire, se pone detrás\ny lo estampa.
+37EFF0|Superbala
+37F004|Se eleva muy alto y embiste\ngirando a toda velocidad\npara mandarlo a volar.
+37F050|Al personalizar, si la afinidad\nno llega a ★, se queda\nen «Bala».
+37F0B0|Supergolpe Rotatorio
+37F0D0|Debilita al rival con golpes en\ncadena y lo despide\ncon un impacto giratorio.
+37F110|Al personalizar, si la afinidad\nno llega a ★, se queda\nen «Golpe Rotatorio».
+37F16C|Superabrazo del Martín
+37F184|Lanza al rival, lo alza en el aire\ny lo clava girando a toda máquina.
+37F1CC|Al personalizar, si la afinidad\nno llega a ★, se queda\nen «Abrazo del Martín».
+37F220|Supercorte a la Carrera
+37F23C|Arrastra al rival mientras aprieta\ny, ya sin fuerzas, lo remata.
+37F284|Al personalizar, si la afinidad\nno llega a ★, se queda\nen «Corte Corriendo».
+37F2E0|Superlanzamiento Tornado
+37F2FC|Agarra y zarandea al rival mientras\nsube y, ya desmayado,\nlo lanza al cielo.
+37F350|Al personalizar, si la afinidad\nno llega a ★, se queda\nen «Lanzamiento Tornado».
+37F3A8|Superbomba Lateral
+37F3C4|Estrella al rival y aprovecha\nel rebote para soltarlo\ndesde aún más alto.
+37F410|Al personalizar, si la afinidad\nno llega a ★, se queda\nen «Bomba Lateral».
+37F468|Supergran Rueda
+37F480|Gira al rival como una rueda,\nlo deja sin sentido\ny lo arroja al suelo.
+37F4C4|Al personalizar, si la afinidad\nno llega a ★, se queda\nen «Gran Rueda».
+37F518|Supervendaval
+37F528|Golpea, aturde con el Vendaval,\nlanza tajos sin parar\ny da el golpe final.
+37F58C|Al personalizar, si la afinidad\nno llega a ★, se queda\nen «Vendaval».
+37F5DC|Superpuente del Bosque
+37F5F8|Atrapa al rival, lo aprieta en arco\ny lo estrella desde muy alto\npara rematarlo.
+37F65C|Al personalizar, si la afinidad\nno llega a ★, se queda\nen «Puente del Bosque».
+37F6B8|Superhalcón
+37F6CC|Lo alza, lo aprieta y, ya inmóvil,\ngira hacia atrás y lo estampa\nde espaldas para rematar.
+37F734|Al personalizar, si la afinidad\nno llega a ★, se queda\nen «Halcón».
+37F77C|Esta carta no sale\nen la primera versión\nde 2005.
+37F7C8|Esta carta no sale\nen la segunda versión plus\nde 2004.
+37F818|Esta carta no sale\nen la edición limitada\ndel aniversario 100 millones.
+37F860|Esta carta no sale\nen la segunda versión\nde 2004.
+37F8AC|Esta carta no sale\nen la primera ampliación\nde 2004.
+37F900|Esta carta no sale\nen la edición de verano\nde 2004.
+37F94C|Esta carta no sale\nen la primera versión\nde 2004.
+37F998|Esta carta no sale\nen la versión A\nde otoño de 2003.
+37F9E0|Esta carta no sale\nen la versión H\nde otoño de 2003.
+37FA28|Esta carta no sale en la\nedición de verano de 2003.
+37FA70|Esta carta no sale en la\nedición de primavera de 2003.
+37FAB0|Esta carta no sale\nen la versión\nde pruebas.
+37FB10|Supertécnica: Bloqueo Toro\nAstucia: ☆★★
+37FB38|El ciervo sierra mayor del mundo.\nPinzas largas y afiladas.\nMejor no tenerlo de rival.
+37FBA0|Supertécnica: Taladro Giratorio\nAstucia: ☆★★
+37FBD4|El kabuto más grande y fuerte.\nLucha con dos largos cuernos. Vive\nen la selva y adora las palmeras.
+37FC50|Supertécnica: Golpe Demoledor\nAstucia: ☆★★
+37FCFC|El mayor kabuto de Asia.\nPeleón y muy fuerte.\nVive en las alturas.
+37FD68|Supertécnica: Ataque Dragón\nAstucia: ☆☆★
+37FE00|El lucánido típico de Japón y el\nmás popular. Fuerte y precavido.\nVive muchos años.
+37FE68|Supertécnica: Bala\nAstucia: ☆☆☆
+37FE90|Como dice su nombre, tiene cinco\ncuernos. Vive en bambusales,\nes tranquilo y vuela muy bien.
+37FF04|Misterioso lucánido con un cuerpo\nque recuerda a una máscara,\nde ahí su nombre.
+37FF7C|Supertécnica:\nPresa Giratoria\nAstucia: ☆☆★
+37FFB8|Sus pinzas acaban en dos puntas.\nEs de carácter bravo y feroz.
+380024|Pinzas robustas,\npero cuerpo plano.\nSe esconde bien entre la madera.
+380084|Supertécnica: Abrazo del Martín\nAstucia: ☆☆☆
+3800B0|Famoso por sus pinzas de sierra.\nUn lucánido muy conocido.\nPor desgracia, vive poco.
+380124|Destaca por sus pinzas largas\ny finas y su color metálico.\nEs de trato difícil.
+380184|Supertécnica: Lanzamiento Tornado\nAstucia: ☆☆☆
+3801B4|El escarabajo estrella de Japón.\nFuerte y popular como rey\nde los insectos. Adora la savia.
+380234|Bello kabuto blanco con motas.\n«Grant» viene de un famoso\ngeneral de antaño.
+380330|Ciervo volante gigante
+380344|El mayor ciervo plano del mundo.\nPinzas largas y robustas.\nFortísimo, pero odia el frío.
+3803EC|Supertécnica: Tirabuzón Lateral\nAstucia: ☆☆★
+380420|Tan enorme como el Hércules,\nde los mayores del mundo. Vive en\nalta montaña y odia el calor.
+380494|Kabuto típico de Asia, con tres\nlargos cuernos. Bravo y peleón.\nVive en la selva.
+380708|Ciervo asta Didieri
+380728|Ciervo sierra de Hastert
+380748|Kabuto enano peludo
+380774|Agarra al rival de frente y lo\nestrella a un lado\ny a otro.
+3807B8|¡Hasta +10 de potencia,\nsea cual sea la astucia!\nDificultad: ☆★★
+380860|¡Hasta +15 de potencia,\nsegún la astucia del bicho!\nDificultad: ☆☆★
+3808F8|¡Hasta +20 de potencia,\nsegún la astucia del bicho!\nDificultad: ☆☆☆
+38096C|Con magia, impide que el rival\nuse su habilidad especial.
+3809A0|El nombre oficial de la carta es\n«Magia sello de habilidad especial»
+3809D8|Antes de quedarte sin vida, la magia\nsube el ataque de tus técnicas.
+380A24|El nombre oficial de la carta es\n«Magia última fuerza»
+380A58|Esquiva, atrapa de lado\ncon las pinzas, sacude y aprieta.
+380B04|Atrapa y aturde al rival, lo lanza,\nlo sujeta en el aire\ny lo clava en el suelo.

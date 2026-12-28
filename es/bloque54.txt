@@ -1,0 +1,34 @@
+39694C|(¿Qué será Mushiking en realidad?)
+3AAB50|¡Acabo de ver\nun combate increíble!
+3B3624|Todos, muchas gracias\npor esta vez
+3BFFF4|Pero es imposible que Takuma\npierda ni por casualidad
+3899BC|Meter esta marca ahora\nno tiene sentido, Honey
+3899EC|¡Aquí puedes activar\nla marca del guion, Honey!
+379A10|Nombre
+379B34|Lugar
+8B1B38|¿Cómo se llama este bicho?
+8B3BC8|Vuelve a la pantalla anterior.     
+8B41CE|☆Dr. Nebu☆
+8B41DB|☆Johnny☆
+8B41E8|☆Otros☆
+8B41F5|☆Kabutomaru☆
+8B4202|☆Rey☆
+8B48E8|Empezar con los datos 1.
+8B50E0|Comienza.
+8B5BD4|¡Increíble! Con un bicho pequeño,   
+8B61C4|¡Victoria total!!          
+8B67B4|Recibiste una carta de la tienda
+8B67E6|¡Bien! ¡Has ganado!
+8B68E0|¡Eres el campeón de este torneo!!
+8B705C|¡Has conseguido una carta de bicho!
+8B70AC|¡Qué rabia! ¡Te quitaron la carta!
+8B7214|¡Te han quitado la carta!
+8B74A8|Veamos cómo fue tu partida
+8B7610|Compruébalo
+8B7778|Evaluando...
+8B7C00|...¿Eh? ¿Dices que no es así?
+8B92F8|Casi lo consigues
+8B94D8|Por desgracia, esta vez
+8B9898|no has llegado a ser
+8B9C58|Gran Campeón...
+8B4238|M       D

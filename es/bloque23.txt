@@ -1,0 +1,403 @@
+3B5774|¡Ay...!\n¡Qué apuro!
+3B579C|*y¿O...*s2...*s0una cita de un día\ncon...¿yo?
+3B57D4|Je, je, ni yo soy tan\nmalvado, que sí
+3B5810|¿Qué desea Densuke?\n*s2...*s0¿Será... monedas de duelo?
+3B5858|Así es el mundo,\ntodo es dar y recibir
+3B5894|Je, je, je, aquí\nempieza el trato
+3B58C8|*s3 *s0¡¿D-dónde, dónde?!\n¡Dímelo ya!
+3B58F4|¡Esta vez es información\nde verdad útil, que sí!
+3B592C|Y tan de verdad
+3B593C|Je, je, je
+3B594C|¡D-Densuke!\n¡¿Es verdad eso?!
+3B5980|¡Cierta información sobre\nRey Mushi*s1...*s3 *s0!
+3B59C4|Je, je, así me gusta\nYo lo tengo, ¿sabéis?
+3B5A00|Déjate de halagos y\ncuéntalo ya
+3B5A30|¡¿Q-qué dices?!
+3B5A48|Je, je, je\nSin la inspectora Yuko no soy nada
+3B5A78|¡Densuke!\n¡Qué bien lo entiendes!
+3B5AA4|(Esto es*s2...*s0\n ¡un clásico policíaco!)
+3B5ADC|(¡Tras una gran inspectora\n hay un gran informante!)
+3B5B18|*y¡Inspectora Yuko!
+3B5B2C|Escucha a este informante\nde una vez, ¿vale?
+3B5B6C|¿Q-qué pasa?
+3B5B78|Je, je, je, je
+3B5B8C|(¡Eso es!\n ¡Este es el camino, que sí!)
+3B5BB0|(*s1....*s3 *s0¡)
+3B5BCC|(Ma-maldición*s2...*s0\n Qué fría está)
+3B5C1C|Ja, ja, ja, ja
+3B5C30|Olvidemos lo de antes,\nque sí
+3B5C5C|Cuando buscabais el trofeo\nno me dijisteis nada, así que
+3B5CA4|P-pues...
+3B5CB8|Bueno, aquello fue culpa\nde Rey Kuwa, pero...
+3B5CF0|Al final Densuke no\nsirvió de nada...
+3B5D28|¡Ah!
+3B5D30|¡Eh!
+3B5D38|*s2....\n¡Entonces no vale!
+3B5DD4|La otra vez también...
+3B5DE8|¡Pero...!
+3B5DF4|¡Eeeh!
+3B5DFC|¡Ya podéis estar\ntranquilos, que sí!
+3B5E24|¿No oísteis la voz\ndivina de Densuke?
+3B5E54|¿Por qué me ignoráis\na mí, a Densuke?
+3B5E88|*y¡Ey*s3 *s0\n¡Ey, ey!
+3B5EA4|Uf...
+3B5EB0|¿Adónde habrán ido\nRey Mushi y Rey Kuwa...?
+3B5EE0|En fin*s2...
+3B5EF4|¡Ya podéis estar tranquilos*s2...\n*s0que sí!
+3B5F24|*y¡Vosotros!
+3B5F34|*s2......
+3B5F44|Uf*s2...
+3B5F54|Mmm*s2...
+3B5F64|Ay, jefe...\n¿Qué hacemos ahora?
+3B5F9C|¿Adónde\nhabrán ido?
+3B5FC0|Pero que nadie haya visto\na Rey Mushi y compañía...
+3B5FF8|(Todavía\n está en modo policía...)
+3B6020|(¡Yu-Yuko, por favor!)
+3B603C|Vaya, el jefe me regañará\n*s2...Uf
+3B606C|«¡Inspectora, estás despedida!»
+3B6088|Así no...
+3B609C|Qué mal... yo, que no he podido\nbuscar nada...
+3B60D4|¿Q-qué tal?
+3B60E8|Ah*s2...
+3B60F4|Uf*s2...
+3B6104|Ah*s2 *s0\nVuelve Yuko
+3B612C|Quizá no estaban\npor aquí
+3B6150|Aquí tampoco, y con esa pinta\nno se nos escaparían
+3B6194|Nada de nada*s3 *s0\n¿Y Ryota?
+3B61BC|*n*k1\n¿Qué tal?
+3B61F4|¡Veréis!\n¡La habilidad de la inspectora!
+3B622C|(Qué cansancio...)
+3B6248|(De verdad, a Yuko\n le encantan las series policíacas)
+3B6280|(Esta vez está\n más animada que la anterior)
+3B62AC|Aquí la inspectora Yuko\ntiene que dar ejemplo
+3B62E0|Bueno, da igual
+3B62F0|*y¡Qué pasa!\n¡Qué poco ánimo!
+3B6328|Ey, eh...
+3B6338|¡Venga!\n¡Todos juntos!
+3B6354|¡Eh!
+3B635C|¡La inspectora Yuko y su equipo!\n¡A encontrar a Rey Mushi y Rey Kuwa!
+3B639C|¡Bien!\n¡Vamos con todo!
+3B63BC|(Ya se ha metido\n del todo en su mundo)
+3B63F0|(J-ja, ja...)
+3B6408|¡Y quizá me digan algo así!
+3B6424|«No, jefe... yo solo hice\n mi trabajo, ¿sabe?»
+3B6464|«Inspectora Yuko, buen trabajo»
+3B6484|(¿Jefe?\n ¿Quién es el jefe...?)
+3B64AC|(Otra vez con lo policíaco)
+3B64C8|¡Esta vez interrogaré bien\ny el jefe me felicitará!
+3B6504|(¡L-lo sabía!)
+3B6518|(Vaya)
+3B6528|Esta vez... esta vez\n¿tocará a la inspectora Yuko*s3 *s0?
+3B6568|¡N-no será*s1...*s3 *s0\notra vez...!
+3B65A8|*s1Ji, ji...\nJi, ji...
+3B65CC|¿Cómo conseguiremos pistas de\nRey Mushi y Rey Kuwa?
+3B6610|¡La racha de victorias\nla hago yo!
+3B6644|¡Ay!
+3B6650|(Quizá fue mejor perder...)
+3B6670|H-he perdido...
+3B6688|¡¿No lo sabe?!
+3B6698|(Y-Yuko...)
+3B66B4|Je, je\n¡He vuelto a ganar!
+3B66D0|¡¿Yo?!
+3B66E8|(Todavía\n está en modo policía...)
+3B6710|Yuko\n¿Qué tal?
+3B672C|Ah*s2 *s0\nVuelve Yuko
+3B6758|Nada de nada*s3 *s0\n¿Y Ryota?
+3B678C|(Esta vez está\n más animada que la anterior...)
+3B67C0|(Ya se ha metido\n del todo en su mundo)
+3B67F0|(¿Jefe?\n ¿Quién será el jefe...?)
+3B6884|Mmm... Solo queda buscar\na Rey Kuwa también, ¿no?
+3B68BC|¡Rey Kuwa tiene\ntoda la culpa, bicho!
+3B68DC|¡S-sí, bicho! ¡Todo lo sabe\nRey Kuwa, bicho!
+3B6910|...O sea\nque Rey Mushi no sabe nada, ¿no?
+3B693C|¡Vale, vale, bicho!\nOs lo contaré todo, bicho
+3B6974|(Rey Mushi, será mejor\n que digas la verdad...)
+3B69B8|Y-Yuko... ¡El brazo!\n¡Me aprieta el cuello!
+3B69E8|Cof
+3B69F0|Te pillé
+3B6A04|Zas
+3B6A0C|¡Eh! ¡No huyas!
+3B6A28|¡Rey Mushi!\n¡*yRey Mushi no sabe nada, bicho!
+3B6A6C|¿Dónde estará ahora?
+3B6A88|El archivo que le dejó\nel Dr. Nebu
+3B6AA8|Iré directa\nal grano
+3B6AD4|*y¡No hay\ntiempo para eso!
+3B6AEC|Yuko\nCon calma, ¿vale?
+3B6B10|¿Tú crees?
+3B6B1C|¡H-hoy Yuko\nda*s3 *s0mucho miedo, bicho!
+3B6B54|...B-bicho, bicho
+3B6B6C|Tengo muchísimas cosas\nque preguntar a Rey Mushi
+3B6BA0|¡¿Q-qué haces, bicho?!
+3B6BBC|Por fin\nte he pillado
+3B6BD8|...¿B-bicho?
+3B6BEC|*y¡Zas!
+3B6BF8|Pero...
+3B6C04|(No\n Eso no lo he oído...)
+3B6C2C|Además, ahora tengo la barriga\nllena y soy muy feliz, bicho
+3B6C68|¡Rey Mushi siempre\nestá animado, bicho!
+3B6C8C|Se te ve animado
+3B6C9C|*s2 *s0H-hola\nRey Mushi
+3B6CB4|*y¡No lo quiero!
+3B6CC8|Aunque pidas, ya no puedo\ncompartir, bicho
+3B6CF8|Lo siento, pero el *c1tomate*c0\nestá en la barriga de Rey Mushi
+3B6D30|¡Vaya! ¿Estabais por ahí,\nbicho?
+3B6D58|Niños buenos, *c1no imitéis\nesto jamás*c0
+3B6D94|*y¡No me lo puedo creer!
+3B6DAC|Más bien comer sin\nproblema lo que hay en el suelo...
+3B6DE0|*s2...*s0¡Rey Mushi\nno lo puede creer, bicho!
+3B6E10|¡Qué rico, bicho! ¡Que al Dr. Nebu\nle disguste algo tan rico...!
+3B6E4C|Ñam, ñam, ñam\nÑam, glup
+3B6E74|¡Me preparo para ir a Taiwán\ny tengo mucha hambre, bicho!
+3B6EAC|¡Olía rico, bicho!\n¡A comer ya, bicho!
+3B6EE8|¡Lo encontré, bicho! ¡*c1Tomate*c0, bicho!\n¡Sabía que estaba aquí, bicho!
+3B6F64|¡¿Será...?!
+3B6F84|Bicho, bicho, bicho, bicho\nBicho, bicho, bicho, bicho
+3B6FA8|*s1...Bicho, bicho
+3B6FBC|*s1...Bicho
+3B6FCC|*y¡¿Eh?!\nEspera un momento
+3B6FE8|*s2......*s0¡No se o*s3 *s0!
+3B7014|*s2......*s0Mmm
+3B7030|Oye, ¿no oyes algo?\nDe algún lado...
+3B7058|*n*k2\n¿Qué pasa?
+3B7070|*s2...*s3 *s0¿Eh?\n¿Qué será esta voz?
+3B709C|(¡Es lo policíaco!)
+3B70B4|(T-todavía...)
+3B70C8|...¡Y el jefe\nme regañará otra vez!
+3B70F0|«¡No sabes juzgar a la gente!»
+3B7108|Si me han engañado...\nyo...
+3B7134|(¡Muy raro!*s2 *s0Pero bueno)
+3B7158|(Más que raro...)
+3B7178|Densuke es raro, pero pensaba\nque no mentía...
+3B71BC|¡¿Eh?!*s3 *s0\nAh*s2...*s0sí
+3B71E0|...Ah, no\nCreo que no es eso*s3 *s0¿verdad?
+3B7218|*s2...¿Será que*s2...*s0\nme han engañado?
+3B7264|*s2...*s0El viento*s2 *s0\nse ha levantado
+3B72AC|     *s1Y luego...*s0\n     *s1pasaron dos horas
+3B72EC|Pero Densuke dice\nque así está bien...
+3B7338|...Pero oye, ¿de verdad\nvendrá Rey Mushi con *c1tomate*c0?
+3B7380|Je
+3B7388|Había uno sin deformar\ny parecía sabroso
+3B73C8|Me traje el *c1tomate*c0 del\n*c2laboratorio Mushiking*c0 del Dr. Nebu
+3B7418|¡¿U-un *c1tomate*c0 en medio\ndel camino*s1...*s3 *s0?!
+3B7450|Ah*s2 *s0Vaya, Rey Mushi
+3B7468|*s2...*s3 *s0¿Eh?\n¿Qué voz es esta?
+3B749C|(Más que raro...)
+3B7528|Qué envidia
+3B7538|Qué susto
+3B7548|¡Comparado con el amor de Rey Kuwa\nsois unos niños, Kuwa!
+3B7584|Ese amor
+3B7590|(¡¿O-otra vez yo?!)
+3B75B0|¡El amor de *n*k1 por\nMushiking es mayor!
+3B75DC|P-pero más que ese amor
+3B75F4|(Qué poder\n de persuasión más raro...)
+3B761C|(N-no sé\n qué pasa, pero...)
+3B7648|¡El amor verdadero\nno tiene una sola forma, Kuwa!
+3B767C|¡No es indecente, Kuwa!
+3B7694|¡Es indecente, bicho!
+3B76AC|Hablar\na la gente
+3B76C0|Otra vez\na chicas de la ciudad
+3B76D8|¡R-Rey Kuwa!
+3B76E8|¿Por qué no venís conmigo a\nbuscar el amor verdadero, Kuwa?
+3B7728|Señorita, con este Rey Kuwa...
+3B7748|(Parece cosa\n de comida taiwanesa...)
+3B7778|(Seguro que\n no es lo de Taiwán)
+3B77A0|Pensaba en Taiwán, pero\nya se me ha olvidado, bicho
+3B77E0|Mmm... Creo que había\nun motivo, bicho...
+3B7814|¿Por qué Rey Kuwa dijo que\nperdería al Dr. Nebu?
+3B7854|Oye, Rey Mushi
+3B7864|¡Ay, Rey Kuwa!
+3B7878|Señorita de antes,\nespéreme, Kuwa
+3B78A8|Rey Kuwa buscará a alguien\nque huya con él por amor, Kuwa
+3B78E8|¡Eso es lo único\nque no puedo decir, Kuwa!
+3B7908|¡Por favor, Rey Kuwa!\n¡Dónde está el archivo!
+3B7930|A cambio, la felicidad de los niños\nde todo el país se alejará
+3B7978|¡Así no perderemos\nal Dr. Nebu, Kuwa!
+3B79B0|¡En el mundo, al final ganan\nel amor y la justicia, Kuwa!
+3B79F4|¡He ganado, Kuwa!
+3B7A04|¡Vaya!\n¡He perdido!
+3B7A18|(¿Qué estará\n diciendo Rey Kuwa?)
+3B7A40|(Que el Dr. Nebu\n morirá...)
+3B7A68|(Si dice dónde\n está el archivo...)
+3B7A94|Buaaa\nBuaaa
+3B7AA8|Eso*s2...*s0\n¡¿qué significa?!
+3B7ADC|¡¿E-el Dr. Nebu?!
+3B7AF4|*y¡Morirá, Kuwa!
+3B7B0C|S-si lo digo...\n¡El Dr. Nebu*s3 *s0el Dr. Nebu*s2...
+3B7B48|E-eso es lo único\nque no puedo, Kuwa
+3B7B6C|¡Rey Kuwa!\n¡Eso no era lo acordado!
+3B7B90|...Snif, snif\nN-no puedo decirlo, Kuwa
+3B7BB8|¡Dilo, bicho!
+3B7BCC|El paradero\ndel archivo...
+3B7BF0|Venga
+3B7BF8|Cataplum
+3B7C00|Era de verdad... Kuwa
+3B7C1C|El amor de *n por\nMushiking es mayor
+3B7C48|Que el de Rey Kuwa...\nque el de Rey Kuwa...
+3B7C74|He p-perdido, Kuwa...
+3B7C8C|¡B-bien!\n¡He ganado!
+3B7CA4|¡Veamos cuál es mayor*s1...*s3 *s0\n*y¡Duelo, Kuwa!
+3B7CD4|El amor de Rey Kuwa...\ny el amor de *n...
+3B7D00|Pues, *n*k1\nCuento contigo
+3B7D28|*y¡P-pero qué!
+3B7D3C|Por mayoría
+3B7D4C|¡¿P-por qué?!
+3B7D60|Pues decidido
+3B7D70|¡¿P-por qué todos\nme miráis a mí?!
+3B7DA0|¿Quién será\nmejor...?
+3B7DCC|Entonces*s2...*s0\n¿quién luchará con Rey Kuwa, bicho?
+3B7E04|V-vale, Kuwa
+3B7E18|¿Vale?
+3B7E24|Eso es trampa*s2...*s0\n¡Mejor un duelo con otra persona!
+3B7E68|Así, a un Rey Kuwa creado\nlo ganaría fácilmente
+3B7EA4|Pero yo soy el director del\n*c2laboratorio Mushiking*c0
+3B7ED8|¡Bien, Rey Kuwa!\n¡Acepto el duelo!
+3B7F00|Creo que gana en Mushiking\nquien tiene más amor
+3B7F3C|El amor propio y\nel amor de otro
+3B7F60|Sí, es un disparate...\nPero creo que Rey Kuwa va en serio
+3B7FA0|¡¿Dr. Nebu?! ¡Lo que dice\nRey Kuwa es un disparate!
+3B7FD8|(¡¿P*s3 *y*s0por qué?!)
+3B7FF8|Tiene*s2...*s0\nlógica lo que dice, bicho
+3B803C|¡Qué!
+3B8044|¡Duelo Mushiking\ncon este Rey Kuwa, Kuwa!
+3B806C|Aun así... aun así, si queréis\nsaber dónde está el archivo
+3B80A8|¡E-eso no\nlo digas tú, Kuwa!
+3B80CC|¿Qué significa, bicho?
+3B80E0|¿Perder...?
+3B80F4|Al Dr. Nebu
+3B810C|¡Rey Kuwa no lo soportaría, Kuwa!
+3B812C|Pero a cambio, perder\nal Dr. Nebu
+3B815C|Pero*s2...*s0pero*s2...
+3B8180|A esos niños*s2...*s0\nquiero darles amor, Kuwa
+3B81B8|(¡Qué discurso!)
+3B81D4|(¡Ay, ay, el Dr. Nebu!)
+3B81EC|U-uuh...
+3B8200|¿No quieres darles amor\na esos niños?
+3B8230|¿Rey Kuwa ya no quiere\nhacer felices a los niños?
+3B8274|¡Y que los niños de todo el país\nserán aún más felices!
+3B82B8|¡Que el próximo Mushiking\nserá aún más divertido!
+3B82F4|¡Lo sabes bien!\nSi tuviéramos el archivo...
+3B832C|¡S-sí, Kuwa!
+3B8340|Rey Kuwa
+3B8358|Con lo que os lo\ndejé*s2...
+3B8378|El archivo que os dejamos
+3B8390|Tanto*s2...*s0\nTanto confié*s2...
+3B83C8|Ah*s2...*s0\nAh, ah*s2...
+3B83F0|¡¿Por qué, bicho?!
+3B840C|¡¿Ha dejado*s1...*s3 *s0\nde huir?!
+3B843C|¡Chirriiido!
+3B844C|¡K-Kuwa, Kuwa, Kuwa!
+3B8468|¡Espera, bicho!
+3B8478|¡Ha huido!
+3B8484|Rey Kuwa...
+3B84AC|*y¡Lo demostraré, Kuwa!
+3B84CC|R-Rey Kuwa*s2...*s0\nel poder del amor*s2...
+3B8500|¡El amor de Rey Kuwa\nacabará, Kuwa!
+3B852C|Si aquí atrapan\nincluso a Rey Kuwa...
+3B8560|¡Di dónde\nestá, bicho!
+3B8584|El archivo que nos dejó...
+3B85A0|El Dr. Nebu
+3B85B0|Venga, Kuwa
+3B85C0|*y¡Q*s3 *s0Q*s3 *s0\n¡¿Qué has hecho, Kuwa?!
+3B85F8|Lo ha\ncontado todo, bicho
+3B861C|Pues eso\n*n y los demás
+3B8638|Pues, en realidad...
+3B8650|Que en Taiwán\ncomería de todo...
+3B8680|Por cierto, ¿por qué está\nRey Mushi aquí, Kuwa?
+3B86B0|*s1...*s3 *s0¡Ah!
+3B86CC|(Intentábamos\n huir, pero... ¿sabes?)
+3B86F4|(Aunque Rey Mushi también...)
+3B8714|R-Rey Mushi...
+3B8728|¡No lo uses, bicho!\n¡Eso no es amor, bicho!
+3B8760|A *n,\nRyota y Yuko
+3B8784|Pero esas palabras...\n«Déjame en paz»...
+3B87C4|Llevamos años juntos y\nsé lo duro que es, bicho
+3B8804|¡Te has recuperado\ndel golpe!
+3B8824|¡R-Rey Mushi!
+3B883C|¡Ay, ay, ay, Kuwa!
+3B8854|*y¡Pam!
+3B8860|¡T*s3 *s0\n*y¡Tonto, bicho!
+3B8880|¡Déjame en paz, Kuwa!
+3B8898|¡Rey Kuwa tiene\nsus motivos, Kuwa!
+3B88C8|¡Es que ya*s3 *s0no puedo estar\nen Haneda City, Kuwa!
+3B8910|¿Y por qué de repente\nes amor por una mujer?
+3B894C|Te esforzaste por la sonrisa\nde los niños, ¿no?
+3B8984|Oye, Rey Kuwa\nSiempre has sido
+3B89A8|¡¿Y-Yuko?!\n¡¿...Y Ryota también?!
+3B89D8|¿No quieres usarlo otra vez\npor los niños?
+3B8A0C|Ese amor\nno es por la señorita, sino...
+3B8A44|Quien conoce lo profundo de ese\namor se hace adulto, Kuwa
+3B8A88|Profundo, Kuwa*s2...
+3B8A9C|El amor verdadero*s2...
+3B8AB8|Eso es porque Rey Kuwa\nconoce el amor verdadero, Kuwa
+3B8AF0|Hoy también, con la señorita,\nhablo del amor, Kuwa
+3B8B2C|Este Rey Kuwa siempre\nha vivido por el amor, Kuwa
+3B8B64|¡Q-qué dices, Kuwa!
+3B8B78|No creía que Rey Kuwa\nligara con mujeres en la ciudad...
+3B8BB8|¡V-vaya!
+3B8BC4|¡Ah, era *n,\npues, Kuwa!
+3B8BDC|¡V-vaya!\nEl de *c1Dr. NEBU Masters*c0...
+3B8C10|Ay, ay...
+3B8C24|*y¡Pum!
+3B8C30|Uf...
+3B8C3C|(Venga, te toca)
+3B8C54|¡Molestar los arrumacos\nde unos novios*s2...*s0es de malos, Kuwa!
+3B8CA0|¡¿Q-quién anda ahí, Kuwa?!
+3B8CB4|*y¡Rey Kuwa! ¡El amor verdadero\n*s2...*s0no está ahí!
+3B8CF0|¡Ah!\n¡Yuko!
+3B8D20|¡Uf!\nQué remedio
+3B8D3C|*s2...*s0
+3B8D4C|*y¡Eh! ¡No es momento\nde estar en shock!
+3B8D80|Estoy en shock, bicho*s2...*s0
+3B8DA8|R*s2...*s0Rey Kuwa*s2...*s0\nligando con mujeres, bicho*s2...*s0
+3B8DF0|¡R-Rey Mushi!\n¡Rey Kuwa se va!
+3B8E24|Señorita\n«Eres divertido, ¿sabes?»
+3B8E4C|Señorita\n«¡Ja, ja!»
+3B8E64|¡Soy un súper robot escarabajo!
+3B8E84|¡Sí, Kuwa! ¡Y Rey Kuwa\nno es una persona, Kuwa!
+3B8EB4|Señorita\n«¿Rey Kuwa*s3 *s0era, ¿no?»
+3B8EE4|Señorita\n«Quizá no esté mal»
+3B8F04|Señorita\n«Tipo raro, charla divertida»
+3B8F30|Señorita\n«Ji, ji»
+3B8F48|(¿Será de los que\n disfrutan de las desgracias?)
+3B8F6C|(Rey Mushi...)
+3B8F84|(¡Que fracase, bicho!)
+3B8FA8|(No...)
+3B8FB8|(¡No te preocupes, bicho!\n ¡Seguro que fracasa, bicho!)
+3B8FFC|(¡R-Rey Mushi! ¡Rey Kuwa\n se va de Haneda City!)
+3B9034|*y(¡Uah!)
+3B9044|¡Hablaremos de amor\nhasta el amanecer, Kuwa!
+3B9068|¡Bien, señorita!\nCon Rey Kuwa...
+3B9098|Es más\nmoderno, Kuwa
+3B90C0|Hoy en día\ncon estilo personal
+3B90E4|¡Siempre\nme visto así, Kuwa!
+3B9108|¡Esto\nno es cosplay, Kuwa!
+3B912C| «¿Un cosplay de qué?»
+3B9144|Señorita\n«Qué pinta más rara tienes»
+3B9170|no es... es una\nmanía, Kuwa
+3B9190|¡Es\nuna manía de Rey Kuwa, Kuwa!
+3B91B4|Señorita\n«¿Qué es eso de Kuwa?»
+3B91DC|(¡Está ligando!)
+3B91F0|(¡A una mujer...!)
+3B9204|(¿D-de verdad...?)
+3B9220|(¡Chis, chis!\n ¡Que se nos escapa!)
+3B9254|(¡R*s3 *s0*y¡Rey Kuwa, ahí está!)
+3B9278|¡Con usted creo que podría hablar\ndel amor verdadero, Kuwa!
+3B92B8|Señorita\n«¡¿Q-qué quieres?!»
+3B92E0|Señorita\n¿Qué dice, Kuwa?
+3B92FC|*y¡Partamos!*s3 *s0\n¡Kuwa!
+3B9320|Hacia la fuga\npor amor...
+3B933C|Encontrar\nnovia...
+3B9358|Pues ya...
+3B9370|Con una pinta tan\nllamativa...
+3B9390|No encontramos\na Rey Kuwa
+3B93A8|Hemos recorrido\nHaneda City entera
+3B93E0|¡Rey Kuwa!\n¿Dónde estás?
+3B93FC|¡Rey Kuwa, ¿dónde estás?!
+3B9418|Ahora hagamos\nlo que podamos
+3B943C|Si se fue a otra ciudad\nno podremos hacer nada
+3B947C|(Da un poco de pena...)
+3B949C|(Q-que lo afirmen\n así de seguro)
+3B94C0|¡Seguro que lo rechazan\nal ligar con mujeres, bicho!
+3B9508|¡Rey Kuwa no liga tanto, bicho!\n¡Todavía en Haneda City...!
+3B954C|¡Tranquilos, bicho!
+3B9560|¡¿Qué hacemos?!

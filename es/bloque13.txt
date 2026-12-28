@@ -1,0 +1,64 @@
+3942F0|Fin de la explicación
+394304|Ir a la sala de juegos
+39435C|Sobre el mapa
+39436C|No explicar
+394380|Explicar
+394390|Disfruta de\nesta versión
+3943B4|Con calma...
+3943D0|podrás verlo\ndesde el 30
+3943F8|Los escenarios del\nlaboratorio Mushiking
+394420|En casos así,\nsi eliges 30 aquí
+394458|«Quiero jugar desde el 30,\n ¡pero qué pereza!»
+394490|Puedes activar los flags\ndel escenario que quieras
+3944C0|Elige el cuarto\ndel Dr. Nebu
+3944E8|Primero, abajo a la derecha del mapa
+394500|Aún no hay forma de activar\nflags a tu gusto
+39453C|en cualquier momento,\nespera un poco más
+394574|Lo sentimos mucho
+39458C|Por cierto, aquí los\nflags no se conservan
+3945BC|Para volver al mapa,\npulsa el botón B
+3945F4|Puedes ver el\nescenario que quieras
+39461C|Y al elegir el número\nde escenario...
+394648|Elige\nCiudad Haneda
+394670|Primero, abajo a la izquierda\n(en la playa...)
+3946A4|Aviso
+3946B4|Para ver los escenarios\nque quieras,
+3946E4|elige\n«Reiniciar»
+394710|En la primera pantalla
+394724|Si quieres empezar\nde nuevo...
+39478C|O sea, si eliges el\nlaboratorio varias veces
+3947C8|Y al terminar,\nvuelves al mapa
+394804|Entonces podrás ver\nel escenario 2
+394830|Vuelve a elegir\nel laboratorio
+394864|Si quieres ver el\nsiguiente escenario...
+394888|Vuelves\nal mapa
+3948A4|Y cuando termine\nese escenario...
+3948D0|Empieza solo\nel escenario 1
+3948FC|Elige el\nlaboratorio Mushiking
+394928|Primero, arriba a\nla derecha del mapa...
+394980|Aquí,
+39498C|consulta la otra\nexplicación
+3949BC|Sobre los\nescenarios...
+3949E8|deberías volver\nal mapa anterior
+394A08|pulsa el botón
+394A24|Ahora, en el borde izquierdo
+394A3C|Si has ido por error,
+394A58|en realidad es otro\nsitio, ¡ojo!
+394A88|Aparece un mapa\nidéntico, pero...
+394AB4|Si pulsas en el borde\nderecho de la pantalla...
+394AE4|podrás moverte
+394B04|Si eliges\n«Avanzar el día»,
+394B2C|En ese caso, en el\nmenú de tu casa,
+394B50|De noche no\npodrás moverte, así que
+394B7C|se puede\nhacer
+394B98|Lo que puedes hacer en\ncasa en el juego
+394BC8|En «Tu casa», a la derecha\ndel centro...
+394BF8|se resume en\nesta explicación
+394C1C|En principio, casi\ntodos los sitios...
+394C48|¿Qué quieres\nque te explique?
+394C70|¿Te explico\nesta versión?
+394CA0|Es la versión del\n10 de febrero de 2005
+394CCC|Esta versión...
+394CE4|Hola a todos
+3958A8|¡Yo soy Doctor Black!
+3958C8|¡Ua, ja, ja, ja!

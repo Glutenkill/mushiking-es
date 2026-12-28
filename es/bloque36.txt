@@ -1,0 +1,397 @@
+3FB6F4|(Ese *n dice que\n derrotará a Akira)
+3FB720|(¡Si es Johnny, es el luchador\n Mushi de la leyenda!)
+3FB760|(¡Eh, eh, eh!\n ¡¿Qué hace Johnny aquí?!)
+3FB794|Y-Yuko\nTranquila
+3FB7B0|¡Kyaaa!
+3FB7BC|*y¡Vamos!\n¡Saluda como es debido!
+3FB7E4|E-eh... vale...
+3FB7F8|Soy\nJohnny Mushiking
+3FB818|Mucho gusto\nNoboru*s2...*s0 ¿te llamas así?
+3FB84C|Ja, ja\nTe han hecho pasarlo mal
+3FB878|¡Si lo ahogas más, Noboru\nse va a morir de verdad!
+3FB8B8|¡Y-Yuko!
+3FB8CC|*s1U-ugh... me ahogo...
+3FB8E4|Siempre\ndice cosas así esta chica
+3FB924|¡Argh!
+3FB934|¡Bah! ¡Saludar,\nni hablar!*s1...
+3FB968|¡Primero, saluda!
+3FB984|*y¡A quien ves por primera vez\nno se le dice «¿Johnny?»*s3 *s0!
+3FB9C4|¿Mm? ¿Q-qué?
+3FB9DC|Noboru
+3FB9E8|¡¿Johnny Mushiking,\nel de siempre?!
+3FBA0C|E-esta persona vestida de verde...
+3FBA30|Noboru...\n¿Qué te pasa?
+3FBA54|*s2...Ah, ah
+3FBA68|Dijeron que entrenabais aquí\n¡y vine a ver qué tal!
+3FBAB0|Le pregunté al Dr. Nebu\ny *n*k2 y los demás
+3FBAD4|Pero Johnny\n¿por qué has venido aquí?
+3FBAFC|(Johnny es más bromista\n de lo que parece...)
+3FBB48|...Bueno\n¡Quería asustaros!
+3FBB74|Ja, ja\n¿Os he asustado?
+3FBB94|¡Qué susto!
+3FBBA8|*y¡Hii!
+3FBBC0|*s1¡H*s3 *s0¡Hola!*y¡¡Uah!!
+3FBBE4|¿Serán cosas mías...?
+3FBBF8|Mm... Ahora me pareció\nnotar a alguien...
+3FBC34|Ja, ja\nGracias por el aviso
+3FBC54|Por eso *n*k1\n¡tampoco hay que bajar la guardia!
+3FBC88|Este refrán significa que si bajas\nla guardia, fracasas
+3FBCC8|¡Es lo mismo!\n¡¿Te estás burlando?!
+3FBD0C|Si bajas la guardia*s2...*s0\nbajas la guardia
+3FBD34|*s2....\n¿Podrías leerlo todo seguido?
+3FBD60|¡Así el «incluso quien destaca\nen algo» no pinta nada!
+3FBDA4|Claro que si bajas la guardia\nquizá te resfríes, pero...
+3FBE10|Esto es que, aunque seas bueno\nen algo, si bajas la guardia...
+3FBE44|Pero este refrán\nlo conocéis todos, ¿no?
+3FBE70|¿Un refrán?
+3FBE80|También se dice «hasta el mono\nse cae del árbol»
+3FBEB0|Seguro que\nse descuidó
+3FBEC8|Ja, ja, *n*k1\nCon lo fuerte que es
+3FBEEC|Uau*s2...*s0 he ganado
+3FBF0C|¡Vaya!\n¡He perdido!
+3FBF20|Pero no bajes la guardia
+3FBF38|Qué fuerte, *n*k1\nParece que cada vez eres más fuerte
+3FBF6C|¡Uf!\n¡He perdido!
+3FBF80|¡Bien!\n¡He ganado!
+3FBF94|E-encantada
+3FBFA8|¡Eres Hitomi!
+3FBFBC|Bien, el siguiente rival es...
+3FC004|Esta vez no\nte dejaré interrumpir...
+3FC028|¡Ya no me da miedo!\nEse*s3 *s0¡de verde!
+3FC070|Con tan solo saber...\nsu punto débil
+3FC09C|Ji, ji, ji
+3FC0A8|Ji
+3FC0B0|¡Esta vez no perderé!
+3FC0CC|¡Como\nsea, lo intentaré!
+3FC0E8|Ugh\nHe perdido...
+3FC0FC|Ja, ja, no es ninguna deuda...\n(¿Qué será ese «otra vez»?)
+3FC13C|¡Ay!\n¡He ganado!
+3FC150|¡Uah, uah!
+3FC15C|¡Ay!
+3FC164|Bueno, es verdad\npero...
+3FC190|¿Por qué\nme señaláis todos a mí?
+3FC1C0|¡¿E-eeh?!
+3FC1D4|(S-sí...)
+3FC204|¡Ja, ja, ja, ja!
+3FC214|*y¡Kyaaa!
+3FC224|¿Serán cosas mías...?
+3FC23C|¿Eh? Me pareció que\nalguien acaba de pasar...
+3FC26C|Ji, ji\n¡Entendido, Ryota!
+3FC294|¡Uf!\nHe perdido...
+3FC2B0|¡Bien!\n¡He ganado!
+3FC2C4|¡Eres Hitomi!
+3FC2D8|Pues... el siguiente rival es...
+3FC360|¿Un resfriado?
+3FC36C|¿Un rumor?
+3FC37C|Seguro que Hitomi y Noboru\nestán esperando
+3FC3AC|Ji, ji, es broma\nVenga, ¡vamos a entrenar!
+3FC3E4|¡N-no es eso!
+3FC3FC|¿Usas la enfermedad\npara librarte del entrenamiento?
+3FC424|En realidad\ndices eso y...
+3FC460|A ver*s2...*s0\nNo tienes fiebre
+3FC488|¡Uah!\n¡Eso no, por favor!
+3FC4A4|¡Quizá lo estén diciendo!
+3FC4BC|«¡Uooooh!\n ¡Maldito *n!»
+3FC4D8|Como lo derrotamos\nla otra vez
+3FC4F4|O quizá sea el\nDoctor Black, ¿no?
+3FC524|¡¿E-eeeh?!
+3FC534|...Quizá estén\ndiciendo eso
+3FC558|«¡Voy a\n derrotar a *n!»
+3FC574|Como ya es famoso por aquí\nquizá alguien...
+3FC5B0|Ja, ja, *n*k1\nÚltimamente, es verdad
+3FC5EC|Uau*s2...*s0\nQué estornudo
+3FC614|*y¡A*s3ch*s0ís!
+3FC62C|«Un luchador Mushi fuerte, a ver...»
+3FC650|«Por lo menos que se enfrente»
+3FC668|«No digo que\n gane a Akira, pero...»
+3FC69C|«A ver si sale»
+3FC6B4|«Algún otro luchador fuerte»
+3FC6D4|«¿Akira ganará\n todos los torneos...?»
+3FC708|«Entonces, claro»
+3FC71C|«...Ya veo»
+3FC730|«Por eso...\n a Akira no se le puede parar»
+3FC760|«De todos modos\n Johnny no va a torneos»
+3FC78C|«¿Pero?»
+3FC798|«Pero...»
+3FC7A8|«¡Y además\n en Haneda City!»
+3FC7CC|«¿Johnny?»
+3FC7E0|«Parece que ha vuelto  a aparecer»
+3FC800|«Eso fue\n hace poco»
+3FC824|«Y además desapareció\n hace varios años»
+3FC854|«Eso es lo que se rumorea»
+3FC870|«Porque Johnny\n en realidad no existe, ¿no?»
+3FC8A8|«Pone cara\n de que no le interesa»
+3FC8D8|«¡¿Q-qué pasa?!»
+3FC8EC|«...Ah, Johnny»
+3FC908|«¡El legendario\n Johnny Mushiking!»
+3FC934|«Johnny, Johnny»
+3FC950|«¿Quién es ese?»
+3FC96C|«¡E-eh!»
+3FC97C|«¡Uno que puede ganarle\n por pura fuerza!»
+3FC9A8|«¡Ah... ¡Hay uno!»
+3FC9C0|«¡Por pura fuerza!*s3 *s0\n Eso digo»
+3FC9F0|«Lo que yo pregunto es...»
+3FCA10|«Vaya, ¿de chiripa?»
+3FCA30|«Si ocurre una chiripa»
+3FCA4C|«Algún día alguien ganará»
+3FCA6C|«¡¿D-de verdad?!»
+3FCA88|«Pero*s2...*s0\n quizá esté por ahí»
+3FCAB8|«Pues... no se sabe»
+3FCAD4|«¿Existirá alguien\n que pueda ganar?»
+3FCAF8|«A un Akira así...»
+3FCB18|«Es perfecto*s2...*s0\n de verdad»
+3FCB44|«Y su capacidad para\n leer patrones rivales es increíble»
+3FCB78|«Se adapta a la jugada\n que quiere el rival»
+3FCBA0|«No saca la jugada\n que él quiere sacar...»
+3FCBD4|«Sí, hace combates\n sin un solo hueco»
+3FCC00|«Un combate perfecto\n ...es como decirlo»
+3FCC30|«Akira es, por así decirlo...»
+3FCC54|«Si Takuma hace combates\n elegantes»
+3FCC90|«Sí»
+3FCC9C|«Es fuerte hasta\n dar rabia, Akira»
+3FCCCC|«Aun así...»
+3FCCE4|«Takuma también\n era así, ¿no?»
+3FCD08|«Por cierto...»
+3FCD1C|«El campeón de Haneda City\n ya desde hace tiempo»
+3FCD4C|«No, es que\n lo invitan»
+3FCD94|«Parece que gana  a todos»
+3FCDB0|«Incluso fuera\n de Haneda City...»
+3FCDDC|«Dicen que últimamente»
+3FCDF8|«Parece que no\n ha perdido nunca»
+3FCE1C|«Sí, desde entonces\n Akira...»
+3FCE3C|«Ah, ¿el combate en que ganó\n a Takuma en la final?»
+3FCE70|«¿Ese combate en que ganó\n el torneo del *c2Tech Arena*c0?»
+3FCEB4|«De verdad...\n Qué fuerte es»
+3FCED4|Tac*s3 *s0tac*s3 *s0tac*s3 *s0tac
+3FCF0C|«¿Es Akira, no?»
+3FCF24|«El que dicen\n que es el mejor de Mushiking...»
+3FCF4C|«Ese es\n ahora en Haneda City»
+3FCF6C|«S-sí, ese es...»
+3FCF88|«E-eh, mirad»
+3FCFB4|¡E-eso no es así!
+3FCFC8|Yuko\nNo digas eso de repente...
+3FCFF4|¡Uah!\n¡Eso es aún peor!
+3FD014|¡N-no puede ser!
+3FD024|Uuuh\n¿Será que esto es...?
+3FD044|¡A... ach...!\n*y¡Achís!
+3FD0EC|¡Hiii!
+3FD0F8|¡Solo cuando\nestoy en buena forma!
+3FD120|Cuando luche contra\nla campeona...
+3FD158|Claro que no\nme forzaré
+3FD174|Será mejor\nque no te fuerces mucho
+3FD198|S-sí
+3FD1A4|Otra vez le insistí al médico\ny me dejó salir
+3FD1E8|Je, je
+3FD1F0|¡Ah! ¡Aoi!
+3FD208|(Uf...)
+3FD230|¡Hasta luego!
+3FD240|(Se está recuperando...)
+3FD264|(Es verdad\n Ni parece enferma...)
+3FD294|¡Cuando esté en buena forma!
+3FD2B0|Claro\nMi...
+3FD2C8|Quiero que\nluches conmigo otra vez
+3FD2FC|Campeona
+3FD310|Ya tengo que\nvolver al *c2hospital*c0
+3FD33C|¡Como dice el médico!\nBien, pues...
+3FD368|Hoy sí que\nestás en muy buena forma
+3FD394|(Mi honor\n por los suelos...)
+3FD3B4|(De la campeona...)
+3FD3E4|¡Ah!\n¡No, no!
+3FD404|¡Si lo intento, puedo!
+3FD420|¡Le he ganado\na la campeona!
+3FD440|¡Uau!\nHe... ¡he ganado!
+3FD460|Uau... ¿A-Aoi es\ntan fuerte...?
+3FD490|Pi-po, pi-po\nPi-po, pi-po
+3FD4B4|¡Llamad a una ambulancia!
+3FD4D4|¡A-alguien!\n¡Una ambulancia, por favor!
+3FD500|¡Qué sudor! ¡Qué desastre!\n¡Yuko!
+3FD52C|¡Aoi! ¡Aguanta!\n¡Aoi!
+3FD554|¡Aoi\nse ha desmayado!
+3FD574|Qué desastre\nAoi...
+3FD594|¡A*s3 *s0¡¿Aoi?!
+3FD5C4|Clac
+3FD5CC|Se ha hecho tarde...
+3FD5EC|Aoi, ya es hora\n¿volvemos al *c2hospital*c0?
+3FD624|Quería que viera cómo\nlucho contra la enfermedad...
+3FD65C|Al señor...
+3FD670|Quería\nver al señor...
+3FD68C|Y-yo... Hoy\nal señor...
+3FD6B8|...Snif, snif
+3FD6CC|*y¡Qué horror!
+3FD6E0|¡Pero qué...! ¡Herir a la gente\ny no dar la cara...!
+3FD718|.........Silencio
+3FD734|*y¡Vaya! ¡¿Quién ha hablado\nmal del Doctor Black?!
+3FD76C|A-Aoi...
+3FD784|Snif, snif...
+3FD79C|...Snif
+3FD7AC|Se ha ido...
+3FD7C4|Ah...\n¡Doctor Black!
+3FD7E0|Pum, pum, pum, pum...
+3FD7FC|¡No...\n¡No tenemos ninguna relación!
+3FD82C|Esta niña\ny yo...
+3FD850|T-todos\nsed amables con la niña
+3FD880|...S-señor
+3FD894|¡Señor!*s3 *s0\n¡Señor!
+3FD8B4|¡Yo\nno me siento mal!
+3FD8D4|Volveremos a ser\nextraños
+3FD8F0|La niña y yo\n*s1no tenemos *s0nada que ver
+3FD92C|Ir al *c2hospital*c0\nya se acabó
+3FD95C|¿O-olvidar...?\nNo...
+3FD984|Escucha, a mí\ndebes olvidarme
+3FD9B0|Está bien, está bien\nNo hace falta que digas nada más
+3FD9E8|Hoy también quise venir\nporque pensé que el señor estaba
+3FDA30|Señor, a mí eso\nno me importa nada
+3FDA74|Esta será\nla última vez
+3FDA90|Por eso, niña\nhablar conmigo...
+3FDAC8|Si te llevas bien conmigo aquí\n¡todos te odiarán!
+3FDB08|...¡¿Eh?!
+3FDB18|Conmigo\nEsto es una despedida
+3FDB48|¡¿Q-qué?!\nEl señor de negro
+3FDB64|N-niña
+3FDB78|S-señor...
+3FDB8C|Soy un pesado que siempre\nencasqueta escarabajos grandes
+3FDBD0|¡Soy el\nque todos aborrecen!
+3FDC04|¡Es lo que\ndicen todos!
+3FDC2C|Giro
+3FDC34|El señor de negro\nno es tan malo...
+3FDC5C|N*s2...*s0no es verdad, ¿no?
+3FDC74|(Hoy todos\n se han pasado un poco...)
+3FDCB0|(Sí...)
+3FDCC0|(Está muy\n decaído...)
+3FDCF8|(¡Ah!\n D-Doctor Black...)
+3FDD1C|Tampoco molesta tanto\na la gente
+3FDD54|¡S-sí, todos! El Doctor Black tiene\ncosas molestas, pero...
+3FDD98|¡E-eh! ¡Un momento!\nTodos os habéis pasado, ¿no?
+3FDDD0|Incluso entre los luchadores Mushi\nes una oveja negra
+3FDDFC|Este hombre\ntiene mala fama por aquí
+3FDE24|Mejor no\ntener trato con este señor
+3FDE50|Oye, chico\nTu cara no me suena
+3FDE78|(Es ese tío pesado\n que nos fastidia)
+3FDEA4|(Sí, siempre nos molesta\n mientras jugamos a Mushiking...)
+3FDEE4|(Eh, mira, ese de allí\n es el Doctor Black...)
+3FDF18|Cuchicheo, cuchicheo...
+3FDF2C|Cuchicheo...
+3FDF3C|Antes perdí, pero...\n¡esta vez lo daré todo!
+3FDF74|¡Sí!
+3FDF80|Pues vamos ya...\n¡Combate contra mí!
+3FDFB4|Ya veo, ya veo\nYa no hay de qué preocuparse
+3FDFE4|(Eh... antes dijo que solo\n había salido por un día)
+3FE028|¡Ya estoy\ncompletamente curada!
+3FE044|S-sí\n¡Así es!
+3FE05C|¡Oh! Niña\n¿Ya estás mejor del cuerpo?
+3FE094|¡Ah!\n¡El señor de negro!
+3FE0AC|¡Ugh*s2...*s0\nDoctor Black...
+3FE0D0|Ah, esa voz...
+3FE0E8|*y¡Soy yo!
+3FE100|La próxima rival\nde esa niña será...
+3FE134|¡Es*s3 *s0*y¡Un momento!
+3FE15C|Entonces ahora\n¿combatimos tú y yo?
+3FE188|Ji, ji\nQuizá tengas razón
+3FE1A4|No, no importa... Mejor\nla campeona tiene que ser fuerte
+3FE1E4|Ja, ja, ja*s2...*s0\nPerdona, Aoi
+3FE210|¡Vaya, *n*k2!\n¡Podrías contenerte un poco!
+3FE244|Uau*s2...*s0 Qué fuerte, campeona\nHe perdido
+3FE280|¡S-sí!\n¡No perderé!
+3FE29C|¡Combate!\n¿Qué tal? ¿Un duelo conmigo?
+3FE2C4|Pues entonces... como prometimos\n¡sigamos!
+3FE300|Abrazarse\nante todos... es que...
+3FE35C|La primera vez que fui\nestaba totalmente decaída
+3FE39C|Pero\nqué bien, de verdad
+3FE3D4|(Que Aoi sonría\n así...)
+3FE404|(E-es verdad\n Qué raro...)
+3FE428|Qué raro, ¿eh?
+3FE438|Te hace pensar\n«¡¿Qué es la enfermedad?!»
+3FE468|Si te ríes\nasí...
+3FE488|(¡Lo sabía!)
+3FE49C|(¡Uah!)
+3FE4C0|¿V-vale?\n¡Mirad bien!
+3FE4DC|(E-eso es...)
+3FE4F4|(Ugh...)
+3FE504|¿Lo sabéis todos?
+3FE518|Existe una forma de reír\nque da ánimo
+3FE550|Quizá sea porque\núltimamente me río mucho
+3FE590|¿Por qué será?
+3FE5B0|Ahora\nestoy en buena forma
+3FE5D0|Me dijeron que puedo\nsalir solo por un día
+3FE60C|No, no es eso\nEs que al médico...
+3FE638|¿Ya te has\ncurado de la enfermedad?
+3FE654|Uau\n¿Te han dado el alta?
+3FE670|¡Ah, Aoi!
+3FE694|La campeona\n*n
+3FE6D4|Pero será mejor que\nno te fuerces mucho
+3FE700|¿A-así es?
+3FE710|¡Aoi!
+3FE720|¿Q-qué?
+3FE734|J-ja, ja, ja...
+3FE748|¡¿A-Aoi es\ntan fuerte...?!
+3FE790|(Porque hoy todos...)
+3FE7B4|(...¡Ah! Doctor Black...)
+3FE7D8|(Eh... antes dijo que solo\n había salido por un día)
+3FE820|J-ja, ja*s2...*s0\nPerdón
+3FE840|¿Qué tal?\n¿Un combate aquí y ahora?
+3FE86C|Pues entonces... cumpliré\nla promesa de la otra vez
+3FE8A4|(¡Q-qué raro es esto!)
+3FE8BC|(¡Nooo!)
+3FE8CC|(N-no será que...)
+3FE8E4|¡A-Aoi!
+3FE8FC|*s2...¡¿Eh?!
+3FE978|¿Por qué estaría el Doctor Black\nen el *c2hospital*c0?
+3FE9B8|¿Eh?\n¿Q-qué?
+3FE9CC|Ah... Hay otra cosa\nque quiero que me expliques
+3FEA08|¡Traeré aquí\nal Doctor Black!
+3FEA30|¡Aoi\nespérame!
+3FEA58|¡Claro!\n¡A la *c2mansión del Doctor Black*c0!
+3FEA8C|¿Ir...? ¿A dónde?
+3FEAAC|Esto ya...*s2...*s0\n¡Solo queda ir!
+3FEAFC|Ya veo...
+3FEB20|Pensé que yo también\npodría esforzarme*s2... *s0
+3FEB54|Si veía al señor luchar con ganas\ncon escarabajos grandes...
+3FEB98|Porque dijeron que el señor\nde negro siempre está allí
+3FEBC8|Pensé que así me esforzaría\ny fui a la sala de juegos
+3FEC04|Ver al escarabajo grande\nluchando con todas sus fuerzas
+3FEC38|Y no sabía\nqué hacer
+3FEC60|Aun así...\nTenía muchísimo miedo
+3FEC8C|(La conversación de entonces\n era esa...)
+3FECBC|(Existía...)
+3FECD4|(Cosas así...)
+3FECEC|¡Estos escarabajos grandes\nse reirán de ti!
+3FED18|Si sigues teniendo\nmiedo de la enfermedad...
+3FED44|Niña, no tengas miedo\n¡cura la enfermedad!
+3FED80|¡Siempre rebosa de energía!
+3FEDA0|¡El escarabajo grande\ntiene mucha vitalidad!
+3FEDCC|Me enseñaba la carta de escarabajo\ngrande y decía cosas así
+3FEE0C|Ji, ji\n¿A que es gracioso?
+3FEE3C|¡Cien veces de ánimo\ny mil veces de valor!
+3FEE68|Seguro que, si ves los bichos\nde Mushiking, niña...
+3FEEA8|Los bichos de Mushiking siempre\nluchan con mucho ánimo, ¿no?
+3FEEEC|¡No te dejes\nvencer por la enfermedad!
+3FEF0C|No te dejes vencer
+3FEF1C|Escucha\nniña
+3FEF34|Siempre me hablaba\nasí
+3FEF5C|Y cuando le contaba\nque tenía miedo
+3FEF88|Casi todos los días\nhablábamos aquí
+3FEFB8|El señor era divertido\ny enseguida nos hicimos muy amigos
+3FEFF4|(¡Chis!)
+3FF000|(¡Ay, ay, ay!)
+3FF010|Toc
+3FF018|(¡¿Eh?!\n ¡¿El Doctor Black?!)
+3FF040|El señor...\nEra amabilísimo
+3FF068|¿Os conocisteis\naquí*s2...*s0 en el *c2hospital*c0?
+3FF09C|Se refiere al Doctor Black
+3FF0B4|Entonces, ese...\nConocí al señor de negro
+3FF0E8|Aun así, tenía mucho\nmiedo
+3FF110|Mamá y papá dicen\n«no te preocupes», pero...
+3FF144|El médico dice «seguro que sale\nbien», pero...
+3FF18C|En realidad, ahora yo...\nme van a operar
+3FF1B8|¿Miedo de qué?
+3FF1D0|No, no es eso\nTengo*s2...*s0 miedo
+3FF200|Querías jugar a Mushiking\ntanto como para eso, ¿eh?
+3FF230|Así que era eso...
+3FF248|Le pedí que me dejara salir\ndiciendo que volvería enseguida
+3FF274|Verás\nLe insistí al médico
+3FF29C|*s1Entonces...\n*s0¿por qué salir...?
+3FF2D0|La enfermedad...\nNo es que esté mejorando...
+3FF314|No
+3FF33C|Va mejorando poco a poco\n¿no?
+3FF370|P-pero\nSi puede salir...
+3FF3A0|Ay, mira\nNo llores, no llores

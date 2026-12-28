@@ -1,0 +1,85 @@
+383B94|Efecto:\nmás ataque mientras te anima
+383BC4|Golpea, aturde con el Vendaval,\nlanza tajos sin parar\ny da el golpe final.
+3843D8|Carácter: defensivo\nSupertécnica: Cuna Giratoria
+384414|Ciervo de pinzas muy complejas,\nque usa sus puntas con destreza.\nVive en alto y odia el calor.
+384488|Carácter: equilibrado\nSupertécnica: Ataque Topo
+3844B8|Pinzas como tenazas y franja\nnaranja. Adora la flor del coco.\nPara ser ciervo sierra, vive mucho.
+384520|Carácter: ofensivo\nSupertécnica: Azote Inverso
+384550|Kabuto enano cubierto de vello.\nPara su tamaño, es muy peleón.\nAmenaza con chillidos.
+3845B8|Rueda agarrando al rival y, ya\ndébil, lo estampa desde el cielo\ny lo estruja.
+384608|Se entierra para engañar al rival\ny ataca de golpe\ndonde no lo ven.
+384654|Lanza al rival contra el suelo, lo\ncaza al rebotar\ny lo vuelve a lanzar.
+3846A4|Golpea desde bajo tierra, sin ser\nvisto, y remata atacando\ndesde el cielo a toda velocidad.
+38470C|Al personalizar, si la afinidad\nno llega a ★, se queda\nen «Ataque Topo».
+38475C|Lo lanza como un yoyó desde lo\nalto, gira al revés y, al volver,\nlo arroja contra el suelo.
+3847C8|Al personalizar, si la afinidad\nno llega a ★, se queda\nen «Azote Inverso».
+384974|Yaiba
+38497C|Joe
+384990|Invitado especial
+3849A8|<vacio>
+3849C8|Tesoro de Bolivia
+3849EC|Halcón naranja
+384A20|<vacio>
+384A3C|Artesano de patas rojas
+384A68|<vacio>
+384A88|Enigma de Brasil
+384AAC|<vacio>
+384ACC|Leyenda azul
+384AF8|Príncipe del harén
+384B2C|<vacio>
+384B4C|Gigante magnífico
+384B78|<vacio>
+384B90|Grandes pinzas
+384BC4|<vacio>
+384BE8|Guardián de Borneo
+384C18|<vacio>
+384C40|Cortas pero temibles
+384C74|<vacio>
+384C8C|Sangre ardiente
+384CA4|<vacio>
+384CC8|Gema en bruto africana
+384CF0|<vacio>
+384D10|Cuerno protector
+384D3C|<vacio>
+384D4C|Kabuto óxido
+384D64|<vacio>
+384D7C|Patas largas
+384D9C|<vacio>
+384DC0|Joya de África
+384DEC|<vacio>
+384DF8|Seductor bicolor
+384E28|<vacio>
+384E40|Armadura de oro
+384E64|<vacio>
+384E80|Patas del terror
+384EA4|Ídolo de todos
+384EC4|<vacio>
+384EDC|Cara imponente
+384EF8|Ciervo con astas
+384F2C|<vacio>
+384F48|Pequeño y rudo
+384F64|<vacio>
+384F84|Guerrero de plata
+384FAC|<vacio>
+384FC8|General del norte
+384FE8|<vacio>
+385000|Bello caballero
+385028|<vacio>
+385034|Ciervo del misterio
+385058|<vacio>
+385074|Rey de los bichos
+38508C|Samurái de la sierra
+3850B4|<vacio>
+3850C0|Cuerno milagroso
+3850E4|Luchador asiático
+38510C|<vacio>
+385128|Guerrero sigiloso
+385148|<vacio>
+385160|Héroe de Japón
+38517C|<vacio>
+385190|Coloso fantasma
+3851B4|<vacio>
+3851D4|El arma de Asia
+3851FC|<vacio>
+385224|Tanque de terciopelo
+385250|<vacio>

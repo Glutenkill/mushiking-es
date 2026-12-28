@@ -1,0 +1,417 @@
+3C0038|Ji, ji
+3C0044|(¡Eh!)
+3C0050|(¡Venga ya!)
+3C005C|Ja, ja, ja\nEsta niña no capta el ambiente...
+3C0088|¡*n*k1!\nK-Kei... ¡Perdone!
+3C00B0|Ji, ji, que lo diga *c1Dr. NEBU Masters*c0\nme da mucha confianza
+3C00FC|¿Verdad? *n*k1, tú también\nlo piensas, ¿no?
+3C0120|Esta vez voy un poco en serio\ny por eso ganaré fácil
+3C0164|Dicen que en todos los torneos\nno ha perdido casi nunca
+3C01A4|Takuma es fuerte
+3C01BC|Tú eres...\nRyota, ¿verdad?
+3C01E4|Tranquila\nEsto... Kei
+3C0214|....Kei
+3C0228|Ya no soporto ver así a Takuma\n¡Es muy duro!
+3C025C|Se puso así de repente\ny me da miedo...
+3C0298|Siempre habíamos disfrutado los dos\njugando a Mushiking
+3C02D4|No me dice nada de qué\npasó aquel día
+3C0308|Y dice eso y se pasa el día\nentrenando Mushiking en algún sitio
+3C0348|¡Takuma da miedo desde aquel día!\n«¡Ganaré a Akira sin falta!»
+3C038C|¡\n(Ese de la otra vez... ¿no?)
+3C03AC|Y en ese torneo parece que\nparticipa un tal Akira
+3C03EC|Habrá otro torneo y\nTakuma participará
+3C042C|...Pero\núltimamente me da miedo
+3C044C|...¿Kei?
+3C0460|¡Hacen una pareja\nperfecta!
+3C0484|Pero una pareja de *c1GC*c0\ny *c1GP*c0...
+3C04B8|¡Uau, Kei, si no me\nlo habías dicho!
+3C04F4|Hasta me llamaban\n«la reina de Haneda Land»
+3C0524|Ji, ji... Y al final\nhasta me pusieron apodo
+3C0560|¡Uau!\n¡Increíble!
+3C0578|Por eso vine tanto aquí\ny al final me hice *c1GP*c0
+3C05C0|Lo que no soporto es que...\nTakuma se vaya muy por delante
+3C0604|Que las chicas griten «kyaa»\nno me importa nada
+3C0640|Takuma es fuertísimo en Mushiking\ny lo llaman de todos lados...
+3C0688|...¿Qué significa\neso?
+3C06A8|Quiero\nalcanzar a Takuma
+3C06C8|*s3...*s0Alcanzarlo
+3C06E4|Uau, así que era eso
+3C06FC|Vengo a jugar\nen serio a Mushiking
+3C0724|Ji, ji, no es eso\nMás bien, aquí...
+3C0760|Mi hermano Takuma ya era\nfuerte en Mushiking entonces
+3C0794|Antes jugábamos\nmucho aquí, ¿verdad?
+3C07BC|Vaya\n¿Con nostalgia del pasado?
+3C07DC|Yo sigo viniendo aquí\nde vez en cuando
+3C0818|¿Y tú, Yuko?\n¿Qué haces aquí?
+3C083C|Venir a un sitio así\nes raro, ¿no?
+3C0868|Pero, ¿qué te pasa?
+3C087C|No, no... da igual
+3C0894|Ah, perdón...\nNo tengo tacto
+3C08C8|Ji, hoy vienes sola\n¿Y mi hermano Takuma?
+3C0908|¡Ah, Kei!
+3C091C|Es lo que pasa con los niños\nque se vuelcan en Mushiking
+3C0948|¡Y todo porque esos dos\nson muy niños!
+3C0984|Uf, con lo joven que soy...\nQué pena
+3C09B0|(¿No habré hablado\n como una señora mayor?)
+3C09EC|*s1...*s0*y¡Eso!
+3C0A04|Vaya, vaya, si os emocionáis\ntanto os caeréis y os haréis daño...
+3C0A44|¡No te\nimpacientes tanto!
+3C0A60|Ah, *n*k1
+3C0A80|¡Bien!\n¡Hoy también a jugar a Mushiking!
+3C0AA4|Ji, ji, hoy también voy a\njugar a Mushiking a tope
+3C0B4C|No recuerdo
+3C0B5C|Como antes
+3C0B68|¡Uau, uau, uau, uau!
+3C0B7C|¡Con las *c1cartas GP*c0 de este duelo\nse decide que será *c1GC*c0!
+3C0BD0|¡El jugador Akira!\n¡Nada menos que el jugador Akira!
+3C0C04|El que venció y ganó\nal jugador Takuma es...
+3C0C34|Campeón anterior...\ny mejor luchador de Haneda City
+3C0C74|Y por último, una vez más
+3C0C90|(T-Takuma...)
+3C0CAC|(Ahora...\n Ahora dejémoslo en paz)
+3C0CE0|(Ni Kei, que debería estar\n más cerca, lo sigue)
+3C0D20|(Ah... eso es...)
+3C0D3C|(¿Sabes por qué\n ella no lo sigue?)
+3C0D68|(K-Kei)
+3C0D7C|Eh*s2....*s0Ah
+3C0D94|¡Ryota, mira!
+3C0DAC|¡Qué!
+3C0DB8|Está bien\nDéjalo
+3C0DD0|¡P-pero no podemos dejar\nasí a Takuma!
+3C0E04|Ryota...\nNo lo sigas
+3C0E24|¡¿Y-Yuko?!\n¡¿Qué haces?!
+3C0E58|¡Ah... Takuma!\n¡Espera!
+3C0E7C|Solo... un poco...\ndéjame solo
+3C0EAC|Está bien...\nEstá bien, Kei
+3C0EC8|¡No! ¡No es así!\n¡No es así!
+3C0EF0|Qué... qué\nderrota tan fea he tenido
+3C0F28|¡Takuma! ¡Takuma!
+3C0F30| ¡Takuma!
+3C0F3C|....Ah\n...¿K-Kei... eres tú?
+3C0F68|¡T-Takuma!
+3C0F78|¡Kyaa! ¡Takuma!
+3C0F94|¡Takuma!\n¡Muy bien!
+3C0FB0|¡Un gran aplauso!
+3C1000|Aunque el jugador Takuma, orgulloso\nde su fuerza, perdió por poco...
+3C1038|Tambaleo...
+3C1048|*s3(¿Eh... ah... yo...\n He sido... un juguete?)
+3C1084|Lo he pasado bien, *s3*c1maestro*c0*s0 Takuma\nJu... ju, ju...
+3C10C4|¡¿Qué...?!
+3C10D4|Lo emocionante...\nno me desagrada
+3C10FC|...Ju, ju, ju\nUn duelo como el de hoy...
+3C1134|Si hubieras jugado normal...\nhabrías ganado tú
+3C1170|Pero por esa magnífica cosa\nhas perdido ahora
+3C11B0|Je, qué magnífico eres\n*s2....*s0tú
+3C11EC|«No rendirse hasta el final»
+3C1208|A-Akira...\n¿Por qué... por qué...?
+3C1234|*s1¡Ese modo de pulsar...*s0\n¡Es imposible!
+3C1260|*s1¡¿Elegir victoria especial?!\n*s1¡Es imposible...!
+3C1294|*s1¡Co*s3 *s1n sello de habilidad\nanulando mi habilidad, contra mí...!
+3C12D4|*s1Ah... ah...
+3C12EC|¡T-Takuma ha perdido!
+3C130C|¡¿Por qué?!\n¡¿Qué ha pasado?!
+3C1330|¡Uah!
+3C133C|....Silencio
+3C134C|........
+3C1360|¡¡¡El jugador Akira!!!
+3C137C|¡El nuevo campeón es un nuevo\nastro aparecido en *c2Tech Arena*c0!
+3C13C4|Que pudiera jugar esa mano...
+3C13E8|¡El jugador Takuma\nha sido derrotado ahora mismo!
+3C141C|¡Nada menos que el campeón\nde *c2Tech Arena*c0!
+3C1454|¡Y!
+3C1460|Esa mano...
+3C1478|¡Se activa el rompe empate\ndel jugador Akira!
+3C14A8|¡Jugador Akira! ¡Jugador Akira!\n¡Había pulsado la victoria especial!
+3C14F0|Q-qué...
+3C1508|*y¡Increíble! ¡Increíble! ¡Increíble!\n¡Y con el sello de habilidad!
+3C153C|....Je
+3C154C|*y¡Empate!
+3C1560|Esto...
+3C1570|¡Q...
+3C157C|¡Ooooh!
+3C1588|*s2............
+3C15A4|¡Zas!
+3C15B0|(¡Yo, ahora!*s3 *s0¡Ahora mismo!\n ¡No puedo rendirme!)
+3C15F8|(No rendirse hasta el final...\n ¡Se lo he dicho a todos!)
+3C163C|(¡He previsto que Akira jugará\n la misma mano que la otra vez!)
+3C167C|(¡Ugh... No te acobardes, Takuma!\n ¡No hay margen de elección!)
+3C16C0|¡Ya no queda tiempo!\n¡Rápido!
+3C16E4|¡Rápido!\n¡Pulsa el botón ya!
+3C1704|(....¿Qué botón debo\n pulsar yo?)
+3C1740|(Pero Akira dijo...\n «igual que la otra vez»)
+3C1780|(Y... incluso con empate\n yo pierdo)
+3C17B0|(Akira*s2...*s0¡Akira gana el torneo\n con un empate!)
+3C17F8|(No... no puede ser...\n ¡No puede ser!)
+3C182C|¡Hermano Takuma!
+3C184C|¡La última jugada*s2...*s0\nduda y duda!
+3C1880|¡Ooooh!\n¡¿Qué le pasa al jugador Takuma?!
+3C18A8|(¿Igual que la otra vez?)
+3C18C4|(¿Qué... qué habrá pulsado\n Akira?)
+3C1904|Ju, ju, ju
+3C1910|Si juegas tu fuerza final...\nquizá vuelvas a ganar
+3C1950|...No puede ser
+3C1960|Sonrisa
+3C1968|Akira... no será...\nNo será que tú a propósito...
+3C19A4|¡Qué...!
+3C19B0|*s1«Igual que la otra vez»*s0\n¿no?
+3C19D4|Antes lo dijiste\ntú mismo, ¿no?
+3C19FC|Tú...\n¿Por qué te sorprendes?
+3C1A24|...E*s3 *s0Esto es
+3C1A40|¡Uau! ¡Uau! ¡Uau!
+3C1A54|¡Esta vez también puedes!\n¡Takuma! ¡Aún no! ¡Aún no!
+3C1A88|¿Se esfumará\nel sueño de las tres seguidas?
+3C1AB0|¡De aquí ha remontado\ncon creces!
+3C1AD0|¡N-no!\nTakuma, en aquel momento...
+3C1AFC|Jugador Takuma\n¿¡Se acaba ya!?
+3C1B2C|¡Es idéntico al evento de\n*c2Haneda Land*c0!
+3C1B70|¡Qué olvidadizo!\nPues esto...
+3C1B9C|*n*k1\n¿Lo recuerdas?
+3C1BB0|...¡E-esto es!
+3C1BC8|¡Kyaa! ¡Noooo!\n¡Takuma!
+3C1BEC|¡Uah! ¡Uah! ¡Uaah!
+3C1C04|¿¡Será\nel final!?
+3C1C24|¡Esta situación es dura\nincluso para el rey de la remontada!
+3C1C64|¡Increíble! ¡Increíble! ¡Increíble!\n¡Gran apuro del jugador Takuma!
+3C1C98|¡La vida entra\nen zona roja!
+3C1CCC|Y...
+3C1CF8|¡Y aquí se activa la técnica\nespecial del jugador Akira!
+3C1D30|¡Uah!\n¡Ooooh!
+3C1D48|¡Ambos han derrotado al primer bicho\ny entran en el segundo!
+3C1D8C|¡Y el duelo está\nal rojo vivo!
+3C1DAC|¡Zas!
+3C1DB8|¡N-no me subestimes!
+3C1DCC|Bien, hoy sí*s3...*s0\ndivierteme, Takuma
+3C1E10|¡¿Igual que\nla otra vez*s3...*s0?!
+3C1E38|*y*s2....*s3 *s0¡¡\n¡E-esto es...!
+3C1E68|*s2...*s0Sonrisa
+3C1E7C|¡Empieza el escaneo de ambos!\n¡Un gran punto del duelo!
+3C1EC0|¡1!
+3C1EC8|¡2!
+3C1ED0|¡3!
+3C1ED8|¡Es un duelo sin derecho a perder!\n¡Vamos, todos juntos!
+3C1F18|Mientras tanto, el retador\nentre abucheos
+3C1F40|¡El campeón también recibe\nlos ánimos de una chica!
+3C1F70|Y aquí...
+3C1F84|¡No pierdas!\n¡Hermano Takuma!
+3C1FA4|Kei*s2...*s0\n¡Sí!
+3C1FC4|Yuko, mira también\nEs la gran hora de nuestro Takuma
+3C1FFC|Tranquila\nNo apartaré la vista
+3C2024|¿Verdad, Kei...?
+3C2038|(Kei...\n ¿Estará bien?)
+3C2064|¡Grito de Takuma!
+3C2078|¡Ooooh! ¡Aquí, desde\nel inicio de *c2Tech Arena*c0...!
+3C20B8|*s2¡Ta-ku-ma!*s3  *s2¡Ta-ku-ma!
+3C20E0|*s2¡Ta-ku-ma!
+3C20F0|¡Takuma! ¡Takuma!
+3C2110|¡El jugador Takuma!
+3C2124|Aquí, en *c2Tech Arena*c0, donde\nobtuvo numerosas glorias...
+3C216C|Y por este lado...
+3C218C|¡Por favor,\nno lancéis cosas!
+3C21B4|Pero, señoras y señores
+3C21C8|¡¿Estará bien\nel jugador Akira?!
+3C21F0|¡Qué presión\ntan brutal!
+3C2214|¡Se ha puesto en contra\na todo el recinto!
+3C2244|¡Seguro que influye\nlo que dijo antes...!
+3C226C|¡Si ganas a Takuma\nno lo permitiré!
+3C229C|¡Largo de aquí!
+3C22B4|¡Fuera!
+3C22C4|¡Buuu! ¡Buuu!
+3C22DC|¡Veamos cómo afecta\nlo que dijo antes!
+3C2314|¡Jugador Akira!
+3C2328|Por fin ha llegado a esta final,\ntal como había anunciado...
+3C2368|¡Bien, bien, bien, bien!\n¡Ya llegan, ya llegan, ya llegan!
+3C2394| *c2Y el torneo avanzó\n sin contratiempos....*c0
+3C23D4|*s3¡Listos!  *s0¡Ya!
+3C23F0|¡Bien, todos juntos!\n¡Vamos!
+3C2418|¡Empieza la segunda ronda\nentre los que han ganado!
+3C2450|¡Y han terminado también\nlos duelos de los otros grupos!
+3C247C|¡Atención! ¡Aquí se miran\nfijamente los dos!
+3C24BC|Que ser fuerte... ser el más fuerte\nes lo que lo es todo
+3C24F8|Pero lo que entiendo eres tú
+3C2514|Que me lo diga\nun rey de la remontada
+3C254C|Je... Me alegra
+3C2564|¡Te enseñaré que Mushiking no es\nun juego que solo busque la fuerza!
+3C25A8|Yo... no puedo\nperdonarte
+3C25D0|....Akira
+3C25E4|Quién es el más\nfuerte...
+3C2610|Sí...\nPronto lo sabrás
+3C2630|*s1A mí me\nderrotarás vergonzosamente
+3C2654|Pronto lo sabrás\nY tú...
+3C2680|¡Otra vez con eso!
+3C2698|Total, soy yo\nEl duelo actual no importa
+3C26D0|....Luchar contigo\nes
+3C26F8|....una tontería
+3C270C|¡Takuma, qué guapo!
+3C2728|¡Muy bien! ¡Takuma!
+3C2740|¡Clap, clap, clap, clap!
+3C2754|¡Un aplauso al campeón\ntranquilo y amable!
+3C2790|C-como era de esperar, Takuma
+3C27AC|E-es verdad...\nMe he dejado llevar...
+3C27E4|¡Aún hay gente luchando!\n¡No molestéis sus duelos!
+3C282C|Ah...\nTakuma...
+3C2848|¡Por favor, parad!
+3C2864|¡No lancéis cosas...\nal escenario!
+3C2890|¡Uah!\nEspectadores
+3C28B0|¡Uau, uau! ¡Uau, uau!
+3C28C8|¡Va contra los\nmodales de Mushiking!
+3C28EC|¡Eso, eso!
+3C28FC|¡Qué forma de hablar\ntan terrible!
+3C2920|¡Buuu! ¡Buuu! ¡Buuu!
+3C2934|¡Hasta el recinto abuchea\nestas palabras!
+3C2974|Esas palabras\nno se pueden decir, Akira
+3C29AC|Ah...\nEh, eh, eh, eh
+3C29C8|...No es nada\nSolo que el rival era flojo
+3C29EC|¡Jugador Akira!\nEn la primera ronda fue fuerte
+3C2A18|¡Ahora llega\nla entrevista!
+3C2A3C|¡Es la perfección!
+3C2A54|Además, la vida\nle queda casi entera
+3C2A80|¡El jugador Akira ha ganado\ncon un solo bicho!
+3C2ABC|¡Esto es*s3.......*s0\njugador Akira!
+3C2AE8|¡Atención! Ya hay grupos\nque han terminado su duelo
+3C2B1C|¡Y los duelos de cada uno\nse encienden desde el inicio!
+3C2B58|¡Uaaaah!
+3C2B68|¡Toma!
+3C2B74|¡Hala!
+3C2B7C|¡Zas!
+3C2B88|¡Listos! ¡Ya!
+3C2B9C|¡Tech Cup, que atrae la mirada\nde los luchadores de Haneda City!
+3C2BE0|¿Qué jugador retará\nal jugador Takuma?
+3C2C24|Con un comentario memorable,\ngano la vez pasada de calle
+3C2C60|¡Ja, ja, gracias a todos!\n¡Me esforzaré por ganar!
+3C2CA0|(Kei...)
+3C2CB8|(T-Takuma...)
+3C2CD0|¡Arrasa también esta vez!
+3C2CEC|¡Muy bien! ¡Takuma!
+3C2D04|¡Takuma! ¡Takuma!\n¡Takumaaa!
+3C2D2C|¡Kyaa! ¡Kyaa! ¡Kyaa!
+3C2D48|¡Jugador Takuma Toda!
+3C2D60|¡El campeón de campeones!
+3C2D84|Claro, hoy el foco está en\nel llamado «rey de la remontada»
+3C2DCC|Se disputará esta\nTech Cup, pero...
+3C2E04|Bien, ahora, con todos\nlos que están aquí alineados
+3C2E30|Vamos\nsilencio, silencio
+3C2E60|¡Uuuh, uuuh, uuuh!
+3C2E78|¡Thank you, baby!
+3C2E90|La tienda aún está en obras,\npero los que habéis venido...
+3C2ED4|¡La Tech Cup de *c2Tech Arena*c0\nque decide al más fuerte!
+3C2F10|¡Damas y caballeros!\n¡Por fin ha llegado!
+3C2F58|(No es un acosador...)
+3C2F78|(Eso es como...)
+3C2F94|Soy fan de Takuma\ny sin querer...
+3C2FC0|V-vaya...
+3C2FD4|*y¡Y me lo sé de memoria!\n¡Un discurso larguísimo!
+3C300C|*y¡¿Cómo conoce Ryota\nel comentario?!
+3C303C|...O sea
+3C3050|¿Verdad? ¿Verdad?
+3C3068|Uau...\nQué comentario tan maduro
+3C3094| «Hoy me habéis apoyado mucho\n ¡Gracias!»
+3C30D4| «Siento que puedo\n ser un verdadero *c1GC*c0»
+3C3100| «Y cuando logre las tres\n seguidas en esta Tech Cup»
+3C3140| «Participad también\n en la próxima Tech Cup...»
+3C3170| «¡Estoy muy orgulloso de\n haber logrado dos seguidas!»
+3C31AC| «Estoy contento solo por poder\n participar en este torneo»
+3C31E8| «Y la Tech Cup, que se disputa\n en ese alto nivel»
+3C3228| «Es famosa por su alto nivel\n dentro de Haneda City»
+3C3268|«*c2Tech Arena*c0, de donde han salido\n muchos *c1GC*c0 y *c1GP*c0 del pasado
+3C32B4|¿Qué comentario?
+3C32C8|Takuma, cuando ganó la otra vez\ndijo un comentario genial, ¿no?
+3C330C|Y el torneo de *c2Tech Arena*c0\nse llama «Tech Cup»
+3C3350|De vez en cuando\nhace eventos así
+3C3384|Pero si está cerrada\nmucho tiempo, no viene gente
+3C33C0|Pero la están reformando\ny ahora está cerrada
+3C33F0|¡Es la sala de juegos donde\nmás se juega a Mushiking!
+3C3428|Esto es *c2Tech Arena*c0\nDentro de Haneda City...
+3C3460|Pues...\n¿Esto qué es?
+3C3478|*s2...Sí
+3C3488|¡Bien, nos vamos!
+3C34A0|¡Toc! ¡Toc!
+3C34B4|(¿Has oído eso?)
+3C34CC|(¿Las quejas de Yuko...?)
+3C34F0|Siempre son solo quejas\n...Je, je
+3C3520|Bueno\nYo también así...
+3C353C|¡Una chica pierde\nsi se queja!
+3C3560|¡Eso es! ¡No hay que\ncortarse!
+3C3594|No hay que cortarse\nKei
+3C35B4|¿Puedo ir\nyo también?
+3C35EC|Ha llegado
+3C35F4|Por fin
+3C3608|(E-es como...)
+3C3620|¿Qué comentario era?
+3C363C|Vaya...\n¿Qué es esto?
+3C365C|...Sí
+3C366C|(Las quejas de Yuko...)
+3C36FC|¡Si no derrotáis a la reina,\nno podréis ganar!
+3C373C|Parece que\nlos dos vais con ánimo...
+3C3768|¡Yo también!
+3C3778|¡No perderé!
+3C378C|Aquí en *c2Haneda Land*c0
+3C37A8|Otro día
+3C37B8|Pues
+3C37C4|Chicos...\nGracias
+3C37DC|¡Es verdad!
+3C37F4|¡Seguro que\nserá divertidísimo!
+3C3818|Pero quizá sí\nUn torneo así...
+3C3858|Ja, ja...
+3C3868|¡Y si además Takuma se recupera\nsería lo mejor!
+3C38A4|Que todos\nse esfuercen y se diviertan
+3C38C4|Que haya buenos duelos\ny sea un buen torneo
+3C38E8|Eh...\nAh... s-sí
+3C3904|¡Por fin, el torneo oficial\nde Mushiking tan esperado!
+3C393C|¡*n*k1\ntambién a darlo todo!
+3C3960|¡Hay que hacer\nun torneo estupendo!
+3C3980|¡Esforzándonos todos al máximo\nhaciendo muchos duelos buenos...!
+3C39C0|¿Eh... ah...\nSí
+3C39DC|¡Buaaa! ¡Qué historia tan bonita!\n¡Preciosa, Kei!
+3C3A18|¿Eh?
+3C3A20|U-uuh...
+3C3A38|...K-Kei
+3C3A50|¡Ni a *c1Dr. NEBU Masters*c0\nle voy a tener piedad!
+3C3A90|¡Iré a ganar a muerte!\nAunque el rival sea Yuko...
+3C3AD4|Por eso\neste torneo...
+3C3AF8|Creo que Takuma\nse recuperará
+3C3B20|Si luchas duelos con empeño\ny me ve disfrutar
+3C3B60|Participar así en torneos\ny jugar a Mushiking
+3C3B9C|Lo que ahora puedo hacer\npor Takuma es
+3C3BC8|Pero aunque esté a su lado\nquizá Takuma no se recupere
+3C3C08|Por eso...\nquiero estar a su lado
+3C3C2C|Y seguro que Takuma también...\nPero ahora aún está abatido
+3C3C68|Ya\nTranquilos, estoy bien
+3C3C94|Pero\nya está bien
+3C3CA8|Ji, ji, qué amables sois los dos\n...Gracias
+3C3CDC|Sí, me preocupaba\nsi Kei estaría bien
+3C3D18|¿Verdad?
+3C3D20|Es que, tras lo del hermano\nTakuma de la otra vez...
+3C3D64|*s2Ah... no...\nEs que...
+3C3D88|Es nuestro terreno, claro\nque me inscribo
+3C3DC4|Vaya, yo soy\n«la reina de Haneda Land»
+3C3DEC|Kei, ¿tú también\nte has inscrito?
+3C3E10|¡K-Kei!
+3C3E2C|Entonces Yuko también...\nserá mi rival, ¿no?
+3C3E6C|¡Esta vez ganaré...\ny me haré *c1GP*c0!
+3C3EA8|¡Claro, yo\nme he inscrito también!
+3C3ED0|¡Aquí, en *c2Haneda Land*c0!
+3C3EF0|¡Sí! ¡Por fin se celebra el torneo\noficial tan esperado!
+3C3F2C|Eh... ¿e-esto es...?
+3C3F44|¡El torneo es pronto, así que\nprepárate bien!
+3C3F7C|¡La inscripción al torneo oficial\nde Mushiking ha cerrado!
+3C3FAC|Con la inscripción\nde *n*k2 ahora
+3C3FC8|Bien, todos
+3C3FDC|¡¿Eh?!
+3C3FE8|¡Vale!\n*n*k1
+3C400C|S-sí\n*s2*n...*s0 y ya
+3C4028|¡Escribe\ntu nombre aquí!
+3C4040|¡En fin!\n¡Aquí, aquí!
+3C405C|¡Solo falta uno!
+3C4078|¡Rápido! ¡Rápido!
+3C408C|¿Qué pasa? Vosotros dos\nvais muy apurados
+3C40C8|¡Ya llegan!
+3C40D4|Eh...
+3C40E0|¡Yo también!
+3C40F0|Seguro que será un torneo\ndivertido para todos
+3C4114|Pero quizá sí\nUn torneo así...
+3C4158|Eh... ah... s-sí
+3C4188|¡¿Q-qué significa eso?!
+3C41A0|¿Eh, el nombre?\n*s2*n...*s0 y ya
+3C41C4|¿Eh? Vosotros dos\nvais muy apurados, ¿qué pasa?
+3C4264|No escuchar
+3C4270|Explicación

@@ -1,0 +1,150 @@
+37C408|Escarabajo de cinco cuernos
+37C41C|Carácter: equilibrado\nSupertécnica: Bala
+37C448|Kabuto con cinco cuernos.\nVive en bambusales. Es tranquilo\ny no suele pelear con fiereza.
+37C4BC|Ciervo máscara
+37C4D0|Misterioso lucánido con un cuerpo\nque recuerda a una máscara.\nNo le gusta mucho luchar.
+37C54C|Ciervo volante menor
+37C558|Carácter: defensivo\nSupertécnica: Golpe Rotatorio
+37C594|Lucánido común en todo Japón.\nSegún dónde viva, es negro\no marrón. Es de carácter dócil.
+37C600|Ciervo de lomo rojo
+37C618|Carácter: ofensivo\nSupertécnica:\nPresa Giratoria
+37C658|Sus pinzas acaban en dos puntas.\nMuy bravo y peleón. Se le da bien\nlevantar al rival con ellas.
+37C6C8|Ciervo Miyama
+37C6D8|Su cabeza saliente es muy vistosa.\nCubierto de vello corto. Es bravo\ny reta a rivales más grandes.
+37C748|Ciervo volante plano
+37C758|Carácter: ofensivo\nSupertécnica: Abrazo del Martín
+37C788|Pinzas robustas y cuerpo plano.\nSuele ser tranquilo, pero si lo\nacorralan saca una fuerza temible.
+37C7FC|Ciervo sierra
+37C810|Carácter: ofensivo\nSupertécnica: Corte Corriendo
+37C844|Famoso por sus pinzas de sierra.\nBravo y muy peleón.\nPor desgracia, vive poco.
+37C8B4|Ciervo rojo esbelto
+37C8D0|Carácter: equilibrado\nSupertécnica: Abrazo del Martín
+37C900|Lucánido de pinzas largas y finas\ny precioso color metálico.\nDe cuerpo delicado y poca fuerza.
+37C970|Escarabajo rinoceronte
+37C97C|Carácter: ofensivo\nSupertécnica: Lanzamiento Tornado
+37C9B0|El escarabajo estrella de Japón,\nrey de los insectos. Fuerte, bravo\ny peleón. Adora la savia.
+37CA24|Cinco cuernos tailandés
+37CA3C|Carácter: equilibrado\nSupertécnica: Bomba Lateral
+37CA70|El cinco cuernos de Tailandia.\nDócil, pelea poco. Sus colores\nson discretos para su familia.
+37CAE4|Kabuto blanco Grant
+37CAF8|Carácter: equilibrado\nSupertécnica: Lanzamiento Tornado
+37CB2C|Bello kabuto blanco con motas.\nGrant fue un famoso general.\nSolo lucha cuando hace falta.
+37CB94|Kabuto de cuerno serrado
+37CBAC|Carácter: ofensivo\nSupertécnica: Bomba Lateral
+37CBE0|Con un cuerno recto y vertical.\nMuy peleón, agita las patas de\ndelante. Aguanta mal el calor.
+37CC54|Elefante Actaeon
+37CC6C|Carácter: equilibrado\nSupertécnica: Golpe Demoledor
+37CCA0|Impone tanto que la selva huye.\nRechoncho como un elefante,\npero muy rápido al luchar.
+37CD04|Ciervo plano de Palawan
+37CD20|El mayor ciervo plano del mundo.\nPinzas largas y robustas. Bravo,\nfortísimo y le encanta pelear.
+37CD90|Kabuto máscara
+37CDA0|Patas cortas y cuerpo rechoncho.\nExcava mejor de lo que trepa.\nApacible, no busca pelea.
+37CE0C|Ciervo asta Speciosus
+37CE28|Carácter: defensivo\nSupertécnica: Corte Corriendo
+37CE60|Sus pinzas parecen astas de ciervo\ny tiene un bonito dibujo.\nEs dócil y casi nunca pelea.
+37CED4|Escarabajo Neptuno
+37CEEC|Carácter: equilibrado\nSupertécnica: Tirabuzón Lateral
+37CF24|Tan enorme como el Hércules.\nFuerte, pero nada peleón. Vive en\nla montaña y lleva mal el calor.
+37CF98|Escarabajo Atlas
+37CFAC|Carácter: ofensivo\nSupertécnica: Tirabuzón Lateral
+37CFE4|Kabuto típico de Asia. Muy bravo,\nse pelea enseguida. Lucha con sus\ntres cuernos. Vive en la selva.
+37D058|Kabuto de pala Hirtus
+37D074|Carácter: equilibrado\nSupertécnica: Gran Rueda
+37D0A4|Tiene un gran cuerno en el pecho\ny vello. Vive en alta montaña,\nasí que aguanta mal el calor.
+37D10C|Kabuto color óxido
+37D11C|Carácter: defensivo\nSupertécnica: Gran Rueda
+37D150|Su vello amarillo le da un color\nde hierro oxidado. Es dócil\ny casi nunca pelea.
+37D1C0|Ciervo brillante Lacordaire
+37D1D8|Carácter: equilibrado\nSupertécnica: Llave del Diablo
+37D20C|Precioso lucánido de alas naranjas\ny cuerpo negro. Vive en cumbres\nfrescas y aguanta mal el calor.
+37D278|Ciervo cabeza pequeña
+37D28C|Lo llaman así por su cabecita.\nMuy territorial y, pese a su\ncuerpo delicado, atrevido.
+37D2FC|Ciervo brillante Tarandus
+37D318|Carácter: ofensivo\nSupertécnica: Cien Puños
+37D348|El mayor lucánido de África, de\nbello negro brillante. Muy bravo:\nal enfadarse, tiembla entero.
+37D3BC|Ciervo ogro dorado
+37D3D4|Carácter: equilibrado\nSupertécnica: Cien Puños
+37D404|Bellísimo lucánido dorado.\nAbre poco las pinzas: es fuerte,\npero no está hecho para pelear.
+37D474|Ciervo brillante Burmeister
+37D490|Carácter: equilibrado\nSupertécnica: Salto en Cruz
+37D4C0|Un lujo de lucánido, grande y con\nbellos dibujos. Fuerte, le gusta\ntrepar a lo alto de los árboles.
+37D52C|Kabuto Mollenkampi
+37D548|Carácter: ofensivo\nSupertécnica: Látigo Ciclón
+37D57C|Kabuto que solo vive en Borneo,\nen alta montaña. Bravo, maneja\nmuy bien sus tres cuernos.
+37D5E4|Kabuto enano
+37D5F0|Carácter: ofensivo\nSupertécnica: Vendaval
+37D618|Pequeño pero muy luchador. Adora\npelear y, excitado, amenaza con\nchirridos. Le chifla la caña.
+37D68C|Ciervo bifurcado Mandibularis
+37D6B0|El mayor ciervo bifurcado. Fuerte\ny con grandes pinzas. Su punto\ndébil: excitado, se pone de pie.
+37D71C|Escarabajo Centauro
+37D734|Carácter: equilibrado\nSupertécnica: Látigo Ciclón
+37D768|El mayor kabuto de África, también\nllamado gigante africano. Brillo\núnico y muy bello, pero vive poco.
+37D7DC|Ciervo redondo Maximus
+37D7F8|Hasta el macho tiene pinzas cortas.\nRechoncho pero muy bravo,\nlas maneja con habilidad.
+37D86C|Escarabajo Satán
+37D880|Carácter: superdefensivo\nSupertécnica: S.A.S
+37D8B8|Kabuto raro y difícil de ver, con\nvello dorado en el cuerno. Aunque\nno lo parezca, es dócil.
+37D928|Gran ciervo plano Alcides
+37D948|Carácter: superofensivo\nSupertécnica: Golpe Total
+37D988|El ciervo plano más grueso. Bravo\ny fuerte. Los más poderosos viven\nrodeados de muchas hembras.
+37D9F8|Ciervo brillante Imperialis
+37DA14|Carácter: defensivo\nSupertécnica: Puente del Bosque
+37DA4C|De brillo metálico y patas rojas.\nVive en lo alto y lleva mal el\ncalor. Débil, apenas pelea.
+37DAC0|Hércules Ricky Blue
+37DADC|Carácter: ofensivo\nSupertécnica: Lanz. Sísmico
+37DB14|Hércules de alas azul claro.\nSolo nace uno de cada cien.\nPelea poco, pero enfadado asusta.
+37DB88|Elefante Anubis
+37DB9C|Carácter: ofensivo\nSupertécnica: Ataque Submarino
+37DBD0|Elefante con el cuerno del pecho\nmuy desarrollado. Dócil, pero al\npelear ataca con sus grandes uñas.
+37DC3C|Ciervo sierra Fabricei
+37DC5C|Carácter: superofensivo\nSupertécnica: Halcón
+37DC90|Alas naranjas y dibujos negros.\nPequeño pero peleón, maneja\nsus pinzas con gran destreza.
+37DD0C|El escarabajo del Dr. Nebu.\nRinde igual que el kabuto Grant,\npero tiene más zonas blancas.
+37DD7C|El escarabajo de Mushiking Johnny.\nRinde igual que el Neptuno,\npero es de tono verdoso.
+37DDF8|Escarabajo propio del laboratorio.\nRinde como el rinoceronte,\npero es de tono rojizo.
+37DE68|Kabutomaru
+37DE74|Samurái escarabajo de las andanzas\nde Zack, que viaja para ser el rey.\nSingular azul y gran espíritu.
+37DEEC|King
+37DEF4|Lleva la tirita desde que le curaron\nun cuerno que le rompieron.\nAmable y muy justiciero.
+37DF60|Carácter: ninguno\nSupertécnica: Lanzamiento Tornado
+37DF88|Golpe Demoledor
+37DF9C|Agarra al rival de frente y lo\nestrella a un lado y a otro.
+37DFDC|Exige poca técnica, así que con\nla suficiente, el bicho podrá\ndominarlo bastante bien.
+37E04C|Ataque Dragón
+37E060|Lanza al rival arriba, se adelanta\ny lo estampa desde el aire.
+37E0A0|Al exigir técnica, un bicho con\npoca apenas logrará\naumentar su potencia.
+37E108|Bala
+37E114|Se eleva en el aire y embiste\nal rival\ngirando.
+37E154|Al exigir mucha técnica, un bicho\ncon poca casi no logrará\naumentar su potencia.
+37E1C4|Golpe Rotatorio
+37E1DC|Aturde al rival con golpes a\nizquierda y derecha y remata\ncon un impacto giratorio.
+37E228|Sello de habilidad especial
+37E234|Llama a las abejas para impedir\nque el rival use su habilidad.
+37E278|Efecto:\nel rival no puede usar su habilidad
+37E2B0|Última fuerza
+37E2BC|Llama a las abejas para que, en un\napuro, se sumen al ataque.
+37E2FC|Efecto:\nen un apuro, puedes remontar
+37E328|Bloqueo Toro
+37E334|Esquiva, atrapa de lado\ncon las pinzas, zarandea\ny aprieta.
+37E378|Presa Giratoria
+37E394|Usa la fuerza del rival para darle\nla vuelta y lo oprime desde abajo.
+37E3D4|Abrazo del Martín
+37E3E4|Atrapa y aturde al rival, lo lanza,\nlo sujeta en el aire\ny lo clava en el suelo.
+37E434|Corte Corriendo
+37E448|Arrastra al rival mientras aprieta\ny, ya débil, lo estampa.
+37E490|Rompe el empate
+37E4A0|Llama a la cetonia para que reciba\nel daño por ti cuando haya\nempate.
+37E4F4|Efecto:\nno sufres daño si hay empate
+37E52C|Aviso de habilidad especial
+37E538|Llama a la cetonia para que avise\nde que vas a usar la habilidad.\nEl rival no sabrá si es verdad.
+37E59C|Efecto:\nal ganar con la habilidad especial,\nmás ataque
+37E5D0|Taladro Giratorio
+37E5E8|Lanza al rival, lo abraza en el aire\ny lo clava de cabeza en el suelo.
+37E624|Tirabuzón Lateral
+37E63C|Esquiva, atrapa de lado y aprovecha\nel impulso para lanzarlo atrás.
+37E684|Lanzamiento Tornado
+37E698|Atrapa al rival de frente, gira\ny gira y lo lanza.
+37E6D0|Bomba Lateral
+37E6E4|Golpea al rival, se lo echa encima\ny lo estrella de cabeza.
+37E728|Meter prisa
+37E734|Llama a las mariposas para liar\nla cuenta del rival, que\nse pone nervioso y se confunde.

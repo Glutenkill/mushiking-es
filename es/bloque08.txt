@@ -1,0 +1,72 @@
+386068|¡Se ha quedado\nsin vida!
+386090|¿¡Qué tal!?\n¡Mi \tc1habilidad final\tc0!
+3860B8|Aaah...\nAsí que es la \tc1definitiva\tc0...
+3860F8|¡\tc1Superhabilidad\tc0!\n¡Qué pasada!
+386124|¡Te han dado la \tc1superhabilidad\tc0!\n¡Duele!
+38615C|\tc1¡Falta técnica!\n\tc0¡El ataque\n\tc1no ha subido\tc0!
+3861A4|¡Me han dado! ¡Duele!
+3861B8|¡El abejorro \tc1baja el ataque\tc0!
+3861E4|¡\tc1Última fuerza\tc0 activada!
+386200|¡Las abejas \tc1sellan la habilidad\tc0!
+386228|¡\tc1Bonus de empate\tc0 activado!
+38624C|¡\tc1Fuerza del amor\tc0 activada!
+386268|¡Las mariposas\nte han \tc1curado las heridas\tc0!
+38629C|¡La mariposa azul te \tc1mete prisa\tc0!
+3862C8|¡Las mariposas te \tc1meten prisa\tc0!
+3862F4|¡\tc1Aviso de habilidad especial\tc0\nclavado!
+38631C|Tu pareja se ha\ndesmayado
+386340|^eSolo y desanimado
+386360|^dContento y a tope
+38637C|^cAviso de habilidad especial
+386390|^bCombo: baja ataque
+3863AC|^aSube defensa
+386460|^3Con prisas
+386478|^2Sin efectos
+386494|^1Sin habilidad especial
+3864AC|^lBaja
+3864B8|^kCura
+3864C4|^jRéplica
+3864D0|^iPrisa
+3864DC|^hAmor
+3864E8|^gBonus
+3864F4|^fAviso
+386500|^eEmpate
+38650C|^dEfecto
+386518|^cDefensa
+386524|^bÚltima
+386530|^aSello
+38653C|^3Recupera vida
+386550|^2Ha revivido
+386560|^1Pareja K.O.
+386574|Súper
+386580|Defensivo
+386590|Ofensivo
+38659C|Equilibrado
+3865A8|Fuerza
+3865BC|Bicho 3
+3865C8|Bicho 2
+3865D4|Bicho 1
+3865E0|seguidas
+3865E8|\tc2μμμCampeón máximo
+38660C|\tc2μGran jugador
+386628|\tc1Especial
+386634|\tc1Superhab
+386644|\tc1Habilidad final
+386654|Especial
+386660|Superhab
+38666C|Habilidad final
+386698|\nEsperando respuesta.
+3866BC|\nHas conseguido la carta.
+3866E0|\nCarta intercambiada.
+386700|¡Aquí puedes poner a prueba lo que\nsabes de *c2Mushiking*c0!
+386740|¿Te atreves con el test?
+386760|¡Hasta otra!\n¡Espero tu reto!
+386798|¡Muy bien!\n¡Empieza el test!
+3867C0|¡Genial! ¡100 puntos!\n¡Lo que sabes de *c2Mushiking*c0 es\nperfecto!
+386818|¡Casi! ¡Te ha faltado poco!\n¡Inténtalo otra vez\ny busca el pleno!
+386870|¡No está nada mal!\n¡Esfuérzate un poco más e\ninvestiga sobre *c2Mushiking*c0!
+3868C4|¡Lástima!\n¡Aún te falta saber más\nde *c2Mushiking*c0! ¡Ánimo!
+38691C|¡Venga!\n¡Veamos tu puntuación!
+38698C|\nElige una carta.
+3869AC|«
+3869B0|»

@@ -1,0 +1,39 @@
+380B7C|Mientras dure la magia, no sufres\ndaño aunque haya empate.
+380BB4|El nombre oficial de la carta es\n«Magia rompe empates»
+380BEC|Anuncias la habilidad para liar al\nrival. Si ganas con ella, subes el\nataque; si pierdes, sufres más.
+380C5C|El nombre oficial de la carta es\n«Magia aviso de habilidad especial»
+380CA0|Lanza al rival, lo abraza en el aire\ny lo clava de cabeza en el suelo.
+380DA8|Si la magia funciona, la cuenta\nrival empieza en 5.\nLo pone nervioso y lo confunde.
+380DF4|El nombre oficial de la carta es\n«Magia meter prisa»
+380E30|Cuando sufres un gran daño, la\nmagia te recupera vida.
+380E68|El nombre oficial de la carta es\n«Magia cura de contraataque»
+380FD0|Cuna Giratoria
+380FE8|Ataque Topo
+380FF8|Azote Inverso
+381158|Superataque Topo
+381178|Superazote Inverso
+381194|Supertécnica: Bloqueo Toro
+3811B0|Supertécnica: Taladro Giratorio
+3811D8|Supertécnica: Golpe Demoledor
+3811F8|El mayor kabuto de Asia.\nPeleón y muy fuerte.\nVive en las alturas.
+381254|Supertécnica: Ataque Dragón
+38127C|Supertécnica: Bala
+381298|Misterioso lucánido con un cuerpo\nque recuerda a una máscara,\nde ahí su nombre.
+3812E8|Supertécnica: Golpe Rotatorio
+38130C|Lucánido común en todo Japón.\nSegún dónde viva, es negro\no marrón.
+381368|Supertécnica:\nPresa Giratoria
+381390|Su cabeza saliente es muy vistosa.\nCubierto de vello corto.
+3813D0|Supertécnica: Abrazo del Martín
+3813F0|Supertécnica: Corte Corriendo
+381414|Ciervo rojo elefante
+381434|Supertécnica: Lanzamiento Tornado
+381454|Supertécnica: Bomba Lateral
+381474|El cinco cuernos de Tailandia.\nSus colores son discretos\npara su familia.
+3814CC|Con un cuerno recto y vertical.\nPatas delanteras muy largas para\nagarrarse al bambú que adora.
+381520|Patas cortas y cuerpo rechoncho.\nExcava mejor de lo que trepa.
+381564|Sus pinzas parecen astas de ciervo\ny tiene un bonito dibujo.
+3815A8|Supertécnica: Tirabuzón Lateral
+38160C|Potencia:\nvaría según la afinidad
+381938|Golpea al rival, se lo echa encima\ny lo estrella\nde cabeza.
+382D2C|La potencia varía según\nla afinidad
+382FC8|Lanza al rival, lo alza en el aire\ny lo clava girando a toda máquina.

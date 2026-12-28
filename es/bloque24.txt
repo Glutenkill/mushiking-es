@@ -1,0 +1,443 @@
+3B9570|Si Rey Kuwa ya ha encontrado novia\ny se ha ido a otra ciudad...
+3B95B0|O-oye, Rey Mushi\nHay algo que me intriga...
+3B95E8|¡Seguro que aún sigue buscando\nnovia por algún lado, bicho!
+3B9624|La fuga\npor amor...
+3B963C|R-Rey Kuwa...
+3B9654|Buscaré mi propia\nfelicidad, Kuwa...
+3B9680|Y saldré de la ciudad, Kuwa\nen una fuga por amor...
+3B96B8|Encontraré pronto novia\nen Haneda City...
+3B96F0|Pero*s2...*s0desde hoy\nviviré por mi amor, Kuwa
+3B9734|Por eso hasta ahora he dado\namor a los niños, Kuwa
+3B9770|Desde que nací, Rey Kuwa\nha pensado en el amor, Kuwa
+3B97B0|Rey Kuwa...\nVivirá por amor, Kuwa
+3B97D4|Rey Kuwa...
+3B97E4|Por cierto, Rey Kuwa*s2...*s0\n¿qué harás, bicho?
+3B9818|¡Ay, ay\nMe sale la baba, bicho!
+3B983C|Glup
+3B9844|¡No olvido el sabor de la comida\ntaiwanesa de antes, bicho!
+3B9884|Rey Mushi cruzará a Taiwán, bicho\n¡Y vivirá allí tranquilo, bicho!
+3B98C4|Por cierto... ¿Qué piensa\nhacer Rey Mushi ahora, Kuwa?
+3B9910|Ahora que toca irse*s2...*s0\nda pena, Kuwa
+3B9944|Ya no podremos quedarnos en el\n*c2laboratorio Mushiking*c0, bicho...
+3B9980|¡Rey Mushi y Rey Kuwa\nhablaron del futuro, bicho!
+3B99B8|¡Seguro que sí, bicho!\nDespués de conseguir el archivo
+3B99FC|Rey Mushi, ¿de verdad está\nRey Kuwa por la ciudad?
+3B9A38|Con esa pinta por la ciudad\nseguro que se le notaría...
+3B9A7C|Aquí tampoco está
+3B9A9C|(¡¿Otra vez\n yo?!)
+3B9ABC|Uf...\nHe perdido...
+3B9ADC|¡Bien!\n¡He ganado!
+3B9AF0|*y¡Ay, no!
+3B9B00|¡P-por qué!
+3B9B10|¡¿Por qué me miráis\ntodos a mí?!
+3B9B40|(¡¿P-por qué?!)
+3B9B60|Eh
+3B9B68|¡Ah!
+3B9B70|P-pero
+3B9B7C|¡Uaaa...!
+3B9B90|¡Ah...!
+3B9BA0|(¡Uau!)
+3B9BAC|Con solo verlo\nse sabría seguro...
+3B9BDC|Sí\nEs verdad
+3B9C50|(¿Tan poca gente hay\n en el *c2laboratorio Mushiking*c0?)
+3B9C90|V-vale, pero...
+3B9CA8|*n*k1\n¡Cuento contigo!
+3B9CBC|...Así que
+3B9CD0|*y¡Eso si *c1Dr. NEBU Masters*c0\nlogra ganarme!
+3B9D18|Pero...
+3B9D28|Bien, bien
+3B9D3C|¡Con la investigación\nfaltan manos!
+3B9D6C|¡D-Doctor Black!\n¡Venimos a buscarle!
+3B9D9C|(U-uuh)
+3B9DAC|¡Ua, ja, ja, ja!
+3B9DC0|¡Y si me ganas, te echaré\nuna mano en lo tuyo!
+3B9DFC|¡A ese poco fiable\n*c1Dr. NEBU Masters*c0!
+3B9E3C|¡Aquí os espero!\n¡Traedlo también la próxima!
+3B9E74|¡Siempre\nvendré a buscarle!
+3B9E9C|¡Doctor Black!\nSi la investigación se complica...
+3B9ECC|Por hoy\n¡retirémonos!
+3B9EF8|U-uuuuh
+3B9F08|(H-he perdido...)
+3B9F20|*y¡Ua, ja, ja, ja!
+3B9F38|¡Como pensaba, *c1Dr. NEBU Masters*c0\nno es gran cosa!
+3B9F78|*y¡Ua, ja, ja!
+3B9F88|¡Uaaah! ¡He perdido!
+3B9FA0|*y¡Uoooh!
+3B9FB0|¡Es porque vosotros dejasteis\nel archivo hecho trizas!
+3B9FEC|Pues en el fondo...
+3BA004|*y¡V-vosotros, soltadme!\n¡Soltadme!
+3BA034|*y¡Uaaaah!
+3BA048|¡Sí, Kuwa!
+3BA054|¡Sí, bicho!
+3BA060|¡Llevad a Doctor Black\nal laboratorio*s1...*s0!
+3BA098|¡Rey Mushi! ¡Rey Kuwa!
+3BA0AC|¡Ah!\n¡No lo dejaremos escapar!
+3BA0C4|*y¡Doctor Black!
+3BA0D8|Sigilo, sigilo
+3BA0EC|¡De verdad estaba a punto de\nmorir de tanto investigar!
+3BA120|¡Si hubieras perdido!\nSolo de pensarlo...
+3BA14C|¡G-gracias!\n¡*n*k1!
+3BA168|¡Eres fuerte, *n*k1!
+3BA178|¡Bien!
+3BA184|Ugh...\nH-he perdido...
+3BA1A4|¡Bien!\n¡He ganado!
+3BA1D4|¡Si aquí gano el duelo\nqueda todo resuelto!
+3BA22C|(¡S-su cara va en serio...!)
+3BA24C|(D-Dr. Nebu...)
+3BA264|De-ve-ras*s2...*s0\nte lo ruego
+3BA28C|S-sí
+3BA2A0|¡*n*k1 es\nbastante fuerte!
+3BA2C0|¡Qué cruel!
+3BA2D0|Sinceramente, no parece\nun rival fácil de ganar
+3BA300|A *n le perdí\nla otra vez, pero...
+3BA328|(¡¿Eeeh?!)
+3BA33C|Mmm............\n....*s3 *s0Bueno, entonces vale
+3BA380|¡¿Con *n?!
+3BA398|¿Qué tal con *n,\nKuwa?
+3BA3AC|De *c1Dr. NEBU Masters*c0
+3BA3D0|Entonces\nNebu, pero otro Nebu
+3BA3E8|¡Aunque no, con el Dr. Nebu\nme llevo mal!
+3BA420|¡N-no quiero!
+3BA438|Uuuuh...
+3BA448|Mmmmm...
+3BA458|¿Yo... con Doctor Black?
+3BA478|¿Yo... con el Dr. Nebu?
+3BA49C|¿Mm?
+3BA4A4|¡Me parece buena idea, Kuwa!
+3BA4C0|Decidirlo\ncon un duelo Mushi
+3BA4E0|A-aquí, de un golpe
+3BA4F8|Uuuuh*s2....
+3BA50C|Mmmmm*s2....
+3BA520|¡No!\n¡Lo hará!
+3BA53C|¡Algo tan disparatado*s2...*s0\nyo no puedo!
+3BA57C|¡¿Q-qué dices?!
+3BA594|¡Por supuesto,\nsin cobrar!
+3BA5B0|*y¡Me ayudará con mi\ninvestigación*s0!
+3BA5E4|¡Pues claro!
+3BA600|Y*s2...*s0\n¿qué haré?
+3BA628|¡Al *c2laboratorio Mushiking*c0!
+3BA648|¿A mí?*s3 *s0\n¿Adónde?
+3BA664|*y¡Que le llevaré\nconmigo!
+3BA688|Por eso, hoy...
+3BA6A4|¡De verdad que\nme voy a morir!
+3BA6C8|¡Si rehago desde el principio\nel trabajo de este archivo!
+3BA700|¡¿Qué va a hacer\nusted?!
+3BA720|¡Doctor Black!\n*y¡Es por su culpa!
+3BA748|¡E-en fin, este archivo\nha quedado así por...!
+3BA78C|     *c2Ánimo del Dr. Nebu\n     recuperándose
+3BA7C4|U*s3 *s0uugh...\nLo he recordado...
+3BA7F4|¿Solo de recordarlo...?
+3BA814|Qué cosa\n¡Solo de recordarlo ahora...!
+3BA83C|¡Todos los días, investigando\nentre un fuertísimo olor a *c1tomate*c0!
+3BA888|¡Es que su ataque de *c1tomates*c0\nfue muchísimo peor!
+3BA8D0|¡Además, el Dr. Nebu de entonces\nestaba agotado de verdad!
+3BA914|Aunque me lo digas*s2...*s0\nyo no sé nada
+3BA948|*y¡¿Qué va a hacer usted?!
+3BA964|*s1Entonces...\n¿Fue usted?
+3BA98C|¡Yo no dije que trajeran\nun archivo hecho trizas!
+3BA9C8|*y¡Rey Mushi! ¡Rey Kuwa!
+3BA9E0|¿Qué es esto? Está hecho\ntrizas y arrugado
+3BAA14|¡Lo hemos encontrado!\n¡Es este!
+3BAA30|¿Qué tal? ¿Habéis encontrado\nel archivo?
+3BAA60|¡Vaya!\n¡Si es el Dr. Nebu!
+3BAA7C|¿Qué pasa, qué pasa?\nQué alboroto
+3BAAAC|La ira del Dr. Nebu\nes comprensible
+3BAAD0|Un archivo\nhecho trizas
+3BAAF0|Y cuando excavamos bajo el árbol\ndel *c2laboratorio Mushiking*c0
+3BAB30|Es bajo el árbol cercano\nal *c2laboratorio Mushiking*c0, Kuwa
+3BAB64|Sí, Kuwa
+3BAB70|Entonces\n¿el archivo que...?
+3BAB94|Esto es todo lo\nque sabe Rey Kuwa, Kuwa...
+3BAC0C|Ya no podremos quedarnos en el\n*c2laboratorio Mushiking*c0, bicho...
+3BAC40|A-ahora ya...
+3BAC58|Qué cansancio, Kuwa
+3BAC68|H*s2 *s0hemos terminado, bicho
+3BAC80|Uf, uf
+3BAC8C|Cavemos la tierra\nentre los dos, Kuwa
+3BACA8|¡Qué idea\ntan buena, Kuwa!
+3BACC8|Así\nno nos descubrirán, bicho
+3BACE0|¡Lo enterraremos\nbajo este árbol, bicho!
+3BAD00|¡Ya sé! ¡Se me ha\nocurrido algo, bicho!
+3BAD28|¿Qué hacemos, Kuwa?
+3BAD38|¿Qué hacemos, bicho?
+3BAD48|Está hecho trizas, Kuwa
+3BAD5C|Se ha roto, bicho
+3BAD74|Rasgado...
+3BAD88|E-el archivo...
+3BADAC|¡Uah!
+3BADC0|Ras
+3BADC8|*y¡No entiendo nada, Kuwa!
+3BADE0|¡Rey Mushi es más rellenito\ny da más seguridad, bicho!
+3BAE20|¡Rey Kuwa!\n¡Suelta la mano, bicho!
+3BAE40|¡Esto déjalo\na Rey Kuwa, Kuwa!
+3BAE60|¡Rey Mushi es tonto y volverá\na fallar en otro sitio, Kuwa!
+3BAE9C|¡Solo Rey Mushi debe llamarse\nbenefactor de su vida, bicho!
+3BAEDC|¡N-no lo daré, bicho!
+3BAEF4|¡Dame\neste archivo, Kuwa!
+3BAF18|¡Ah, Rey Kuwa!\n¡¿Qué haces, bicho?!
+3BAF48|¡Soy su benefactor, bicho!
+3BAF68|No, mejor llevar este archivo\na Doctor Black...
+3BAFA8|¡Rey Kuwa también es\nbenefactor de su vida, Kuwa!
+3BAFD0|¡Rey Kuwa estudió a qué hora\ndormita, Kuwa!
+3BB004|¡Es*s3 *s0*y¡injusto, Kuwa!\nEl guardia *c2Hori*c0...
+3BB03C|¡Rey Mushi es el benefactor\nde la vida del Dr. Nebu, bicho!
+3BB070|Si esto lo llevo hasta\nDoctor Black...
+3BB0A4|¡Hemos conseguido*s2...*s0\nel archivo, bicho!
+3BB0CC|Rey Kuwa tuvo una pequeña\npelea con Rey Mushi, Kuwa
+3BB100|Fue a dárselo a Doctor Black, Kuwa\nPero entonces...
+3BB13C|Y Rey Kuwa y Rey Mushi tenían\nel archivo que dejó el Dr. Nebu
+3BB174|Si no, el Dr. Nebu\nmoriría...
+3BB1A4|Como sea, traedme\nese archivo
+3BB1E4|¡Qué listo, Kuwa!
+3BB1FC|¡O-oh!\n¡Qué grande, Doctor Black, bicho!
+3BB22C|¡Así viviremos\ncon comodidad!
+3BB254|Si desaparece, el Dr. Nebu\nno hará investigaciones tan duras...
+3BB290|¡Este archivo que el Dr. Nebu\nsiempre lleva con tanto cariño!
+3BB2CC|¡Q-queremos que\nnos lo digas, Kuwa!
+3BB2F0|¡¿D-de verdad, bicho?!
+3BB30C|¡Pero! Yo sé cómo\nayudar al Dr. Nebu
+3BB348|¡Está agotadísimo,\nbicho!
+3BB364|El Dr. Nebu de últimamente...
+3BB380|Es verdad...
+3BB394|¡Esa cara cansada del Dr. Nebu!\nEstá a punto de morir
+3BB3D8|¡Claro que es verdad!\nRecordad al Dr. Nebu de últimamente
+3BB414|*y¡¿De verdad, Kuwa?!
+3BB430|*y¡¿D-de verdad, bicho?!
+3BB450|*s3¡Morirá de cansancio\nacumulado!
+3BB47C|Si el Dr. Nebu se entrega\ndemasiado a la investigación...
+3BB4A8|*y¡Pero!
+3BB4B4|¡Quizá Mushiking sí sea\nmás divertido!
+3BB4E8|¡Uf, qué ingenuo!\n¡Demasiado ingenuo!
+3BB50C|¡El Dr. Nebu\nlo dijo, Kuwa!
+3BB52C|¡Mushiking será mucho\nmás divertido, bicho!
+3BB560|*s3¿Vosotros\nlo sabéis, verdad?
+3BB588|El Dr. Nebu siempre está absorto\nen investigar, ¿y si sigue así...?
+3BB5D0|¿Por qué el archivo importante\natormenta al Dr. Nebu, Kuwa?
+3BB610|¡Es el archivo que el Dr. Nebu\nsiempre cuida, bicho!
+3BB648|E-eso es...
+3BB65C|Todo*s2...*s0\n*y¡es culpa de eso!
+3BB688|¡¿Por qué, Kuwa?!
+3BB69C|¡¿Por qué, bicho?!
+3BB6B0|El Dr. Nebu*s1...*s3 *s0\n*y¡sufre!
+3BB6E4|Ju, ju, ju\nVosotros dos
+3BB6F8|Se remonta a cuando recibía\nel brutal ataque de *c1tomates*c0, Kuwa
+3BB73C|Es que el Dr. Nebu, de Doctor Black,\ncasi todas las noches...
+3BB778|Rey Kuwa lo entiende, Kuwa\nLo contará todo, Kuwa
+3BB7AC|E-entendido, Rey Kuwa
+3BB7D8|¡Que el Dr. Nebu no muera\nes lo mejor, Kuwa!
+3BB810|¡Qué alegría, Kuwa!
+3BB824|...¿Kuwa?
+3BB834|...Kuwa
+3BB840|Por eso, Rey Kuwa, tranquilo\ny cuéntanos dónde está el archivo
+3BB884|¡Yo*s1...*s3 *s0\nno voy a morir!
+3BB8A8|S-sí\nLo prometo
+3BB8C0|Dr. Nebu*s2...*s0prometa que\nno morirá, Kuwa
+3BB904|¿N-no morirá, Kuwa?
+3BB918|¿Q-qué pasa?\n¿Rey Kuwa?
+3BB930|(Mirada fija)
+3BB93C|Snif\nSnif, snif
+3BB94C|¿Por qué moriría yo\nsi existe el archivo...?
+3BB984|Oye, Rey Kuwa, sé bueno*s2...\n¿Nos lo cuentas?
+3BB9BC|*y¡Morirá, Kuwa!\n¡Buaaa, buaaa!
+3BB9E8|¡No, Kuwa! ¡S-si lo digo...\n¡El Dr. Nebu*s3 *s0el Dr. Nebu*s2...
+3BBA64|Bueno, es comprensible,\ncomprensible...
+3BBA9C|El Dr. Nebu\nestá furioso...
+3BBAD4|*y¡Hoy, lo que es hoy*s2...*s0\nya no lo perdono!
+3BBB58|¡Pum, pum!\n¡Pum, pum, pum!
+3BBB74|(¿Tan poca gente hay\n en el *c2laboratorio Mushiking*c0?)
+3BBBB4|(H-he perdido...)
+3BBBD4|¡Bien!\n¡He ganado yo!
+3BBBF4|Sí
+3BBBFC|¡¿Q-qué dices?!
+3BBC14|(¡¿Está bien?!)
+3BBC28|¡¿Eh?!
+3BBCB0|Hay estrella
+3BBCC0|Son rebajas
+3BBCD0|¿Torneo?
+3BBCE0|*s1¡Takuma*s3  *s1\n¡Takuma!
+3BBD0C|Ja, ja...
+3BBD1C|Y encima...\nHay que hacer algo con Ryota
+3BBD4C|¿Eh? Ah\nNo es nada
+3BBD68|¿Eh?\nYuko, ¿has dicho algo?
+3BBD88|¿Se necesita ser así\npara ser campeón?
+3BBDD0|(El Dr. Nebu lo reconoció\n de repente: *c1Dr. NEBU Masters*c0)
+3BBE18|(*s1....\n Qué oído tiene mi hermano Takuma)
+3BBE4C|(....¿Por qué sería?)
+3BBE74|(Creo que me\n miró muy mal, pero...)
+3BBEB0|(Pero cuando Yuko y Takuma\n hablaban...)
+3BBEF8|Parece que el recinto siempre\nestá lleno de espectadores
+3BBF28|Por eso, cuando mi hermano Takuma\nparticipa en un torneo oficial
+3BBF60|¿Viene de incógnito\ny arma este alboroto?
+3BBF84|Hasta ahora no había habido\nningún luchador Mushi tan popular
+3BBFC8|Mi hermano Takuma\nes especial, claro
+3BBFEC|Pero oye\n*n*k2
+3BBFFC|¡Es porque hay un evento\nde mi hermano Takuma!
+3BC02C|Bueno, en fin, el motivo de que\neste sitio esté tan abarrotado
+3BC060|(Haber existido...)
+3BC07C|(¿T-tiene esa afición...?)
+3BC09C|*y¡Zas!
+3BC0A8|*s1Me da *s3 *s1vergüenza...
+3BC0C8|No podía decirlo\nasí como así...
+3BC0E4|...N-no puede ser
+3BC0F8|¡No dijiste\nque eras fan!
+3BC120|Además, Ryota también...
+3BC140|¡Y-yo tampoco!\n¡Nadie me preguntó!
+3BC16C|¡¿Por qué\nno me lo dijiste?!
+3BC18C|¡¿Qué?! ¡¿Cómo que no?!\n¡No me habías dicho nada!
+3BC1BC|¡Mi hermano Takuma y yo\nsomos parientes!
+3BC1E4|Por eso, como dijo\nmi hermano Takuma antes...
+3BC218|(Esto es peor que\n una chica fan...)
+3BC250|¡No disimules, de verdad!\n¿Qué pasa, qué pasa, qué pasa?
+3BC290|Lo vi, lo vi\n¡Lo he visto yo!
+3BC2B0|¡Ah!
+3BC2B8|*y¡No te hagas el tonto!
+3BC2D0|¿S-sí?
+3BC2E8|*s2...*s0Ahora que lo dices, Yuko\nhablabas con Takuma, ¿no?
+3BC32C|¡Por eso la primera vez que veo\na Takuma en persona, qué emoción!
+3BC36C|Yo admiro muchísimo\na Takuma
+3BC3A0|Y es fortísimo,\nperono presume nada
+3BC3E0|Es un ser\nsobresaliente
+3BC3FC|Hasta entre los muchos luchadores\nfuertes de Haneda City...
+3BC43C|Ha ganado muchos\ntorneos grandes...
+3BC468|¡Takuma es la superestrella\ndel mundo Mushiking!
+3BC4A0|¿Vale?\n*n*k1
+3BC4B4|¡No conocer a Takuma!\n¡Que exista alguien así!
+3BC4EC|*y¡Ah! ¡Qué horror!\nSiendo jugador de Mushiking...
+3BC528|Eh...\nS-sí
+3BC53C|¿A Takuma?
+3BC550|*n*k1\n¿De verdad no lo conoces?
+3BC570|¿S-sí?
+3BC57C|*s2....\n¿Eh?
+3BC590|¿Ese tal Takuma\nes tan famoso?
+3BC5D4|Uaaaah...
+3BC5E8|¡Quería que Takuma me enseñara\nconcienzudamente!
+3BC624|¡Debí inscribirme!\n¡Qué desperdicio!
+3BC65C|¡Así que ese lugar\nera *c2Haneda Land*c0!
+3BC68C|Ponía que daría la «clase de\nMushiking de Takuma», ¿no?
+3BC6CC|En la web de Takuma decía que\nhoy vendría de incógnito
+3BC710|*s3 *s0¡Qué emoción!*s3 *s0\n¡Demasiada emoción!
+3BC744|¡Uah!
+3BC74C|¡Takuma...\n¡Es Takuma!
+3BC76C|¿Q-qué te pasa?
+3BC780|*s1A... a...\nTa... Ta...
+3BC7A8|¿...*s3 *s0Ryota?
+3BC7C4|¿A qué\nse dedicará?
+3BC7E4|Oye, oye, Ryota\nEse Takuma es muy popular
+3BC818|¡Kyaa, kyaa!
+3BC828|Pero... sacaré tiempo seguro\n...Hasta luego...
+3BC868|Ja, ja\nHoy es que...
+3BC884|Es que...\nHoy parece difícil
+3BC8AC|Si es así...\nOtro día
+3BC8D4|Vaya, ya veo...\nAsí que es eso
+3BC8FC|*s1....*s3 *s0¡
+3BC914|¡¿Eh?!\n(¿M-me está *s2...*s0mirando a mí?)
+3BC954|No\nSi tengo ratos libres, los hago
+3BC96C|¿Qué dices? Si seguro que\nno tienes ratos libres
+3BC99C|Bueno, Yuko\nOtro día con calma
+3BC9C8|¡Kyaa, kyaa!\n¡Kyaa, kyaa!
+3BC9E4|¡Uau, uau, uau!
+3BC9F8|¡Kyaa!\n¡Te quiero!
+3BCA10|¡Preocuparse por la familia!\n¡Qué guapo, Takuma!
+3BCA54|¡Mírame!
+3BCA68|¡Takuma!\n¡Takuma!
+3BCA88|¡Kyaa!\n¡Kyaa!
+3BCA9C|¡Hablábamos\nde nuestras familias!
+3BCAC8|Últimamente he estado ocupado\ny no nos veíamos...
+3BCAF8|¡Chicos, tranquilos!\nEsta niña es pariente mía
+3BCB30|Eh... Ejem
+3BCB4C|Ja, ja, Yuko, si es por eso\nno hay ninguna preocupación
+3BCB90|¡Sí! ¡Takuma es de todos!\n¡Es el Takuma de todas!
+3BCBC8|¡Eh!\n¡No se hace eso!
+3BCBE8|Pero yo también quiero hablar\ncon Takuma como esa niña
+3BCC2C|¡Ah*s3 *s0*y¡Imposible!\n¡Qué dices!
+3BCC54|¡¿Será la novia\nde Takuma?!
+3BCC7C|¡Desde antes está con Takuma\nen foto de dos! ¡De dos!
+3BCCB8|¡¿Quién es esa?!
+3BCCCC|¡Las miradas de tantas chicas\nduelen muchísimo!
+3BCD10|Quizá mi hermano Takuma\nno se haya dado cuenta, pero...
+3BCD40|*y¡No es que me corte,\nni mucho menos!
+3BCD64|Qué raro en ti, Yuko\nCortarte
+3BCD90|¿Eh?\n¿Por qué?
+3BCDA4|Pero no quiero hablar de\ncotilleos familiares en un sitio así
+3BCDE8|Ja, ja, pues muy bien,\nbienísimo, como un roble
+3BCE1C|¿Están bien mis tíos?
+3BCE3C|He estado muy ocupado\ny no he ido a reuniones familiares
+3BCE80|Ja, ja, ¿qué rumores serán?\nMe da miedo preguntar
+3BCEB8|V-vaya, hermano Takuma\nHe oído muchos rumores
+3BCEEC|¡Chan!
+3BCEF8|Eh\nYuko, cuánto tiempo
+3BCF18|Verás, hoy...
+3BCF30|Uf... De verdad\nque no tienes ni idea
+3BCF60|Pero venir a un sitio así...\n¿Quién será?
+3BCF98|*s3 *s0¡Uau!\n¿De verdad viene un ídolo?
+3BCFD0|¡Esa chica*s2...*s0\ntiene una carta con marca de beso!
+3BD004|Esa niña que lleva\nun paquete de regalo...
+3BD02C|Esa que lleva un ramo...
+3BD048|¡¿Qué pasa aquí?!\nY esa chica también...
+3BD07C|¡Casi no hay\nchicos!
+3BD0AC|...Y\n¡no es momento de eso!
+3BD0D0|Hay muchas...
+3BD0E0|Ahora que lo dices...
+3BD0F4|¡Que hay muchas más chicas\nque chicos!
+3BD11C|Hoy en *c2Haneda Land*c0\nmás que de costumbre...
+3BD148|Por cierto, ¿vosotros\nno os habéis dado cuenta?
+3BD17C|¡Yuko!
+3BD194|Vaya, puede que\nse arme un buen alboroto
+3BD1C8|Si viene una estrella a *c2Haneda Land*c0,\n¡se armará un alboroto!
+3BD20C|Ja, ja, no puede ser\n*n*k1
+3BD22C|Qué rebajas ni qué nada\nQue no
+3BD260|Detrás hay alguien*s2....
+3BD27C|Venga, ¿qué te pasa?\n*n*k1
+3BD298|(¡R-Ryota!\n ¡Detrás! ¡Detrás!)
+3BD2C4|Y quizá luego me digan eso
+3BD2E0|«¡Qué dices!\n ¡Yo lo cogí primero!»
+3BD310|Como cuando cogen\nlo mismo que otro...
+3BD33C|Ah*s2...*s0\nAh, ah*s2...*s0Ryota
+3BD368|Como cuando, sin perder ante la\nmultitud, se lanzan a las secciones
+3BD3A8|Ja, ja, ja*s2....*s0Ah
+3BD3C4|Pero si fueran rebajas de verdad\nYuko se emocionaría un montón
+3BD408|No, no... No hay que\nsubestimar a los niños de hoy
+3BD43C|Si miras alrededor\nhay solo niños...
+3BD468|*n*k1\nEso es un poco imposible
+3BD490|¿Rebajas en la\nsala de juegos?
+3BD4B0|Y conoce muy bien\neste alboroto de hoy
+3BD4E8|Conmigo\nsería todo más cómodo
+3BD510|*y¡Bum!
+3BD520|¡Uau!\n¡Perdón!
+3BD53C|*y¡Te dije que\nno lo permitiría!
+3BD560|*s2...\nAvisadme...
+3BD580|Eh...\n¿Q*s3 *s0qué pasa?
+3BD5A0|Dije\notra cosa, ¿no?
+3BD5BC|J*s3 *s0ja, ja\n¿Q*s3 *s0qué decía?
+3BD5EC|Cuando juguéis,\ninvitadme también
+3BD620|¡Uf, Ryota!\n¡Si ya lo dije!
+3BD658|¿Q-qué te pasa,\nYuko?
+3BD68C|No hace falta
+3BD6A8|¡Hay que inscribirse ya!\n¡Preguntemos al personal!
+3BD6E8|¿Será que no? Pero...\nSi de verdad fuera un torneo...
+3BD72C|Nadie ha dicho\nque sea un torneo...
+3BD758|Mmm\nNo había ese aviso
+3BD77C|*n*k1\n¿Qué opinas?
+3BD790|¿Habrá algo?
+3BD7A4|Hoy hay muchísima\ngente
+3BD7C4|¿Eh?
+3BD7CC|Murmullo\nMurmullo
+3BD7E0|Bullicio\nBullicio
+3BD7F4|Es que están rotas...
+3BD818|¿Eh?\nYuko, ¿has dicho algo?
+3BD83C|(¿Serán imaginaciones mías...?)
+3BD858|(Creo que me miraba\n mal a mí, pero...)
+3BD8A0|Ese tal Takuma parece\n...alguien famoso
+3BD8D8|R-Ryota
+3BD8F4|¡¿Eh?! ¡¿Eh?!
+3BD930|Para ser un ídolo\neste nombre no me suena...
+3BD95C|Oye, Ryota\nTakuma es muy popular, ¿no?
+3BD9BC|Pero venir hoy aquí...\n¿Quién será?
+3BD9F4|Uau...\n¿De verdad viene un ídolo?
+3BDA24|(¡R-Ryota!\n ¡Detrás! ¡Detrás!)
+3BDA54|Ah*s2...*s0Ahhh*s2...*s0\n¡Ryotaaa*s2...*s0!
+3BDA90|Ji, ji, ji*s2....*s0¡Ay!
+3BDB1C|(Rechinar)
+3BDB28|....\n(*s1¡A-Akira!)
+3BDB50|¡Kyaa! ¡Kyaa!
+3BDB64|¡Qué grande, Takuma!\n¡Takumaaa!

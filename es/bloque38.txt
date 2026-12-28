@@ -1,0 +1,394 @@
+403064|«Entonces, por miedo a perder\n contra nosotros»
+403098|«¿Y si huye\n a mitad del combate?»
+4030CC|«Es verdad, ja, ja»
+4030E8|«Alguien ganará,\n lo normal»
+403108|«¿Pero somos\n muchísimos, no?»
+403134|«Si lleva\n mucho sin perder, ¿no?»
+403160|«Sí\n ¡Ya podríamos ser héroes!»
+403188|«Entonces, si alguno de nosotros\n derrota a Akira...»
+4031C8|«Si combates, lo sabrás»
+4031E8|«Es fortísimo\n de verdad»
+40320C|«¿Akira es\n tan fuerte de verdad?»
+403238|«Pero ha venido\n hasta Haneda City»
+403274|«¡Sí!\n ¡Lo oí bien!»
+40329C|«Akira*s2...*s0\n ¿está en *c2Sakaeya*c0?»
+4032D8|(Y además son todos\n desconocidos por aquí...)
+403314|(¡Uau!\n Cuánta gente...)
+403340|Murmullo, murmullo\nMurmullo, murmullo
+40335C|*y¡Esos dos*s2...*s0\n¡qué lentos!
+403380|Dijeron de ir a *c2Sakaeya*c0\ntras tanto tiempo
+4033B8|Akira...
+4033D8|¡N*s3 *s0¡No es eso!
+4033FC|¿E*s3 *s0¿Estás bien?
+403418|A-Akira*s2...*s0\n¿Pero qué...?
+403444|Akira...
+403458|(Q-qué...)
+403468|(¡¿Cuánta gente!?)
+403484|¿Eh...?
+403494|En los grandes almacenes\nno se corre, Yuko
+4034C4|...¿Eh?
+4034D0|¡Yukooo!
+40354C|¡E-eso es muy cruel!
+40356C|Señor\nOtra vez será...
+403590|¡Venga, Aoi!\n¡Combate, combate!
+4035B4|¡No!
+4035C0|Y-Yuko\n¡Por favor, haz algo...!
+4035E8|Respeta el turno\nAhora me toca a mí
+403624|(De verdad... qué bien, ¿eh?)
+403644|(Al Doctor Black\n se le ve sonriente)
+40366C|¡P-por favor! ¡Si sigue así\nmi honor! ¡Mi dignidad...!
+4036A8|Quiero combatir\ncon más gente
+4036CC|¿Eh?
+4036D4|N-niña...\nOtra vez
+403708|¿Eh?\n¿He ganado?
+403720|¡Ugh*s2...*s0\nH-he perdido!
+40374C|¡Pao!
+403758|¡Zas!
+403760|¡Paf!
+403768|¡Ja!\n*y¡Ja, ja, ja, ja!
+403784|Yo\nno me contengo
+4037A4|¡E-eso es!\n¡La niña está en apuros!
+4037D0|Entonces yo\nperdería enseguida
+403800|Uau...\nQué fuerte
+40381C|Bueno, como soy demasiado fuerte\nme odian todos
+403860|Me temen como\nel Maestro Mushi de negro
+40388C|¡S-sí, es verdad!\nY-yo, aunque no lo parezca...
+4038D8|¿No ibas a combatir\nconmigo?
+403900|¿Q-qué pasa?
+403914|Oye, señor de negro
+40392C|(No me salen  las lágrimas...)
+403950|(Eso es, al contrario...)
+403970|¡Solo tengo mal la vista\ny los ojos algo secos!
+4039AC|¡C-cállate! ¡Yo\nno estoy llorando!
+4039E0|Será que*s2...*s0\n¿estás llorando?
+403A0C|Doctor Black...?
+403A2C|U-uuugh...
+403A40|¡N-ni*s2...*s0\n¡Niña!
+403A68|¡Es un señor\nmaravilloso!
+403A88|Como dije antes, a una chica\nenferma le dio valor...
+403AC8|El señor de negro\nno es ningún odiado
+403B00|Mentira
+403B08|Soy el odiado de todos\nY... eso...
+403B2C|Niña\nYo soy así*s2...*s0 Eh...
+403B68|Eh... Ah*s2...*s0\nTsk
+403B8C|Nadie te ha llamado
+403BA4|No sé\nquién eres, pero...
+403BC8|Vale, vale\nAsí que...
+403BEC|¡Es un señor maravilloso\nque me dio valor!
+403C24|Animó a una chica\nque sufría por la enfermedad...
+403C58|Sé que es un señor\namabilísimo
+403C8C|Este es\nel Doctor Black y...
+403CB4|Mejor no tener mucho\ntrato con este señor
+403CE8|Oye... chico\nUn consejo
+403D0C|(Qué valor tiene...)
+403D30|(Esa niña, combatir\n con el Doctor Black...)
+403D64|(Eh, es el Doctor Black...)
+403D88|Ojalá el Doctor Black no\nvuelva a casa decaído...
+403DC8|S-sí*s2...*s0\nMe preocupa...
+403DF4|Si es como la otra vez*s2...*s0\nUn poco...
+403E20|Bueno, da igual... Más que eso\nme preocupan los chicos de alrededor
+403E5C|(Parece que\n está algo enfadado)
+403E7C|(¡Uah, Yuko!)
+403E98|(Doctor Black, ¡podría no\n haber venido en este momento!)
+403ED0|J-ja, ja, ja\n¡A mí me da igual!
+403EF8|¡Yuko, perdona!\n¿Puedes esperar un momento?
+403F30|¡Sí!\n¡Juguemos al combate!
+403F4C|S-señor...
+403F60|¡Quien combatirá con esa niña\nsoy yo!
+403F98|¡Es el Doctor Black!
+403FAC|Entrada algo tardía\npero...
+403FD4|Ugh*s2...*s0\nEsa voz*s2...*s0
+403FFC|¡E-eh...\n¡Un momento!
+404020|*y¡Pum, pum, pum, pum...
+40403C|¡Como la otra vez no pudimos\nvamos a jugar tú y yo!
+40406C|¿Eh...\nA... sí!
+404088|¡Primero, combate!\n...¿verdad?
+4040B8|Y como Aoi\nestá aquí...
+4040E4|Aquí\nestamos todos...
+404100|Bien*s2...*s0 Habrá muchas\ncosas que contar, pero
+40413C|Ja, ja, tranquila, Aoi\nNo hace falta que te pongas nerviosa
+404178|Pues...\nEsto... es que...
+40419C|Enhorabuena por\nel alta, Aoi
+4041C0|Sí, cuánto tiempo\nY...
+4041E4|Cuánto tiempo
+4041F8|Cuánto tiempo
+404208|E-esto...
+40421C|¡Por aquí, por aquí!
+404244|¡Todos!
+404250|¿Habré llegado demasiado pronto?
+40426C|Mmm\nNo vienen, ¿eh?
+40429C|Ja, ja\nEs verdad
+4042B4|Pero con esa ropa\nsi viniera se notaría enseguida
+4042F4|No ha venido
+404300|¿Y el Doctor Black?
+404314|Pues*s2...*s0\nParece que aún no ha venido
+404344|Sí, yo me enteré y dijeron\nque hoy esperara aquí
+404380|¿Dicen que no hace falta\nque sea en el *c2hospital*c0?
+4043AC|¡Sí!\nDe verdad, qué bien
+4043CC|Por fin\nes hoy
+4043E0|(Ji, ji, qué bien)
+404404|Sí*s2...*s0\nMe preocupa...
+404428|(Ja, ja, Yuko)
+404454|¡Y\nenhorabuena por el alta!
+404478|Je, je\nCuánto tiempo, Aoi
+4044AC|Estoy inquieta\ny no puedo calmarme
+4044D4|¿Y el Doctor Black*s2...*s0\nqué?
+4044F8|¿De verdad no hace falta\nque sea en el *c2hospital*c0?
+404594|Era broma
+4045A4|Va en serio
+4045B0|¡El próximo torneo\nserá el día que pierdas!
+4045E0|*y¡Escucha, Akira!\n¡Lávate bien el cuello y espera!
+404610|¿Vas a quedarte callado\ntras tanto desprecio?
+40463C|¡N*s3 *s0¡Noboru!\n¡Para!
+404660|¡Eh!\n¿Huyes?
+404678|¡Akira!
+40469C|(El luchador más fuerte no me\n ...desea...)
+4046E4|(¡¿Por qué...?!\n ¡¿Por qué...?! ¡¿Por qué?!)
+404714|(¡¿A este...\n a este como discípulo?!)
+404740|(Johnny, que no desea\n combatir conmigo...)
+404778|(E-ese Johnny...)
+404798|Porque sería un\ncombate vacío
+404844|(Johnny*s2...)
+40485C|(J-Johnny*s2...*s0\n con ese*s2...)
+404894|¡Más bien debería darte las gracias!\n¡Ja! ¡Ja, ja, ja!
+4048D0|¡Combatirás con el discípulo\nnúmero uno de Johnny!
+404918|Por eso, en el próximo torneo\nluchar contra *n significa
+404944|¡N*s3 *s0¡No me callo!
+404960|¡N-Noboru!\n¡Ya vale! ¡Ya...!
+404990|¡Hasta lo ayudé\nen el apuro de Johnny!
+4049C8|¡Sí!*s3 *s0\nY además, *n...
+4049EC|*s2...*s0¡J*s3 *s0*y¡¿Johnny?!
+404A20|¡Está ese luchador Mushi\nmás fuerte, *yJohnny Mushiking!
+404A60|¡Akira! *y¡Tú serás el payaso!\nDetrás de *n está...
+404A98|J-ja, ja\nSi este entrenamiento se alarga...
+404AC4|Si luchamos otra vez, entonces\nse puede demostrar, ¿no?
+404B04|N-Noboru\nBasta
+404B1C|*s1...¡Q*s3\n*s0¡Qué tontería!
+404B48|Ji, ji...\nEste es un payaso
+404B70|¡Podré dejarte\nen ridículo!
+404B98|Así ante todos\n*c1Dr. NEBU Masters*c0
+404BD8|Pienso luchar contigo\nen el próximo torneo
+404C08|...Ji, ji\nEs broma
+404C24|Si quieres, ¿combatimos\nahora mismo aquí?
+404C60|¡¿Qué es ese modo\nde hablar?!
+404C8C|Ganar a este\nno tiene ningún sentido
+404CB8|A este y...
+404CC8|¡Y encima lo hacen\npara ganarme a mí...!
+404CF8|¿Verdad? ¿Para qué es\nentonces este entrenamiento?
+404D40|(Si fuera así...\n ¿por qué?)
+404D74|(¡¿Ha estado vigilando\n siempre a *n*k2?!)
+404DA4|(*s2....\n Él, Akira...)
+404E90|(Ahora que lo pienso*s2...*s0 ¡aquel día!)
+404EB8|(No solo sabía del entrenamiento\n de *n*k2, sino que lo veía...)
+404EF4|(...Akira)
+404F0C|¡¿Q-qué dices?!
+404F20|Pero*s2...*s0\nEs un entrenamiento sin sentido
+404F48|Ese entrenamiento\nlo he visto siempre
+404F68|¡¿Cómo lo sabes?!
+404F80|...¿Es porque\nentrenamos aquí?
+404FB4|¡Akira, creo que tampoco\npuedes confiarte!
+404FEC|¿Sabes que *n*k1 ha mejorado\nmucho últimamente?
+405024|¿E-eso crees...?
+405038|Digo que tú...\nNo puedes ganarme
+405068|¿Q-qué\nsignifica eso?
+405090|Quien me persigue\npor detrás...
+4050C4|No eres tú
+4050D8|(Lo mira fijamente...)
+4050F4|(Lo de\n *n*k1...)
+405130|Aun así...
+405144|...Hmm
+405150|Ah... no...\nEs que...
+405174|¿Hay algún problema\nsi vengo yo?
+4051A8|¡Uah, uah!\n¿P-por qué has venido aquí?
+4051E0|¡A-Akira!
+4051F8|¿Que yo*s2...*s0\nqué?
+405218|¡Quizá hasta ese Akira\npodría ser derrotado!
+405258|Con tanto entrenamiento\nSi empezara el torneo ahora...
+405298|Aun así... ¿cuándo harán aquí\nel torneo oficial?
+4052D4|Claro, si entrenáis\nmás vale que mejoréis
+405314|Aun así, *n*k1\nparece que mejora poco a poco
+405350|¡Vaya! ¡Esta vez\ntómatelo en serio!
+405380|(Bueno, Mushiking\n es un juego, pero...)
+4053B4|¡Si nos juntamos a entrenar\n*yno vale jugar!
+4053F0|Todos\npor *n*k2
+40540C|¡Q-q-q*s2...*s0\n*y¡¿Qué has dicho?!
+40543C|Mmm...\nB*s3 *s0Bueno, si lo dices así...
+405470|¿De verdad\nno lo haces a propósito?
+405490|¿De verdad\nte lo tomas en serio?
+4054B0|Aunque gane a *n*k2\nno me convence
+4054E8|¡Uau, he ganado!\n*s2...*s0Aunque
+405518|¡Uah!\n¡Yuko es fuerte!
+405538|¡Uf!\n¡He perdido!
+405548|¡Bien!\n¡He ganado!
+405560|¡Bien!\n¡No perderé!
+405574|¡Voy!\n¡Combate, *n*k2!
+405590|¡Aún queda entrenamiento!\n¡Ahora me toca a mí!
+4055CC|(Dicen que está\n en el *c2parque marino*c0, pero...)
+405604|(Aquel... con *c1Dr. NEBU Masters*c0,\n si no me equivoco)
+405670|(Esas palabras\n que dijo Johnny...)
+4056B0|¿Akira?
+4056C0|¡Noboru! ¡Qué cosas dices!
+4056E0|Si luchamos en el próximo torneo\nlo veremos claro
+405714|N-Noboru\nYa basta
+405750|(¡Uah, uah, uah!)
+405760|¡Ay!\nYuko es fuerte...
+405784|¡Bien!\n¡He ganado!
+4057A0|¡Bien!\n¡No perderé!
+405820|¡Me he enfadado!
+405830|No lo perdono
+40583C|¡Vale! ¡Hagámoslo!
+40584C|Lo dejo
+405868|Tendrás que hacerte\nresponsable
+405888|Fue Noboru quien\nretó a Akira
+4058BC|Se ha armado\nuna buena
+4058DC|P-pero, en el próximo torneo\nvendrá Akira, ¿no?
+405910|(Habría que dejarlo\n en manos de *c1Dr. NEBU Masters*c0)
+405958|(Bueno, aquí...)
+405970|(...Vaya, vaya, cuántas\n cosas pasan...)
+4059AC|Todos... lo siento
+4059C4|...Todos
+4059D4|Es\nentrenar con vosotros
+4059F8|Lo que puedes hacer, Noboru\nhasta el torneo, con el maestro *n
+405A2C|Ji, ji\nPor eso
+405A3C|¡Ganaré a Takeru\nen el torneo sin falta!
+405A70|¡Todo es\n*yculpa de ese tío!
+405A90|¡Noboru no tiene\nnada que disculparse!
+405AC4|*y¡¿Qué dices?!
+405ADC|...Todos, lo siento
+405AF4|Si me vuelven a abofetear\nno lo aguanto
+405B18|Oh\nQué miedo, qué miedo
+405B2C|Tú no serás *c1GP*c0...\nEres un perdedor
+405B5C|Eh, te lo digo\notra vez, Noboru
+405B7C|Pues adiós...
+405B8C|Será un buen regalo para\ndesafiar a Akira
+405BC8|¡Podrás derrotar\na *c1Dr. NEBU Masters*c0!
+405BFC|Pero en el próximo torneo\nal que ahora es novato
+405C28|Bueno...\nYa es hora de irse
+405C48|Bah, ya me aburre\nvuestro juego de amiguitos
+405C84|¡Takeru!\n¡No perderé contra ti!
+405CA8|*n*k1\nsin falta
+405CBC|¡Antes fue solo\nque perdí por casualidad!
+405CEC|¡Si crees que me ganaste con eso\n*y¡te equivocas mucho!
+405D2C|Por eso me río
+405D48|¡Qué dices! ¡En el combate\nde antes ganó *n*k1!
+405D84|¿Con ese nivel\npretendes ganarme?
+405DBC|Je, je, je\n¡No me hagas reír!
+405DD8|¡La fuerza en Mushiking no tiene\nque ver con la valía de uno!
+405E0C|¡Tendrás que disculparte!\n¡Takeru, estás equivocado!
+405E3C|A Yuko
+405E4C|A Noboru
+405E5C|En el próximo torneo\nsi yo gano a Takeru
+405E88|*s1...*s0Eso no lo haré\nA cambio, tendrás que prometer algo
+405EC8|¿Me abofetearás como\nesa chica?
+405EF4|Je, je, je, ¿entonces\nqué vas a hacer?
+405F1C|¡Takeru!\n¡De verdad estoy enfadado!
+405F48|¡No\nte lo perdono!
+405F6C|Takeru...
+405F80|¿Qué miras así?\nSeñor *c1Dr. NEBU Masters*c0
+405FBC|¡Ah*s1...*s0\n*n*s1...
+405FE4|¡T...*yTakeru!
+405FFC|¡Y-Yuko!
+406024|¡Zas!
+40602C|¿Q-qué tiene gracia...?
+406048|J-je, je, je
+40605C|¡Y*s3 *s0¡Yuko...!
+406078|¡Es nuestro amigo\n*yquerido y muy querido!
+4060AC|Noboru quizá no sea\ntu hermano pequeño, pero
+4060EC|¡Pídele perdón!\n¡Pídele perdón a Noboru!
+406128|*y¡No es\nninguna broma!
+406144|¿Tanto como para\nrenunciar a ser hermanos?
+406170|¿Ganar en Mushiking\nes tan importante?
+4061A4|¡Q*s2...\n*y¡¿Qué tiene de vergonzoso?!
+4061CC|¿Una bofetada...?
+4061DC|A Takeru...
+4061F0|¡Y-Yuko...!
+40620C|¡Plas!
+406218|¿Q-qué...?
+40622C|Mirada
+406234|Y-Yuko
+406260|Paso, paso, paso
+406280|Je, je, je\n¡Je, je, je, je!
+4062A0|¡Me daría vergüenza\nsalir a la calle!
+4062C4|Si dicen que por ser débil él,\nel hermano mayor también lo es...
+406304|¡Que no digan que yo soy el\n*yhermano mayor del enclenque Noboru!
+406348|Y otra cosa buena es...
+40636C|Je, je, je
+40637C|Nadie te señalará a la espalda\ny se reirá de ti por ser débil
+4063C0|Así hay dos cosas buenas\nUna, que dejarás de avergonzarte
+406404|¡¿Q-qué?!
+406414|Tú\nno vuelvas a venir aquí
+406434|Por eso, tu amable hermano mayor\nte da un amable consejo
+406474|Claro, Noboru, tú\neres de los «que no ganan», ¿no?
+4064C8|*s2¡Los que ganan el torneo\ny los que no!
+4064F8|Recuerda: todos los luchadores Mushi\nse dividen en dos
+406538|¡Cof...\n¿Q-qué haces?
+406554|Aquí no hay nada bueno...\n...Escucha, Noboru
+40658C|Te quejas\ny no mejoras nada
+4065BC|Yo con amabilidad te enseño a\nganar combates y tú...
+4065FC|¿E-estás bien?\nNoboru
+40661C|¡C-cof...!
+406630|Solo es un\nluchador Mushi enclenque
+406650|Este ya no es\nmi hermano ni nada
+40667C|Tsk\nBueno, da igual
+40668C|¡Los de fuera\nno os metáis!
+4066A8|¡Esto es un problema\nentre hermanos!
+4066E4|*y¡Cállate!
+4066F4|¡Q*s2...*s0¡No hacía falta\npegarle!
+406720|...C-cof, cof
+40673C|*y¡Zas!
+406764|*y¡Pam!
+406770|*y¡Mushiking contigo es un\naburrimiento total, no es lo mismo!
+4067AC|¡Estos son diferentes!
+4067C8|¡Ese Mushiking\nno es nada divertido!
+4067FC|Me obligas a combatir\ny siempre me insultas
+40683C|Todos los días\nme traes aquí
+406868|*y¡No es eso!\n¡¿Qué sabrás tú?!
+4068A4|¿Eh?
+4068AC|*s1...no es eso
+4068C4|Bueno, es verdad que a ti\nte pega eso
+4068F8|*s1.........no es eso
+406918|¿Quieres presumir\n...de eso?
+40693C|*s1«*c1Dr. NEBU Masters*c0 es\n mi colega»
+40697C|¿Te acercas a adular a la persona\nde la que se habla por ahí?
+4069B8|¿O es otra cosa?
+4069CC|...Uuuh
+4069DC|¿Por qué no entrenas\npara ser *c1GP*c0, eh?
+406A24|En vez de perder el tiempo\nagachando la cabeza
+406A4C|*c1Dr. NEBU Masters*c0 o\nlo que sea, no sé
+406A88|Oye, Noboru, deja de\nhacer cosas tan cutres
+406ABC|...Ugh
+406AD0|El ganador del primer torneo\ndel *c2parque marino*c0 soy yo
+406B0C|Je, je, je\nSoy *c1GP*c0 sin discusión
+406B34|Entonces tú también...
+406B4C|G*s3 *s0Aunque ganaras...
+406B6C|A donde gané yo,\n*y２¡no vuelvas jamás!
+406BA4|...Uuugh
+406BB4|Dijiste la otra vez que no\nvolverías a dar la cara, ¿no?
+406BF0|Pero ya sabes lo que pasa\n*s2...*s0*y¡Noboru!
+406C20|Lo que hagáis vosotros\na mí no me importa
+406C58|Je, je, je\nQué descaro tenéis
+406C7C|¡El *c2parque marino*c0 es\npara que juguemos todos!
+406CC4|Bueno, es eso
+406CDC|¿Este *c2parque marino*c0?
+406CFC|¿T-territorio...?
+406D14|Hacéis cosas a escondidas\nen mi territorio, ¿eh?
+406D4C|Bueno, vine a ver tras\nescuchar el rumor
+406D70|(Es el Noboru de antes\n aún peor)
+406DB0|(Este tal Takeru\n da mala espina, ¿no?)
+406DE0|Soy el hermano gemelo mayor\nde este, me llamo Takeru
+406E14|...Je, je\nBueno, como dice Noboru
+406E38|¿No deberías respetar\na tu brillante hermano mayor?
+406E6C|Eh, ¿cuántas veces hay que\ndecirlo? Un hermano inútil...
+406EAC|¡Takeru es el mayor, pero\nsomos gemelos!
+406EEC|¡¿Por qué?!
+406EFC|Te dije que\ndebías decir «hermano Takeru»
+406F20|Eh\n¿Cuántas veces hay que decírtelo?
+406F44|Es mi\nhermano gemelo mayor...
+406F68|...N-no\nEste es... este es Takeru
+406F9C|¡¿Hay dos Noborus?!
+406FB8|¿Q-qué\nsignifica esto?
+406FE8|¡Eh!
+406FF8|Oye*s1...*s3 *s0*y¡Noboru!
+407018|Con razón venías aquí\ntan contento
+40704C|Ese juego\nde amiguitos
+407070|Je, je, je, seguro que\nte sentó genial

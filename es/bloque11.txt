@@ -1,0 +1,326 @@
+38D230|¡Vamos a practicar pulsando\nPiedra, Tijera y Papel!
+38D278|¡*c2Mushiking*c0 hace ese juego\ntodavía más divertido!
+38D2C0|Conoces *c2piedra, papel\no tijera*c0, ¿verdad?
+38D2EC|Ahora vamos a practicar\nlos botones de *c2Mushiking*c0
+38D330|Me llamo Takuma,\n¡encantado!
+38D35C|¡Bienvenido al «Aula Mushiking\nde Takuma»!
+38D38C|No pienso perder...
+38D3A0|¡Así me gusta!
+38D3B4|¡Verás la técnica definitiva!
+38D3D4|¡Voy a ganar!
+38D3E8|Ahora sí voy en serio
+38D404|¡Ya me has cabreado!
+38D454|¡Porfa!
+38D464|No tanto
+38D474|Un secreto
+38D484|No
+38D48C|Sí
+38D494|Cómo competir
+38D4A8|Monedas
+38D4B8|Cambio de cartas
+38D4CC|Duelo con cable
+38D4E0|Tipos de juego
+38D4F4|Modo historia
+38D508|Regla 5
+38D51C|Regla 4
+38D530|Regla 3
+38D544|Regla 2
+38D558|Regla 1
+38D56C|Bicho pequeño
+38D578|Bicho grande
+38D584|Jugada valiente
+38D594|Ventajas
+38D5A8|Magia del empate
+38D5B8|¡Cala al rival! 2
+38D5D0|¡Cala al rival!
+38D5E4|¡Busca ventaja!
+38D5FC|Kabutos y ciervos
+38D610|Torneo de ciervos
+38D628|Torneo de kabutos
+38D63C|Peso libre
+38D650|Peso medio
+38D664|Peso ligero
+38D678|¿Qué reglas hay?
+38D690|Avisos del torneo
+38D6A0|Reglas del torneo
+38D6B0|Tipos de torneo
+38D6C4|¿El torneo oficial?
+38D784|Efecto de Papel
+38D798|Efecto de Tijera
+38D7B0|Efecto de Piedra
+38D7C4|Cartas de efecto
+38D7D8|Cartas téc.
+38D7E4|Vida
+38D7F0|Técnica
+38D808|Carácter
+38D818|Ventaja
+38D828|¿Cartas Mushi?
+38D83C|Cartas de técnica
+38D850|Cartas Mushi
+38D864|«GP» y «GC»
+38D878|Luchador
+38D888|Duelo Mushi
+38D894|Personalizar
+38D8A4|Mazo
+38D8AC|Glosario
+38D8BC|La habilidad especial
+38D8D0|Duelos Mushiking
+38D8E4|Escanear cartas
+38D8F8|Antes de empezar
+38D90C|¿Qué juego es?
+38D920|Anterior
+38D930|Cuarto secreto
+38D940|Mushiking GBA
+38D960|Siguiente
+38D970|Sobre las reglas
+38D984|Sobre la táctica
+38D99C|Sobre el torneo
+38D9B0|Carta Mushiking
+38D9C4|Sobre Mushiking
+38D9DC|Quiero más
+38D9EC|Sí
+38D9F4|No
+38D9FC|Sí
+38DA04|Pues\nhasta otra
+38DA18|¿Has podido poner\nla contraseña?
+38DA38|¡C-cuánto tiempo\nsin salir, bicho!
+38DA5C|¿D-de verdad, bicho?
+38DA74|¿Bicho?
+38DA7C|*n*k1 viene\na poner la contraseña
+38DAA0|¡Rey Mushi!
+38DAAC|Ya estoy\nlleno, bicho...
+38DAD0|Ñam, ñam...
+38DAE4|¡Rey Mushi, despierta!
+38DAF8|¡Es el sótano secreto!
+38DB14|Aquí hay ordenadores\nde todo tipo...
+38DB4C|Este es el sótano del\n*c2laboratorio Mushiking*c0
+38DB7C|Te voy a enseñar\nel sótano secreto
+38DBA4|Ahora voy a\nllevar a *n*k1
+38DBB8|Vale, vale
+38DBD0|No hay remedio
+38DBE0|*s2.......\n*s0Uf
+38DBFC|Si es otra pregunta,\nte respondo lo que sea
+38DC28|C-claro...\nBueno, no es nada serio
+38DC58|¿De verdad quieres saberlo?
+38DC78|Uuuh...
+38DC88|¿Ya no tienes\nmás preguntas?
+38DCA8|Pues elige\nentre estas
+38DCD0|Ya veo, ya veo
+38DCE0|*n*k1, ¿quieres\nsaber algo más?
+38DD0C|A ver
+38DD18|*s2.......
+38DD2C|Claro que entonces no recibes\n*c1carta Mushiking*c0
+38DD68|No siempre hace falta tener\n*c2monedas de duelo*c0
+38DDA8|En ese caso
+38DDB4|A veces te obligan\na luchar
+38DDE0|O al hablar con alguien
+38DE00|Claro que entonces\nhacen falta monedas
+38DE34|y empieza el duelo
+38DE4C|Si eliges con quién\nquieres luchar
+38DE7C|siempre hay rivales
+38DE9C|Si vas allí, como\nMushiking arrasa,
+38DEC8|En Haneda hay varias\nsalas de juegos
+38DF00|Conviene guardar\nalgunas
+38DF24|Te harán falta seguro,\nno las gastes todas
+38DF58|Para luchar en las salas o\nentrar en torneos oficiales
+38DF94|Con 1 *c1moneda de duelo*c0\njuegas 1 partida
+38DFD4|se usa una moneda especial:\nla *c1moneda de duelo*c0
+38E00C|Para jugar\na Mushiking
+38E028|En Haneda, el escenario\ndel modo historia,
+38E060|Haced el *c1cambio de cartas*c0\nde una en una
+38E094|También puedes darle a un amigo\ncartas que no tenga
+38E0D0|Puedes recibir de un amigo\ncartas que te falten,
+38E100|Puedes hacer *c1cambio de\ncartas*c0 con tus amigos
+38E130|Al hacer el relevo,\nintenta no fallar
+38E160|¡Y por un rato no\npodrás hacer relevo!
+38E188|¡tu pareja\nse desmaya!
+38E1B0|Y si fallas\nel relevo,
+38E1D4|Si pierdes,\nel relevo falla
+38E208|Si ganas la mano entonces, sale\nuna potente técnica combinada
+38E244|te releva\nel segundo bicho
+38E264|Si pulsas cuando la cuenta\nestá en «7» o en «2»,
+38E2A4|cada uno escanea\ndos bichos
+38E2D0|Al empezar la partida
+38E2E8|El otro es el\n*c1duelo por parejas
+38E304|Gana quien derrote antes\nlos dos bichos del rival
+38E33C|Cada uno escanea uno; si\npierde, escanea el siguiente
+38E37C|Es el mismo modo que\nen los duelos de Haneda
+38E3AC|Uno es el\n*c1duelo por eliminación
+38E3C8|Con el cable puedes competir\nen dos modos
+38E400|Puedes competir\ncon tus amigos
+38E420|usando el *c2cable Game Link*c0\nde la GBA (Game Boy Advance)
+38E464|¡Disfruta también de los\nvibrantes *c1duelos por parejas*c0!
+38E49C|Con un amigo que tenga el juego\ny un *c2cable Game Link*c0,
+38E4E4|¡también podéis jugar\n*c1por parejas*c0!
+38E510|Pero cuando compitas con amigos\ncon el *c2cable Game Link*c0,
+38E554|todos juegan\n*c2por eliminación*c0
+38E584|Además, en Haneda arrasan\nlos *c2duelos por eliminación*c0
+38E5C4|siempre es *c1un duelo\ncontra un amigo*c0
+38E5F8|El modo de juego de la\nGBA (Game Boy Advance)
+38E62C|¡Haz amigos de Mushiking\nluchando!
+38E65C|Ganes o pierdas, tras un duelo\nsomos todos amigos
+38E690| *s1*c1Tras un duelo,\n ¡todos amigos!
+38E6C4|     Regla 5
+38E6E0|¡Ganar con trampas es lo\nmismo que perder!
+38E714|No mires la mano del rival\nni le insultes
+38E750| *s1*c1¡Juega\n limpio!
+38E77C|     Regla 4
+38E798|¡Lucha uniendo fuerzas con tu\nbicho preferido!
+38E7CC|Pase lo que pase,\nlas cartas son tu tesoro
+38E7F8| *s1*c1¡Las cartas son tus compañeras!
+38E820|     Regla 3
+38E83C|¡En Mushiking siempre\nse puede remontar!
+38E878|Aunque vayas perdiendo,\nno te rindas jamás
+38E8AC| *s1*c1¡Aunque pierdas,\n no te rindas!
+38E8DC|     Regla 2
+38E8F8|¡Contra cualquier rival, dalo\ntodo y disfruta!
+38E938|Antes que ganar, lo importante\nes disfrutar del duelo
+38E970| *s1*c1¡Disfruta\n a tope del duelo!*c0
+38E9A0|     Regla 1
+38E9BC|Pues elige la regla\nque quieras ver
+38E9E4|...Eso es lo que creo
+38E9FC|¡Mushiking será\naún más divertido!
+38EA1C|Si todos los jugadores cumplen\nestas reglas...
+38EA64|las *c1«Reglas del jugador»*c0\npuedes ver
+38EA9C|Aquí, mis...
+38EAB4|Je, je.\nGracias por venir a verlo
+38EAD8|será una *c2jugada\ndesastrosa*c0
+38EAFC|Y si de verdad te come\nsu especial,
+38EB30|Eso sí, en la *c1jugada valiente*c0\nel momento es clave
+38EB68|Se llama *c1jugada valiente*c0
+38EB90|Una jugada que sacas\nvenciendo el miedo...
+38EBC0|O sea, probar a sacar la mano\nque pierde con su habilidad especial
+38EBFC|*y¡Hay que\ntener valor!
+38EC1C|Pero contra un\nluchador fuerte,
+38EC48|Si el rival saca su habilidad,\npierdes mucha vida de golpe
+38EC8C|Claro que da miedo sacar la mano\nque pierde contra la habilidad
+38ECBC|*c2Los mejores se aprovechan\nde esa forma de pensar*c0
+38ECF4|¿Has notado que no sacan la mano\nque pierde con la habilidad?
+38ED34|En duelos entre fuertes
+38ED50|Fíjate en las ventajas y\ncambia tu forma de luchar
+38ED88|*n*k1, si quieres\nser un gran luchador...
+38EDB4|te comerás tú\nsu especial, ¿no?
+38EDE4|Por ejemplo, si con desventaja\nsolo sacas la habilidad especial,
+38EE1C|*c2cambian de táctica según\nesas ventajas*c0
+38EE54|Los buenos luchadores
+38EE68|Así es como\nse llaman
+38EE80|Las combinaciones de empate son\n*c1«empate de ventaja»*c0
+38EEB4|Las que pierden son\n*c1«desventaja»*c0
+38EEE4|Las que ganan son\n*c1«ventaja»*c0
+38EF10|Cuando los dos sacan\nsu especial,
+38EF38|*c2cuantos más empates, mejor\npara el bicho pequeño*c0
+38EF74|O sea, entre un bicho grande\ny uno pequeño...
+38EFA4|*c1en cifras, el grande es el\nque más ha perdido*c0
+38EFE0|Como de partida tiene más vida,
+38EFFC|Parece que los medidores de vida\nbajan más o menos igual
+38F038|Si un grande y un pequeño\nempatan,
+38F074|¡Correcto!
+38F088|Pues no
+38F09C|Quizá pienses que\nes mejor el grande
+38F0CC|Ja, ja.\nAsí a lo loco
+38F0E8|¿Sabes quién sale\nganando en este caso?
+38F118|Un bicho grande y uno pequeño\nhan empatado
+38F150|Atención, va un acertijo
+38F174|cada vez te será\nmás fácil ganar
+38F190|Si piensas qué va a sacar, es\nraro que te coma la habilidad
+38F1C8|te comerás\nsu especial, ¿no?
+38F1E8|Entonces, como\ntienes desventaja,
+38F214|puede que el rival se la juegue\ny saque su habilidad especial
+38F250|es que aún te falta\nentrenar
+38F270|Si ahí, por lucirte,\nsacas la habilidad especial,
+38F2A8|¿Qué hacer entonces?
+38F2CC|En esa desventaja, ¡puedes\ntumbarlo de un golpe!
+38F310|Pongamos: tu habilidad es Tijera\ny la del rival, Piedra
+38F348|Siempre están pensando\n*c1qué sacará el rival*c0
+38F388|Los luchadores fuertes
+38F3A0|no llegarás a ser\nel mejor luchador
+38F3D0|Mientras saques solo\nlo que te conviene,
+38F400|El duelo es piedra, papel o tijera
+38F420|tendrás muchísima\nventaja
+38F444|Y si le pillas *c2sus manías\nal pulsar*c0,
+38F478|podrás buscar la ventaja\nfácilmente, ¿no?
+38F4B0|Por ejemplo, si sabes *c2qué\nmazo suele usar*c0,
+38F4E4|*c1Conocer bien al rival*c0\nte ayuda mucho a ganar
+38F528|Y también a ti mismo, por supuesto
+38F544|Esto también vale\npara Mushiking
+38F568|Significa que no pierdes\nni en cien combates
+38F5A0|Si conoces bien al rival\ny te conoces a ti,
+38F5DC|que dice así
+38F5F0| Conoce al rival y a ti mismo:\n en cien batallas no hay peligro
+38F628|Era un chino de hace mucho\ny entre sus frases...
+38F65C|¿Conoces a Sun Tzu?
+38F680|Con principiantes\nfuncionará
+38F6B4|Así que este\nmétodo infalible...
+38F6D4|no sacan casi nunca
+38F6EC|Los buenos luchadores\nla mano perdedora
+38F714|no llegarás a ser\nun gran luchador
+38F734|Pero si solo dependes\nde la *c1ventaja*c0,
+38F764|¡Si buscas la *c1ventaja*c0,\nsaldrás ganando!
+38F7A4|Si conoces su mazo\nantes del duelo,
+38F7D4|ya no te comerás\nsu especial, ¿no?
+38F80C|El rival dejará de sacar\nPiedra, su habilidad especial
+38F83C|Si evita que entre la tuya,\nya lo tienes
+38F874|Y si el rival
+38F888|te entrará\ntu especial, ¿no?
+38F8B8|Así, cuando los dos\nsaquéis la habilidad especial,
+38F8E4|Si su habilidad especial es Piedra,\nhaz que la tuya sea Papel
+38F924|La *c1ventaja*c0 es
+38F940|¡Eso es!\n¡Busca la *c1ventaja*c0!
+38F968|¿Que cómo se hace?
+38F980|meter tu habilidad especial y\nesquivar la del rival
+38F9BC|Entonces, ¿cómo se puede
+38F9D0|puede decidir el duelo\nde un solo golpe
+38FA08|La habilidad es muy potente y,\nsegún los bichos,
+38FA44|Estas dos cosas\nson clave
+38FA60|*c2que no te golpeen\ncon la habilidad especial*c0
+38FA90|Y la otra...
+38FAA8|Una: *c2golpear al rival\ncon tu habilidad especial*c0
+38FAE4|¿Sabes cómo ganar\nduelos más fácilmente?
+38FB24|Piensa con flexibilidad\ny adáptate a cada duelo
+38FB5C|¿Piensas en la fuerza\ndel bicho...
+38FB80|o en las ventajas al sacar\nel segundo?
+38FBB4|Así es como hay que\nelegir los bichos
+38FBE4|Si el primero es ciervo,\nluego un kabuto
+38FC14|Si el primero es kabuto,\nluego un ciervo
+38FC40|Es un torneo poco común
+38FC54|Hay que usar *c2un kabuto\ny un ciervo*c0
+38FC90|El *c1«Kabutos y ciervos»*c0
+38FCB0|Si lo tienes en cuenta, quizá\nte sea más fácil ganar
+38FCE4|los que tienen Tijera como especial
+38FD08|Entre los ciervos
+38FD18|No se pueden usar *c2cartas de\nkabuto*c0, ¡ojo!
+38FD54|Vale cualquier *c2carta de\nciervo volante*c0
+38FD90|El *c1«Torneo de ciervos»*c0
+38FDB4|Si lo tienes en cuenta, quizá\nte sea más fácil ganar
+38FDEC|Como salen muchos *c2empates*c0,
+38FE14|hay de dos tipos
+38FE2C|los de habilidad especial Piedra
+38FE50|Los de habilidad especial Papel y
+38FE74|Entre los kabutos...
+38FE8C|No se pueden usar *c2cartas de\nciervo*c0, ¡ojo!
+38FEC4|Vale cualquier *c2carta de\nescarabajo*c0
+38FF00|El *c1«Torneo de kabutos»*c0
+38FF20|¡Este te lo\nrecomiendo!
+38FF40|¡Es algo que\nengancha de verdad!
+38FF60|Y qué gustazo tumbar a un grande\ncon un bicho pequeño
+38FFA0|También es divertido usar\nbichos de 100 o 120
+38FFDC|Parece que todos usan\nmucho los efectos
+390008|Quizá porque las cartas de\ntécnica suben poco
+390034|Los bichos de mucha fuerza
+390050|Se diría que todos usan\nbichos de mucha fuerza
+39008C|Pero en este torneo
+3900A4|En el *c1«Peso libre»*c0 valen\n*c2todos los bichos*c0
+3900E8|Observa bien la táctica\ndel rival
+390114|Son bichos con ataque y\nvida equilibrados
+39014C|Los bichos de peso medio
+390168|solo valen *c2bichos medianos\nde 140 y 160*c0
+3901A4|En el *c1«Peso medio»*c0, la\nfuerza de las cartas
+3901D8|Seguro que es un torneo\nde infarto
+39020C|El duelo puede acabar\nen un instante
+390240|Si alguno lleva la *c1habilidad\ndefinitiva*c0,
+390278|¡Cuesta mucho decidir!
+390294|Meter en la carta la *c2especial*c0\no un *c2efecto especial*c0...
+3902E0|Los pequeños mejoran mucho\nal personalizarlos
+390314|solo valen *c2bichos pequeños\nde 100 y 120*c0
+390350|En el *c1«Peso ligero»*c0, la\nfuerza de las cartas
+390384|*n*k1,\n¡apúntate tú también!

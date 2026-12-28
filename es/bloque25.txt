@@ -1,0 +1,219 @@
+3BDB88|¡Qué guapo estuvo al final!
+3BDBA8|¡Kyaa!\n¡Takuma! ¡Kyaa!
+3BDBCC|¡Clap, clap!\n¡Clap, clap!
+3BDBE0|Bien, un gran aplauso\notra vez para el maestro Takuma
+3BDC1C|¿Lo habéis entendido todos?\nCon esto terminamos
+3BDC5C|Con esto creo que\nhabéis comprendido
+3BDC8C|Que no hay que rendirse\nen el duelo hasta el final
+3BDCC0|¿Eh?*s3 *s0A*s2 *s0Ah*s3 *s0\nAquello*s1...*s0Sí, es verdad
+3BDD00|Vaya, el último duelo\nfue de sudores fríos
+3BDD30|¡¿Eh?! ¡Ah! Es que...
+3BDD4C|¿Podemos hablar un momento?
+3BDD70|¡Huy, huy, huy!\nTakuma
+3BDD8C|¡Eh! ¡Oye! ¡Un momento!\n¡¿Qué significa esto?!
+3BDDC0|El mejor luchador de Mushiking,\nTakuma
+3BDDE8|*s2...*s0Je\nEspero con ganas el próximo torneo
+3BDE14|No entiende nada\nSi alguien así es el mejor...
+3BDE4C|Mira
+3BDE54|E-eso es porque\nte confiaste...
+3BDE88|No sabes por qué\npude ganarte
+3BDEAC|¡¿Q-qué?!
+3BDEB8|Vaya*s3 *s0Un *c1GC*c0 y solo\nllega a esto
+3BDEF8|¡¿Q-qué tiene\nde gracioso?!
+3BDF14|J-ja, ja, ja
+3BDF24|Hay que luchar sin confiarse\nhasta el final......!
+3BDF60|A-Akira, eres fuerte\nNo puedo enseñarte nada...
+3BDFA4|Uf, uf
+3BDFB0|¿Gran remontada... Así es la\nverdadera fuerza de un *c1GC*c0?
+3BDFF8|¡Uau! ¡Bien, bien!\n¡Qué grande, Takuma!
+3BE030|¡Usa la fuerza final y gana\ncon una gran remontada!
+3BE060|¡Y el maestro Takuma\nlo había previsto!
+3BE094|¿Con empate valía\ny buscó la victoria?
+3BE0C4|¡Ooooh!\n¡Akira, eso no se hace!
+3BE104|¡Zas!
+3BE110|¿Será esta la última jugada?
+3BE130|¡Vamos, vamos, maestro Takuma!\n¡Gran apuro en el último momento!
+3BE168|(¿S-será el fin...?)
+3BE184|¡Ni empate se permite!\n¡Está acorralado!
+3BE1BC|¡Y la vida del bicho de Takuma\nya está en zona roja!
+3BE200|¡Y ha activado\nhasta rompe empate!
+3BE230|¡Claro! Con la habilidad especial\nsellada además...
+3BE268|Entonces Takuma está\nen un gran apuro, ¿no?
+3BE2A4|¡T-Takuma!
+3BE2B8|¡Gran apuro del maestro Takuma!
+3BE2E8|¡Noooo!
+3BE2F4|¡Kyaa!\n¡Takuma!
+3BE320|¡La vida del bicho del maestro\nTakuma está en zona roja!
+3BE374|¡Sello de habilidad especial!\n¡Rompe empate!
+3BE390|...Ugh
+3BE3A4|¡Atención! ¡Akira activa\nsu técnica especial!
+3BE3E4|¡Qué\nduelo tan apasionante!
+3BE404|¡Cada uno ha derrotado a un bicho\ny van por el segundo!
+3BE44C|(Ese tal Akira...\n ¿No lo habré visto en algún sitio?)
+3BE488|Bien, gracias por esperar\n¡Empieza el duelo!
+3BE4B8|Me pondré un poco\nserio, ¿vale?
+3BE4DC|Pues...
+3BE4EC|*s1...*s3 *s0*y¡
+3BE504|¡La verdadera fuerza de un *c1GC*c0!
+3BE52C|Esto es una clase, ¿no?\nPues enséñame
+3BE578|Vale, ponte serio
+3BE590|¿A-Akira?
+3BE5A4|....Ju, ju, ju
+3BE5BC|¿Llevas mucho jugando\na Mushiking?
+3BE5E4|B-bueno*s2...*s0\nEmpecemos ya
+3BE610|Qué bien\nque me inscribí...
+3BE640|Je, je, je
+3BE654|S-sí\nPero...
+3BE670|¿Tú eres...\nTakuma, el *c1GC*c0?
+3BE6A0|...¿Tú eres *c1GC*c0?
+3BE6C0|¿Eres Akira?\nEncantado
+3BE6F0|Pues...\n¡Soy Akira!
+3BE710|Bien, el último\nalumno de hoy es
+3BE734|¡S-sí!\n¡Muchas gracias!
+3BE758|Te conviene pulsar otros botones\naparte de la habilidad especial
+3BE79C|Ja, ja, casi
+3BE7B4|¡Uah! ¡Uau!\nH-he perdido...
+3BE7DC|U-up
+3BE810|¡Hola!
+3BE81C|Cuidado hoy para que\nno se suspenda, ¿eh?
+3BE858|Ja, ja\nY una cosa más
+3BE870|¡Qué guapo! ¡Kyaa!
+3BE888|¡Kyaa! ¡Takuma!
+3BE8A4|Porque eso es lo más importante\npara Mushiking
+3BE8E0|Y sobre todo\ndisfrutemos
+3BE904|Os enseñaré con empeño para\nque mejoréis aunque sea poco
+3BE948|Un solo día no os hará fuertes\nen Mushiking, pero...
+3BE988|Soy Takuma\nEncantado
+3BE9AC|Hoy seré vuestro maestro\ndurante todo el día...
+3BEA04|¡Empieza la «clase de Mushiking\nde Takuma»!
+3BEA44|Con Takuma, el príncipe\ndel mundo de los duelos Mushi...
+3BEA74|Bueno, damas y caballeros...\n¡Gracias por esperar!
+3BEAA0|Murmullos\nMurmullos
+3BEAC8|Antes no habría imaginado\nque armaría tanto revuelo
+3BEB10|Estudia bien, es un portento del\ndeporte y guapo, pero...
+3BEB54|Aunque lo diga yo,\nque soy su prima...
+3BEB80|Mi hermano Takuma es popular\nno solo por ser *c1GC*c0
+3BEBC4|No, no, Ryota
+3BEBDC|Si yo fuera fuerte en Mushiking\n¿podría ser como Takuma?
+3BEC1C|De verdad, Takuma es genial\nFuerte en Mushiking y con novia
+3BEC64|Aun así fue duro\nMi hermano Takuma siempre gustó
+3BECA8|Y sin darse cuenta\nacabaron saliendo...
+3BECE8|Esto fue antes de que mi hermano\nfuera *c1GP*c0, ni hablar de *c1GC*c0
+3BED34|Antes jugábamos\nmucho a Mushiking juntos
+3BED6C|En realidad, los tres\nsomos amigos de la infancia
+3BED98|Ah\nHablas de Kei
+3BEDB0|Parece que también se conocen,\n¿quién es?
+3BEDDC|Por cierto, esa chica que\nhablaba con Takuma antes...
+3BEE30|Ja, ja, gracias
+3BEE44|¡S-sí! Si me lo pide Takuma\n¡haré lo que sea!
+3BEE88|Y por supuesto,\nRyota también
+3BEEA4|Algún día...\nHablaremos un rato
+3BEEDC|Pues...\n¿*n*k1?
+3BEEF4|Bueno... Parece que empieza\nel evento. Tengo que irme
+3BEF38|Ja, ja, ¿será así?\nLa verdad es que no lo sé
+3BEF78|Kei también se preocupa\nLos chicos sois muy despistados
+3BEFC0|Aun así... con tantos\n«kyaa» a su alrededor...
+3BEFF8|Bueno, llevan mucho\ntiempo saliendo
+3BF028|¿No estarán más\nenamorados que antes?
+3BF068|¿Verdad?
+3BF06C|S-sí\nTe espero...
+3BF088|Venga\nVete ya
+3BF0A0|V-vaya...
+3BF0B0|U-up...
+3BF0C4|Mmm, cof, cof
+3BF0D8|(Kei...)
+3BF0E8|(Takuma...)
+3BF0FC|(Te quiero)
+3BF10C|(Ah, el sitio de siempre\n Iré sin falta)
+3BF13C|(Sí... Entonces...\n Cuando esto acabe...)
+3BF174|(En fin, luego nos vemos)
+3BF194|(Perdona... pero...)
+3BF1B8|(Te dije que no vinieras\n aquí...)
+3BF1E4|Sobresalto
+3BF1EC|*y(¡Kei!)
+3BF1FC|Ji, ji, qué bien que Yuko\nesté tan animada
+3BF22C|¡Uau, Kei!\n¡Cuánto tiempo! ¿Qué tal?
+3BF25C|Je, je, cuánto tiempo
+3BF270|Esa voz...
+3BF284|De verdad\nqué cosas
+3BF29C|Uf, siempre con una\npopularidad impresionante
+3BF2C8|V-vaya\n¿Así es...?
+3BF2E0|Y aumentaremos el número\nde guardias
+3BF304|Por eso hoy toca\ncontinuar con aquello
+3BF338|¡Imaginad! ¡En medio del evento\nlo suspendieron!
+3BF36C|Vino tanta gente que\nse puso peligroso...
+3BF3B0|¿Complicado?
+3BF3BC|Ja, ja, eso\nLa otra vez luego fue complicado
+3BF3F4|¡¿Por qué\nhas venido hoy también?!
+3BF41C|¿Qué pasa,\nYuko?
+3BF434|Por cierto...\n¡Más importante que eso!
+3BF454|J-ja, ja...
+3BF468|Uf...\nQué remedio
+3BF484|*s1Es... yo... este... eh...
+3BF4A4|Ryota... Dice que ya\nle has dicho tu nombre
+3BF4DC|*s1Es... yo... este... eh\nR... Ryota me llamo
+3BF518|*s1E-E-E-E\nEncantado
+3BF538|*s1R-R-R-Rumores...\nY-Y-Y-Yo... mis rumores...
+3BF570|He oído muchos\nrumores vuestros
+3BF598|Ja, ja, la otra vez hablé\nun poquito con Yuko
+3BF5D4|¡¿P-por qué\nsabe mi nombre?!
+3BF5F8|Pues*s2...*s0 ¿tú eras\nRyota, ¿no?
+3BF628|¡Takuma!
+3BF644|Eh, Yuko\nOtra vez nos vemos
+3BF670|Ja, ¿me llamas\na mí?
+3BF690|¡Takuma!\n¿Dónde estás?
+3BF6B4|¿Dónde? ¿Dónde?
+3BF6C4|¡O sea que...\n¡Takuma ha venido!
+3BF6F0|¿Otra vez...?
+3BF700|Ah....
+3BF70C|¡Aaay! ¡Takuma y yo\nnos hemos mirado a los ojos!
+3BF744|¡Takuma!\n¡Guapo, guapo, guapooo!
+3BF770|¡Kyaa!\n¡Takuma!
+3BF78C|Entonces Takuma...\nestá en un gran apuro, ¿no?
+3BF7CC|¡E-eh, s-sí!
+3BF7F0|Vaya...
+3BF864|No lo sé
+3BF870|¡Claro!
+3BF87C|Tranquilo, a mi hermano Takuma\nno se le derrota tan fácil
+3BF8BC|*s1Si...\nSi Takuma perdiera...
+3BF8E8|*s1Soy muy fan\nSi... si Takuma perdiera...
+3BF928|*s1Y... yo...
+3BF93C|¡Jamás perderé\ncontra alguien como tú!
+3BF970|¡Takuma es\nfortísimo!
+3BF994|¡Q*s3 *y*s0¡Qué le pasa\na ese!
+3BF9B4|Ju, ju....\n¡Ja, ja, ja, ja, ja!
+3BF9D4|Te aconsejo que para entonces\nlimpies bien las gafas
+3BFA18|La ocasión de verlo\ncon todo detalle
+3BFA44|La imagen lamentable de\nquien admiras...
+3BFA7C|Pero no te preocupes\nVolverá a haber ocasión
+3BFABC|Je, parece que tus gafas\nestán empañadas y no ves
+3BFAFC|¡¿Q-qué tiene\nde gracioso?!
+3BFB18|Je*s1...*s0*y¡Ja, ja, ja, ja!\n¡Qué gracia! ¡Es genial!
+3BFB58|¡¿Eh?!
+3BFB60|Ju, ju...
+3BFB70|¡Desde una situación tan ventajosa\nte remontó Takuma!
+3BFBB8|*s1...Je*s3 *s0¡No bromees!\nAquel día tú...
+3BFBF0|Sí, aquel día...\nDespués de ganar a Takuma
+3BFC24|¿Aquel día*s1...*s0? No será*s1...
+3BFC4C|¿Aquel día...?
+3BFC64|*y¡Ah!
+3BFC70|Desde aquel día participé\nen dos torneos y gané los dos
+3BFC98|*y¡Ah! ¡Dos *c1cartas de Gran\nJugador*c0...!
+3BFCD4|*s1Yo también soy *c1GP*c0
+3BFCEC|*y¡Kei es *c1GP*c0!
+3BFD18|Tú y yo...\nYa somos de niveles muy distintos
+3BFD54|Por hoy\nlo dejo
+3BFD74|Es un honor que me lo\ndiga la reina, pero
+3BFDA0|Ju, ju, ya lo sé, tú eres\n«la reina de Haneda Land», ¿no?
+3BFDDC|Kei...
+3BFDF0|Si quieres, ahora mismo...\n¡yo seré tu rival!
+3BFE34|Ya está bien de\nburlarte de Takuma
+3BFE70|¡\n¡Q-qué dices...!
+3BFE90|Un luchador\nMushi normal
+3BFEA8|Pero para mí Takuma no es muy\ndistinto de vosotros
+3BFEEC|...Quizá a vosotros\nos lo parezca
+3BFF1C|¡No es un rival\nque se gane tan fácil!
+3BFF48|No lo odio ni mucho menos\n¡Pero Takuma es fuerte!
+3BFFA0|T-tú...
+3BFFB8|Ja, qué mal\nme tratan
+3BFFDC|Gracias,\nRyota

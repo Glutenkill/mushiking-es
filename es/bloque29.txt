@@ -1,0 +1,194 @@
+3E7678|(Uf...)
+3E7688|*s2(.......)
+3E76A0|(¡Ya soy yo la que\n quiere suspirar!)
+3E76D4|(¡Qué deja vu!)
+3E76F4|(¡Uf!\n Hoy, de todo y de todo...)
+3E7720|*s2Uf...
+3E7730|Y... ¡*n*k2!\n¡Ryota!
+3E7754|*s2....Sí
+3E7764|*s2....¿Nos vamos?
+3E777C|*s2....¿Qué pasa?
+3E7790|*s2......*s0\n*n*k1
+3E77AC|Pues\nhasta luego, todos
+3E77D0|Ja, ja, últimamente he estado\nocupado y casi no tenía citas
+3E7814|Ah, pues\nnosotros nos vamos por aquí
+3E783C|(H-hoy qué deja vu\n tan fuerte...)
+3E7874|¡De verdad, para!\n¡Qué cruel!
+3E7898|¡Uf! Yuko últimamente\nme quita las gafas de golpe
+3E78E4|¡Y-Yuko!\n¡Devuélveme las gafas!
+3E7918|*y¡Uah!*s3 *s0\n¡L*s2...*s0las gafas!
+3E7948|Zas
+3E795C|*y¡Uah!*s3 *s0\n¡Ryota, perdona!
+3E79A0|Como no podemos venir a *c2Haneda Land*c0\nel tiempo con Takuma será...
+3E79E8|¿...Por qué?
+3E7A00|Pero... tampoco\nestá tan mal
+3E7A20|Bueno, qué remedio\n«La reina de Haneda Land» descansa
+3E7A58|¡Y Kei también!
+3E7A8C|Lástima, pero creo que no habrá\nnada por un tiempo, ¿no?
+3E7AC0|O sea que\nel torneo oficial...
+3E7ADC|¿¡Aq-aquí\nva a cerrar!?
+3E7B00|*y¡¡¡Quéeee!!!
+3E7B14|Ryota también es\naún un niño.......
+3E7B44|Corre de repente\ngrita de repente
+3E7B74|¡M*s3 *s0¡Mirad esto!
+3E7B8C|¡Y-Yuko!\n¡G*s3 *s0¡Grave!
+3E7BBC|Oye, vosotros dos\n¿qué hacéis en la entrada?
+3E7BE8|...Oye, Ryota\nEsto... ¿será que...?
+3E7C28|*s1*c2 «Por favor, esperen hasta\n que reabramos»
+3E7C68|*s1*c2 «Por obras de reforma, *c1cerraremos\n un tiempo*c0
+3E7CB0|*s1*c2 «Este\n Haneda Land»
+3E7CD8|*s1*c2«Gracias por vuestra\n visita»
+3E7D14|¿Qué pondrá...?
+3E7D34|Ah, es un cartel\nAviso de la tienda
+3E7D84|Han pegado algo\nen la tienda
+3E7DA4|*n*k1\n¿Qué pasa?
+3E7DC0|(¿Y esto\n no es un deja vu?)
+3E7DEC|(¡¿Ahora he hablado\n como una señora mayor?!)
+3E7E24|*y¡...!
+3E7E4C|De verdad\nse emocionan demasiado...
+3E7E70|Y eso que ya es *c1GP*c0,\nno ha cambiado nada
+3E7EAC|Sobre todo\n*n*k2
+3E7EC0|Uf, esos\ndos...
+3E7EF8|Ah\n*n*k1
+3E7F18|¡Hoy también a jugar a Mushiking!
+3E7F48|*s2....Sí
+3E7F5C|...R-Ryota\nEsto... quizá...
+3E7F98|¿Qué pondrá...?
+3E7FC0|¡Hoy también jugaré\na Mushiking a tope!
+3E7FF0|Je, je
+3E8064|Hay uno*s1....\n*s0¿puedo?
+3E8094|Ah, por cierto...\nQuiero llevar a una amiga
+3E80C8|¡Sí, vamos!
+3E80D8|¡Pues decidido,\nsalgamos ya!
+3E8104|(*c1Dr. NEBU Masters*c0\n soy yo, pero...)
+3E8144|¡Está en juego el honor de\n*c1Dr. NEBU Masters*c0!
+3E8180|Yuko tiene razón\nNo podemos seguir abatidos
+3E81B8|Ah....
+3E81C8|*y¡Uf!*s3 *s0¡Vale!\n¡Voy!*s3 *s0¡Es más, debo ir!
+3E820C|Y tú, hecho un lío\nsin parar...
+3E8238|*yy encima, como el torneo\nno se podrá hacer un tiempo
+3E8270|Que el sitio del torneo\nestá en obras
+3E82AC|....*y¡Uf!*s3 *s0\n¡Qué pasa!
+3E82D0|*s1...
+3E82DC|Una chica siempre siente\ncuriosidad por sitios nuevos
+3E8320|(Vaya... aguanta, aguanta)
+3E8340|*s2...Mmm
+3E8354|*s2...Mmm
+3E8364|¿Vamos al\n*c2parque marino*c0?
+3E8388|Es nuevo, junto\nal mar, y...
+3E83C0|....¿Qué?
+3E83D0|....¿Mm?
+3E83E0|Oye, vosotros dos
+3E83F4|(*s2....*s0¡Ya sé!)
+3E8410|(Mmm....)
+3E8424|(Uf... esto es\nbastante grave)
+3E8454|¡S-sí!\n¡Se llama deja vu!
+3E8478|Deja vu... ¿verdad?
+3E8494|Venga, esas cosas...
+3E84B0|*y¡Ahí estaba!
+3E84C0|...No lo recuerdo
+3E84D8|...¿Antes tampoco...\npasó algo parecido?
+3E8518|¡Dices mucho «pues»!
+3E8534|*y¡Qué pasa!
+3E8540|(Qué irritación)
+3E8558|*s2....Esto\n*s2....Pues...
+3E857C|*s2....Pues...\n*s2....Esto
+3E85A0|¡Venga, no os\ndesaniméis más!
+3E85D4|(Estos dos siempre\n se desaniman fácilmente)
+3E8620|¡Eh, vosotros dos!\n¿Cómo estáis?
+3E8648|(Bueno, aquí\n me toca a mí)
+3E867C|(...)
+3E8688|(Mmm... Hitomi también\n me da problemas)
+3E86CC|*y¡Pe*s3 *s0¡Perdón!
+3E86EC|De la misma clase...
+3E8704|Eh... eh...
+3E871C|Pues... tú eras,\nsi no me equivoco...
+3E8740|¡Uah, ah! Es que*s2..*s0 esto*s2..\nyo*s3 *s0yo*s2...
+3E8780|...¿Eh?
+3E8794|Pum
+3E879C|¡Hala!
+3E87B0|(Qué remedio)
+3E87DC|(*s2...)
+3E87EC|(E-eso es...)
+3E8804|(Uf... si eres tímida\n no harás amigos)
+3E885C|(Entonces... ¿qué?)
+3E8874|(No es que me corte...)
+3E8894|(Es que... eso... \n N-no es eso...)
+3E88C8|(No hace falta cortarse)
+3E88EC|(Pero qué dices\n Si somos compañeros de clase...)
+3E8924|(¿Eh? Ah, es que... yo...)
+3E8948|(Pues vamos a hablar)
+3E8964|(Vaya, vaya... Estos dos\n dan mucho trabajo)
+3E899C|(Mira...\n Allí están los dos...)
+3E89C8|(Yuko)
+3E89F8|(*c1Dr. NEBU Masters*c0\n soy yo, pero...)
+3E8A38|...Pues... ¿no pasó algo parecido\nla otra vez?
+3E8A7C|*s2....Pues\n*s2....Esto
+3E8AA0|*s2....Esto\n*s2....Pues
+3E8AC4|...¿Eh?
+3E8B3C|A la 2. vez
+3E8B5C|Un juego de presumir
+3E8B70|Un juego de bailar
+3E8B84|Un juego de engañar
+3E8B98|Un juego de luchar
+3E8BAC|Bicho rival
+3E8BBC|Chica rival
+3E8BCC|Su técnica
+3E8BDC|A un amigo
+3E8BE8|Embellecer
+3E8BF8|Hacer fuerte
+3E8C04|Hacer débil
+3E8C10|Conseguir
+3E8C1C|Tu bicho
+3E8C2C|Tu ropa
+3E8C3C|El álbum de colección
+3E8C54|Tu técnica
+3E8C64|Intercambiar
+3E8C74|Enviar a SEGA
+3E8C84|Combinando
+3E8C94|Reunir
+3E8CA4|C. caballo
+3E8CB4|C. de magia
+3E8CC4|C. rodilla
+3E8CD4|C. técnica
+3E8CE4|C. Kuwa y
+3E8CF4|C. Mushi y
+3E8D04|CD Mushi y
+3E8D10|Pal. Mushi y
+3E8D20|Dime maestro
+3E8D30|¡Qué dices!
+3E8D40|Qué apuro
+3E8D4C|¡Con gusto!
+3E8D5C|¡E-empiezo el duelo!\n¡Maestro!
+3E8D80|(Pues... con Hitomi\n *c1pierdo*c0, ¿no era así...?)
+3E8DC0|(Pues, maestro...\n Cuento contigo)
+3E8DF0|¡Hitomi, ese es el ánimo!
+3E8E08|¡Otra vez\nretaré al maestro!
+3E8E30|Y-yo...
+3E8E44|Ji, ji, ji\n¡Perdón!
+3E8E60|¡Q-qué manera de decirlo!
+3E8E80|Ji, ji, ji\n¡El maestro es un desastre!
+3E8EA4|Ah, *n*k1\n¡Esa forma de decirlo queda fea!
+3E8ECC|V-vale, ¡pero esta vez\nno me contendré!
+3E8EFC|¡Maestro, juguemos otra\nvez a Mushiking!
+3E8F24|(Haber venido al *c2parque marino*c0\n ...estuvo bien)
+3E8F58|(*n*k2 se ha animado\n e Hitomi ha hecho amigos)
+3E8F94|Ji, ji, qué\ninteresados sois
+3E8FB4|¡Sí!\n¡Podremos ir otra vez al torneo!
+3E8FD8|¡Uau!\n¡Lo logré!
+3E8FF0|¡Yo tampoco me di cuenta\nde que hacían torneo!
+3E9028|¡Aquí... hay torneo!
+3E9048|¡*n*k1!\n¡E-esto es...!
+3E9064|¡Uah!\n¡Es verdad!
+3E9078|*y¡Ah!*s3 *s0¡Eso es!
+3E9090|Allí hay algo como un cuadro\nde torneo...
+3E90C8|¿A-aquí\nhay torneo?
+3E90F8|*s1¿No decía «torneo del\n*c2parque marino*c0»?
+3E912C|Oye...
+3E913C|N-no, ¡no\nhace tanto!
+3E9160|«Probar\na jugar a Mushiking»...
+3E9188|E-eh...
+3E919C|Ah, esto...\n¡un poco antes!
+3E91BC|«Participar\nen un torneo»...
+3E91E8|N-no... ¡antes de eso!
+3E9204|«Practicar\nmuchísimo»...

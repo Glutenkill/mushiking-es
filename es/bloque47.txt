@@ -1,0 +1,318 @@
+43DBA4|Perdona, Dr. Black\nPerdón por llegar tarde
+43DBD8|Vaya\nsiento la espera, siento la espera
+43DBF4|Hmph...\nPor fin llegas
+43DC10|¡Dr. Nebu!
+43DC20|E-esa voz es...
+43DC40|Perdona*s2...*s0 pero así no\n¡Dr. Black!
+43DC88|¡Hoy hasta\nhay televisión!
+43DCB4|¿No huiste por miedo\na mí?
+43DCE8|¿Qué, qué pasa?\n¿¡No será que...!?
+43DD20|(La investigación va con retraso\n y no consigue salir...)
+43DD60|(Sí, es que hace un rato\n me avisaron...)
+43DD9C|Aun así, el Dr. Nebu\ntarda demasiado
+43DDD0|Hmph, el Dr. Nebu...\nSeguro que tiene mucha confianza
+43DE0C|(P-por eso, esto es porque\n el Dr. Nebu quería hacerlo así...)
+43DE48|Y eso que quiero combatir\nde tú a tú con el Dr. Nebu
+43DE7C|Eso es\nuna lata
+43DEA0|(Tendría que aparecer\n cuando yo lo llame...)
+43DEE0|(M-me pone en un aprieto\n como le dije antes...)
+43DF1C|(¡Está sentado cómodamente\n en la silla relajado!)
+43DF50|(¡Y ya\n está en el escenario!)
+43DF78|*y¡Ah!\n¡D-Dr. Black!
+43DF98|¿Yo?
+43DFA0|Y hoy\nel protagonista es...
+43DFCC|(Seguro que a todos\n les flaquean las piernas...)
+43DFFC|(Hoy otra vez, un combate\n demasiado fácil...)
+43E030|(Siempre es el Dr. Black\n quien pierde por goleada)
+43E06C|¡No se queden pasmados\nante un mushibattle tan magnífico!
+43E0B0|Y todos ustedes que\nmiran por televisión...
+43E0E0|Procuren no estorbar\nel tráfico
+43E114|Y los que miran en la pantalla\ngigante frente al centro comercial
+43E150|Tanta gente*s2...*s0\n¿desde que existe *c2Sakaeya*c0?
+43E194|¡Vaya, vaya! Esto\n¡sí que es una multitud!
+43E1F0|¡Ha salido\nel presentador!
+43E210|(¡La escala va creciendo!)
+43E230|(Y-Yuko\n más que antes)
+43E254|Eso es lo normal\n*y¡Por supuesto!
+43E274|Es un combate que sigue\ntoda Japón
+43E2B4|Pues eso, Ryota\nno te enteras
+43E2E4|¿No es\ndemasiado?
+43E304|Pero el combate de esos dos\n¡hasta ha venido la tele!
+43E33C|(Nosotros todavía\n somos niños, creo)
+43E370|(Ah, no...)
+43E384|Ya no\nsoy una niña
+43E3A0|Aunque sé que es un poco\nraro
+43E3D4|El señor de negro\nes distinto a los demás
+43E400|Je, je\nYuko, no pasa nada
+43E420|¡Ah... es que...!\nCómo decirlo...
+43E478|Entonces*s2...*s0\n¿es una persona rara?
+43E4A0|Pues... es famoso\npor ser un tipo raro
+43E4D0|¿El mejor...?
+43E4E4|También el Dr. Black es\nel mejor de Haneda City...
+43E51C|Hablando del Dr. Nebu es\nla persona más famosa de Haneda City
+43E558|Bueno
+43E560|¡Hay más gente que\nen el torneo de *c2Tech Arena*c0!
+43E59C|Desde luego, esta multitud\nes impresionante...
+43E5CC|Toda la gente de Haneda City\nestá pendiente
+43E604|Claro, es el mayor evento\nincluso de Haneda City
+43E63C|Pues claro\n¡el mejor de *c2Sakaeya*c0!
+43E66C|Vaya\n¡qué multitud!
+43E698|Murmullo\nMurmullo
+43E6D4|El Dr. Nebu*s2...*s0 viene a por todas
+43E6F8|(Glups)
+43E704|(Normalmente, abrumadoramente...)
+43E730|(Y-Yuko\n ¡dijiste toda Haneda City!)
+43E768|El mejor*s2...*s0 ¿qué?
+43E788|En el torneo de *c2Tech Arena*c0\nhabía mucha gente, pero...
+43E7C4|Uaaaaaaaaah
+43E814|(Dr. Black...\n ¿qué será de ti?)
+43E850|Sí*s2 *s0\nSí, sí...
+43E86C|*y¡El señor!\n¡El señor!
+43E890|¡Y-Y\n¡Yuko!
+43E8BC|A*s2...*s0*y¡sí!
+43E8D4|Y ahora*s2...*s0\nnos toca a nosotros*s3 *s0 ¿no?
+43E90C|Ah*s2 *s0Qué bueno
+43E924|E*s2...*s0a*s2...*s0¡sí!\nFue un combate genial
+43E95C|Magnífico*s2...*s0\nfue un combate
+43E984|Eh\nTakuma...
+43E99C|Bueno, volvamos
+43E9BC|¡Yo\nconfío en usted!
+43E9E0|¡D-Dr. Black!\n¡Te espero! ¡Confío en ti!
+43EA14|El Dr. Black...\nse ha ido...
+43EA4C|(Yo*s3...*s0 yo*s3...*s0\n yo*s3...)
+43EA88|¡Pecho fuera!\n¡Con valor!
+43EAEC|Mm...\n¡Pecho fuera!
+43EB08|¡Se dirigen al Dr. Black!
+43EB2C|¡Desde el recinto\nvuelven fuertes vítores y aplausos!
+43EBBC|...¡Clap!
+43EBE0|¡Estuvo genial!
+43EBF4|¡Estuviste genial, Black!
+43EC0C|¡Eso es!\n¡Eso!
+43EC20|¡Hoy usted estuvo\ngenial, no como siempre!
+43EC5C|...¿Q-qué dice?\n¡Dr. Black!
+43EC90|Lo siento
+43ECA0|No pude lucirme ante\nvosotros, los despedidos...
+43ECD8|Ya no me queda\n*s2«una oportunidad más»*s0
+43ED14|Amo Mushiking\npor eso...
+43ED4C|Lo di todo\ny no pude hacer nada...
+43ED84|Hoy yo fui\ntodo lo que tengo
+43EDAC|P-pero\n¡no se retire!
+43EDCC|¿Cuántas veces crees\nque te he perdido hasta ahora?
+43EE00|Hmph*s2...*s0\n¿Solo una? Qué dices
+43EE2C|Solo una vez*s2...*s0\n¿solo perdió una vez?
+43EE64|¿Q*s2...*s0\n¿¡Qué dice!?
+43EE90|*y¡¡Ugh!!
+43EE9C|Voy a dejar\nMushiking
+43EEB8|¿Todo...?
+43EED0|Y aun así no gané\nTodo... se acabó
+43EF08|Con el Mushiking que tanto amo\nyo me lo jugaba todo
+43EF40|Ni siquiera el de hoy\nfue suficiente
+43EF64|Hoy\nni siquiera así bastó
+43EF90|No*s2...*s0 estrecharé la mano
+43EFB0|Los escarabajos grandes\nno son los más fuertes*s3 *s0
+43EFF0|Al menos\npor hoy
+43F010|Quizá\nme he equivocado
+43F03C|Creía que solo los escarabajos\ngrandes son magníficos
+43F08C|Si lo repitiéramos, quizá\nel resultado sería otro
+43F0C8|Pero el Dr. Black de hoy\nfue fortísimo
+43F0F8|Supongo que significa que\nse esforzó por ello
+43F124|Por eso esta vez\nyo...
+43F148|Por eso, al final gana el jugador\nque más se ha esforzado
+43F190|¡Esforzarse y sacar\nlo mejor del bicho!
+43F1C0|¡Por eso usamos\ntodo tipo de técnicas!
+43F1F4|Nosotros mismos, quienes\njugamos a Mushiking
+43F220|Quien puede hacer ganar a ese bicho\nque tanto quieres...
+43F260|La fuerza en Mushiking\nes solo una referencia
+43F298|Dr. Black...\nla fuerza del bicho no importa
+43F2CC|¡Un apretón de manos de amistad!
+43F2E8|Tras un combate magnífico\nse elogian mutuamente...
+43F320|¡Vaya! ¡Aquí el Dr. Nebu\ntiende la mano!
+43F368|Y además... al Dr. Nebu...\ncon escarabajos pequeños...
+43F398|Aunque lo había apostado todo\na este combate...
+43F3CC|¿Por qué perdí...?\nYo... yo...
+43F400|*s2.......*s0\n....¿Por qué?
+43F428|¡I-increíble*s2...*s0\n*y¡Qué combate más increíble!
+43F464|¡Una gran remontada*s2...*s0\n*y¡nos han dado una gran remontada!
+43F4A0|Desde una situación en que\nun empate más era perder...
+43F4D8|¡Vaya! ¡Dr. Nebu!\n¡Contra el escarabajo grande...
+43F508|¡Vaya, vaya, vaya!
+43F54C|*y¡Zas!
+43F558|*s3...............
+43F57C|¡De amarillo a rojo!\n¡De rojo a*s1...*s3  *s0*y¡cero!
+43F5B4|¡L-la vitalidad de Actaeon\nva bajando!
+43F5E8|¡Z-zummm!
+43F5F8|E*s2 *s0esto es...
+43F614|*y¡El Súper Lanzamiento Tornado!
+43F638|Y el ataque final de Grant...
+43F674|Ahora\nse activa*s2...
+43F698|*y¡Papel! ¡Papel!\n¡Papel! ¡Papel de ataque final!
+43F6C0|Y el Dr. Nebu*s1...*s3 *s0\n*y¡¡¡Ugh!!!
+43F6F4|*y¡Ha sacado\nel ataque final!
+43F714|¡Por fin, por fin el Dr. Black\nrompe el silencio y...
+43F74C|¡L-la jugada del Dr. Black*s1...*s3 *s0\n¡Piedra!*s3 *s0¡Es Piedra!
+43F7A4|¡N-no perderé!
+43F7BC|¡P-pero...\n¡Aún! ¡Aún voy yo en ventaja!
+43F7F4|¡N-nuoooh!
+43F808|¡La vitalidad va bajando!
+43F824|¡Solo Actaeon del Dr. Black\nchoca con el cetonio!
+43F85C|¡Zas!
+43F868|¡Se ha activado!
+43F878|El Rompe-empates...
+43F890|¡Del Dr. Nebu!
+43F8A0|Y\nsi es empate...
+43F8BC|¡Empate!\n¡Empate!
+43F8D4|Y el Dr. Nebu*s2...*s0\nésta también Tijera
+43F904|La elección del Dr. Black\n*s2...*s0¡también Tijera!
+43F944|Y aun así el Dr. Nebu*s2...*s0\n¡en clara desventaja!
+43F97C|Aunque se activó\nel Rompe-empates...
+43F9A8|Bien, a partir de aquí*s2...*s0\n¿¡cómo atacará cada uno!?
+43F9E0|En origen era al Dr. Nebu\nal que llamaban así
+43FA0C|Y el apodo\nse fue conociendo
+43FA2C|Y luego yo me hice famoso\nen Haneda City
+43FA64|¿E-eso es verdad...?
+43FA7C|Si quieres*s2...*s0 esto*s2...*s0\n¿lo aceptas?
+43FAB8|Quizá sea solo\nque no sé rendirme...
+43FAE8|Ja, ja\nsimplemente
+43FB00|El Caballero de la remontada
+43FB1C|*c2Caballero de la remontada*c0\n...eso es
+43FB4C|Y entonces el apodo\nque me pusieron...
+43FB74|Por muy apurada que sea la situación\nnunca se rinde en el combate
+43FBB0|Ah\nentonces no hay problema
+43FBD4|¿Apo...do?
+43FBE4|No, no es eso\nmi apodo
+43FC0C|¿Eh...\nBueno... con esa carta...
+43FC38|A cambio... hay una cosa\nque quiero que aceptes
+43FC70|No, no\nno pasa nada
+43FC84|P-perdón\npor hablar con descaro
+43FCB0|Sí, Takuma...\npuede que tengas razón
+43FCE8|Solo a niños\nque aman Mushiking...
+43FD0C|Y si es posible, sin que importe\nser fuerte o débil
+43FD40|Por eso, esa carta\ndésela a otro niño
+43FD78|puede que aparezcan
+43FD90|Niños que sean amables con todos\nporque quieren la carta
+43FDC0|Quizá piensen que fui amable\nhasta ahora
+43FDF0|Todos pensarán que lo hacía\nporque quería la carta
+43FE2C|¿Qué pensarán\nlos demás?
+43FE50|Y si solo yo\nrecibo esa carta
+43FE84|No les enseñaba mushibattle\na todos por eso
+43FEBC|Yo no lo hacía por que el Dr. Nebu\no Nishiyama me elogiaran
+43FEF0|Lo que he hecho hasta ahora\nsería otra cosa
+43FF2C|Ah, no... es que...\nSi la recibo
+43FF60|Esto... es que...\nMis sentimientos...
+43FF8C|¡¿Eh?! Esta *c1carta Dr. NEBU\nMasters*c0...
+43FFCC|Dr. Nebu, mejor\nesa carta no la puedo aceptar
+43FFFC|¡Y no solo aguantó\nsino que activa el Rompe-empates!
+440038|¡Aguantó!\n¡El Dr. Nebu aguantó!
+440058|¡Piedra!\n¡Es Piedra!
+44006C|Y el Dr. Nebu*s1...*s3  *s0\n*y¡¡¡Ah!!!
+44009C|¡El Dr. Black...\nTijera otra vez!
+4400C4|¡Ooh! La jugada que\npodría decidir el combate es...
+440110|Mi apodo\n¡me lo cedió el Dr. Nebu!
+44015C|¿P-pero eso\nno es el apodo de Takuma?
+44018C|¡Chasquido!
+440198|...remontada»!
+4401B0|«Caballero de la...
+4401C8|El Dr. Nebu hace tiempo...\n¡lo llamaban así!
+440200|Yo\nhace tiempo...
+44021C|¿Q-qué es eso?
+440238|Mi antiguo apodo*s1...*s3 *s0\n¿lo conoces?
+440274|Aunque haya otro combate\nhoy no cederé, ¿eh?
+4402AC|¿Q-qué pasa?
+4402D0|Hace... tiempo?
+4402E4|El Dr. Nebu\nhace tiempo...
+440320|¡De verdad de la buena\nes una llama ante el viento!
+440358|Y\nni un empate más está permitido
+44037C|El Dr. Nebu\n¿está ya en las últimas?
+4403AC|¿¡Eh!? ¿T-Takuma?\nAunque digas eso...
+4403DC|Pero... el Dr. Nebu...\n¡a partir de aquí viene!
+440410|(Yo al Dr. Nebu*s1......*s3 *s0\n ¡le gano!)
+44044C|(Por fin aquí*s1...*s3 *s0\n ¿voy a ganar?)
+440480|(¡P-por fin aquí...!)
+4404A0|¡Dr. Nebu!
+4404B0|¿L-lo veis?\n¡Nuestra estrella de los despedidos!
+4404F8|¡Vaya! El Grant del Dr. Nebu*s2...\n*y¡le queda poquísima vitalidad!
+440540|¡Bum!
+44054C|¡Vaya! Aquí los dos*s2...*s0\n¡Tijera!
+44058C|*n*k1 también\ndeberías recordarlo
+4405B4|Este estilo fuerte\nes difícil de afrontar
+4405E4|Ah, normalmente se pondría nervioso\ny cambiaría de jugada enseguida...
+440628|Solo busca ganar\nel piedra papel tijera
+44064C|Más que sacarlo para la victoria\nde ataque final del Dr. Nebu
+440674|Repetir Tijera también
+440690|Sí\nde hecho lo hace a fondo
+4406AC|Sí\nno ha cambiado
+4406C4|No*s2...*s0\nel combate del Dr. Black
+4406EC|¡Eh!\n¡Callaos!
+440704|¡Una forma de luchar\nmuy táctica!
+440728|El Dr. Black de hoy no usa\nel estilo contundente de siempre
+440768|¡Repite Tijera\nuna y otra vez!
+440788|El Dr. Black deja a propósito\nque le bajen el ataque...
+4407C4|¡El Dr. Nebu, Papel!\n¡El Dr. Black, Tijera!
+4407F0|¡Otra vez... otra vez\nlos dos sacan la misma jugada!
+440844|(¡Maldición!\n ¡Otra vez!)
+440864|(Del Dr. Black de siempre\n es inimaginable)
+440898|(Usa tantas jugadas\n el Dr. Black...)
+4408D4|(Con el ataque bajado\n Tijera que baja el poder...)
+440914|¡Aquí también el Dr. Black\nno saca el ataque final!
+440954|Y el Dr. Black*s2...*s3 *s0\n¡Tijera!
+440988|¡Y el Dr. Nebu, Papel final!
+4409A8|(¡Aguanta*s2 *s0\n Grant!)
+4409D4|(Dos jugadas más*s2...*s0\n solo dos jugadas más*s2...)
+440A08|(¡Todavía no leo\n la jugada del Dr. Black!)
+440A38|(Aunque, eso sí...)
+440A54|¡Os enseñaré que hasta un bicho\npequeño puede hacer algo!
+440A8C|¡Sí!\n¡Me esforzaré por todos!
+440AB0|¡Vaya! ¡Desde aquí llegan\nánimos de un niño pequeño!
+440AEC|¡Taku anima\nal doctor blanco!
+440B18|¡Ánimo\nDr. Nebu!
+440B34|¡Dr. Nebu!
+440B44|¡Bien!\n¡Déjamelo a mí!
+440B5C|¡Qué ánimos más entrañables!\n¡Me ha hecho reír sin querer!
+440BA0|Pero ¡quién iba a decir que\nde los empleados despedidos...
+440BD8|Ja, ja, ja*s2...*s0\nVaya, perdón
+440C00|¡La posibilidad de que\nlos perdedores también podamos algo!
+440C3C|¡Enséñanos tu orgullo de\nperdedor de una vez!
+440C7C|¡Bien!\n¡Dr. Black!
+440C9C|¡Vaya! ¡Aquí el Dr. Black\ndeclara que va a ganar!
+440CD0|*y¡Yo ganaré!
+440CE4|Pero...\nAquí romperé ese mazo y
+440D14|A mí, con ese Customize\n¿cuántas veces me ha dolido?
+440D50|Je...\nJe, je, je
+440D68|¡Este es el mazo mortal del Dr. Nebu\nel Nebu Custom!
+440DB8|Y que ha dado muchos\ndramas hasta ahora
+440DF0|Aquí también, claro\n¡priman las habilidades!
+440E1C| *c1Tijera: Rompe-empates\n Papel : Súper Lanzamiento Tornado
+440E5C|Y las cartas de técnica...\n *c1Piedra: Último esfuerzo
+440E8C|¡El protagonista del Dr. Nebu*s2...*s0\n*c1Escarabajo Grant*c0!!
+440ED0|¡Carta Mushi*s2...*s0\n*y¡aparece!!
+440F08|¡Bien! ¡Aquí termina el escaneo\ndel segundo bicho del Dr. Nebu!
+440F40|(¡Estos dos hablan como si lo\n supieran todo, vaya!)
+440F80|(¡Q-qué pasa...!)
+440F98|Yo también lo creo
+440FB0|Quizá*s2...*s0\naún no lo ha descifrado
+440FE4|Intentaba leer cómo vendría\nel Dr. Black*s1...*s3 *s0 pero
+441028|Qué agudo es\n*n*k1
+441044|Dr. Nebu*s2...*s0\nlas dos últimas jugadas*s2...*s0 un test
+4410A4|¡Casi\nen igualdad!
+4410C8|Y*s2...*s0 con esto\nlos dos pasan al segundo bicho
+441104|¡El Elaphus ha sido derrotado!
+44112C|¡E-esto es!*s3 *s0\n¡Esto es una derrota del Dr. Nebu!
+441168|¡Papel!
+441174|Y el Dr. Black\n*s1...*s3 *s0¡ooh!
+4411A4|¡El Dr. Nebu\n*s2...*s0otra vez Piedra!
+4411E4|(¡O-otra vez!)
+4411FC|(*s2...*s0¡!\n ¿Q*s3 *s0quizá esto...?)
+441240|E*s2...*s0a*s2...*s0¡sí!\nFue un combate genial...
+44127C|Takuma*s2...*s0
+441294|¡¡Ugh!!
+4412A8|¡E-entendido!
+4412BC|Parece que solo busca\nla victoria de piedra papel tijera
+4412EC|No es algo\ntáctico
+44130C|Repetir Tijera es...
+441324|Sí\nno ha cambiado
+44133C|Yo también pensé que sería eso
+44135C|Dr. Nebu*s2...*s0\n¿está*s2...*s0 probando?
+4413F4|*s1(No debería...)
+441410|*y(¡Imposible!)
+441428|(¿El combate*s1...*s3 *s0es divertido?)
+441450|(¿Se emociona*s2...*s0\n con el propio combate*s2...*s0?)

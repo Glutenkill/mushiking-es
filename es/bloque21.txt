@@ -1,0 +1,410 @@
+3AD618|¿Eh...?
+3AD628|No me pares
+3AD654|Pues... hasta otra,\nlos dos
+3AD678|*y¡Cataplum!
+3AD684|No, voy a ayudar\nen otro sitio
+3AD6C0|¡Volvemos, Kuwa!
+3AD6D4|¡Por fin\nal *c2laboratorio Mushiking*c0!
+3AD6FC|Ya toca terminar la ayuda\nen *c2Sakaeya*c0
+3AD73C|Bueno...\nRey Mushi, Rey Kuwa, vamos
+3AD760|Ja, ja\nTodavía es difícil para ti
+3AD78C|D-Dr. Nebu...
+3AD7A0|Y precisamente porque confío,\nhay que vigilar aunque preocupe
+3AD7DC|El encargado Nishiyama\nes así
+3AD7F8|Si dijo «descanso un tiempo»,\nseguro que vuelve
+3AD838|Pero confío\nConfío en el encargado Nishiyama
+3AD878|Eh...
+3AD884|...Estoy preocupado
+3AD898|¿Se ha ido el encargado Nishiyama\ny no le preocupa?
+3AD8E0|¡¿Cómo puede reírse\nasí?!
+3AD90C|Dr. Nebu, no... no...\n¿«Ja, ja»...?
+3AD944|Ja, ja, ¿me dicen que el encargado\nNishiyama ha desaparecido?
+3AD984|Es que ahora va a\ndescansar muchísimo
+3AD9B4|Hasta ahora trabajaba incluso\nlos días libres
+3AD9EC|¿Vacaciones pagadas?
+3ADA04|Dice que usará sus muchas\nvacaciones pagadas, Kuwa
+3ADA40|Y se fue con una maleta grande\na algún sitio, bicho
+3ADA84|«Cierro la tienda un tiempo\n Vosotros dos... cuidaos»
+3ADABC|¿Qué significa\neso?
+3ADAD8|¡Rey Kuwa!
+3ADAF0|Se ha ido,\nKuwa...
+3ADB14|El encargado Nishiyama...
+3ADB2C|¡Ah! ¡Ahora que lo dices,\n¿y el encargado Nishiyama?!
+3ADB54|Parece que fue\nun golpe muy duro...
+3ADB80|Sí, perder contra Doctor Black\ny no recuperar el trofeo
+3ADBC4|Oye, *n*k1\n¿Será por eso?
+3ADBEC|*s2.......*s0Sí
+3ADC08|¡Han suspendido el torneo!
+3ADC20|*y*s2....*s3 *s0¡¿Quéee?!
+3ADC40|\n           *c2Sakaeya»
+3ADC68|*c2 Pedimos disculpas por\n las molestias causadas
+3ADCAC|*c2 Lamentablemente,\n se ha suspendido
+3ADCDC|*c2«El torneo oficial Mushiking\n previsto para hoy...
+3ADD20|¿A ver?
+3ADD2C|¡E-esto!\n¡Mira este cartel!
+3ADD54|Qué alboroto,\n¿qué pasa?
+3ADD7C|Ah, Ryota
+3ADD94|....¡¿E-eh?!
+3ADDC0|¡Ahí está!\nA ver...
+3ADDDC|En fin, miremos el cartel\nPues el cartel está...
+3ADE1C|«Esta vez no»... ¿qué\nserá eso? Mmm...
+3ADE58|Bueno, adiós
+3ADE68|¡Eres la rival de este\n*yDensuke, que sí!
+3ADEA0|Porque tú eres...
+3ADEB8|Que no fallaste esta vez no\nsignifica que no practiques, que sí
+3ADF00|¿El cartel?
+3ADF0C|¿No será mejor mirar\nel cartel?
+3ADF3C|Bueno, más que hablar...
+3ADF58|Qué va,\nque sí
+3ADF74|Qué alboroto...\n¿qué pasa?
+3ADFA0|¡Anda, si es mi querida\nrival, que sí!
+3ADFD8|¡Eh!
+3ADFE0|¡D-Densuke!
+3ADFF4|¡Si desde aquí iba\na empezar, que sí!
+3AE024|*y¡Pero bueno, pero bueno!\nLa leyenda de Densuke...
+3AE054|¡Ay! ¡Con lo que había\npracticado!
+3AE084|¿Qué habrá pasado...?
+3AE09C|Hoy hay muchísima\ngente...
+3AE0CC|Murmullos
+3AE0E0|¡Pero qué\npasa!
+3AE100|Con lo que me hacía ilusión...
+3AE124|¡Es imposible!
+3AE138|Mi... ¿figura\ncreciendo...?
+3AE174|*s2.......*s0Eso parece
+3AE194|¡E-esperad!\n¡Mirad este cartel!
+3AE1E8|¡Ahí está!\nA ver...
+3AE204|Hay que mirar el cartel\n...A ver, el cartel está...
+3AE248|«Esta vez no»... ¿qué\nserá eso? Mmm...
+3AE284|Qué alboroto...\n¿qué pasará?
+3AE2B4|¿Qué pasará?
+3AE2C8|Hoy hay muchísima\ngente...
+3AE37C|(¿Por qué Yuko provoca\n tan bien?)
+3AE3C0|¡N-no hace falta que lo digas!
+3AE3DC|¡Ven con\ntodo!
+3AE400|Sí\nPrimero tienes que vencerme
+3AE420|Sí que... estaba
+3AE438|    *y ¡Bum!
+3AE454|Si voy a escondidas,\nquizá no se note...
+3AE478|¡Qué malo!
+3AE488|¡Primero tienes que ganarme!
+3AE4A4|¡Qué dices! ¡El torneo también no!\nPara ir hay que dar el máximo...
+3AE4EC|El torneo oficial\nes distinto, ¿no?
+3AE508|Eh... *y¡¿Qué?!
+3AE51C|¡*n*k2, hasta que me ganes\nno hay duelos Mushi aquí!
+3AE554|¿Qué?
+3AE55C|¡Decidido!
+3AE568|(Uf...\n Ya ni me apetece replicar)
+3AE5B0|(Y encima nadie ha dicho\n que sea fuerte)
+3AE5E8|(¡No es Masters!\n ¡Es *c1Dr. NEBU Masters*c0!)
+3AE62C|Hay algo que no me cuadra\n¿Masters y tan flojo?
+3AE674|Pero... he ganado... pero\nalgo... algo no me cuadra
+3AE6B0|¡Bien! ¡He ganado!
+3AE6C4|¡Vaya, he perdido!
+3AE6DC|¡No lo permitiré!
+3AE6F8|¡Bien, entonces decidido!\nDe ahora en adelante, avisadme
+3AE734|¡N-no es eso!\n¡Aunque...!
+3AE758|Ah, no...
+3AE76C|¿Vosotros dos sois\nalgo así?
+3AE798|Vaya, ¿molesto\nsi estoy yo?
+3AE7C8|¡¿Q-qué dices?!\n¡¿Por qué de repente?!
+3AE7EC|¡¿E-eh?!
+3AE7FC|Por eso, desde ahora\nvoy a estar yo también
+3AE838|Vosotros dos siempre\nestáis juntos, ¿no?
+3AE868|¿Qué?
+3AE874|Bueno...\n¡Ya lo he decidido!
+3AE894|(Ja, ja, salvo en duelos Mushi,\n gana Yuko por goleada)
+3AE8D4|Ja, ja, sí, sí\n*n*k2
+3AE8EC|¡Porque es *c1Dr. NEBU Masters*c0!
+3AE918|N-no Masters, sino...
+3AE93C|Como era de esperar...
+3AE94C|Y eso que empezó\nhace poco
+3AE96C|¿Verdad? *n*k1\nes fuerte
+3AE988|Uf... Pero a este paso\nllegará lejos en el torneo
+3AE9CC|¡Ay!\nYuko, de verdad...
+3AE9EC|Ji, ji\nPerdona, perdona
+3AEA04|¡qué-es-un-Dr.-Nebu-Masters!
+3AEA14|Uau...\nComo era de esperar, Masters
+3AEA34|¡Bien! ¡He ganado!
+3AEA4C|¡Bien!\n¡No pienso perder!
+3AEA68|¡Pues allá voy!
+3AEA80|Ji, ji\nEs verdad
+3AEA98|(Vaya, Yuko ya ha\n tomado el control)
+3AEAC8|*y¡Que es *c1Dr. NEBU Masters*c0!
+3AEAF4|P-por eso...
+3AEB08|¡Con Masters*k2!
+3AEB1C|Como agradecimiento por traeros,\nquiero un duelo Mushi, solo uno
+3AEB60|Pues bien, directa al grano...
+3AEB80|Vaya, vaya\nQué interesados sois
+3AEBBC|¡U-uau!\n¡Ryota!
+3AEBD4|Aún no está decidido el día del\nnuevo torneo, pero será pronto
+3AEC2C|*y¡¡!!
+3AEC34|¡Del torneo oficial!
+3AEC44|En realidad, esto es un\nrincón de luchadores Mushi
+3AEC78|Ji, ji\nY no es solo eso
+3AEC94|¡Ah! ¡Hay Mushiking!\n¡Y bastantes!
+3AECD0|Ryota\nMira allí
+3AECEC|¿Un evento que da ánimo?
+3AED04|¡Además, aquí hay eventos\nque dan ánimo!
+3AED4C|Es mejor estar animado como\nahora, *n*k2
+3AED78|Ji, ji\n¡Eso, eso!
+3AED94|¡Q-qué manera de decirlo!
+3AEDAC|Ya no podía mirar más
+3AEDC8|«Ay, el torneo...»\n...y cosas así
+3AEDE4|«Que se vaya el encargado Nishiyama»\n...y cosas así
+3AEE14|Todos los días en clase\nsin ganas de nada...
+3AEE50|*n*k2...\nSin torneo oficial
+3AEE78|Pues claro
+3AEE90|Por cierto...\n¿Por qué nos traes aquí?
+3AEEC0|(¡Yuko sí que\n sigue igual!)
+3AEEF4|Ja, ja, ja, sigues sin entender\nlas bromas
+3AEF28|¡Q-qué...! ¡No hace falta\nque lo digas así!
+3AEF5C|*y¡Los dos solos!
+3AEF70|Antes veníamos\nmucho, ¿verdad?
+3AEF88|Por eso\nyo también hacía tiempo
+3AEFA8|Pero aquí se reúnen niños\nmás pequeños que nosotros
+3AEFE4|¡Es una sala de juegos!
+3AEFF8|Dentro del supermercado\nSuper Haneda...
+3AF034|Esto es *c2Haneda Land*c0
+3AF050|Ah, *n*k1\nquizá sí
+3AF074|Yo es la primera vez
+3AF088|B-bueno...
+3AF09C|¿Sabéis\ndónde estamos?
+3AF0B8|¡Qué lentos!
+3AF0CC|¡¿Para qué nos traes\nde repente a un sitio así?!
+3AF10C|......
+3AF12C|Bueno...\nOye, ahora estáis libres, ¿no?
+3AF15C|Sí\nPor eso he venido
+3AF178|...Entonces\n¿Nos quieres para algo?
+3AF1A4|(¿M-me estará\n escuchando...?)
+3AF1D4|Ya es la comidilla\nde todo el colegio
+3AF200|N-no, no es que\nsea fuerte...
+3AF220|Eres fortísimo y el Dr. Nebu\nte reconoció, ¿no?
+3AF254|Claro que lo sé
+3AF26C|Un luchador Mushi reconocido\npor el Dr. Nebu
+3AF2A0|Es *c1Dr. NEBU Masters*c0
+3AF2C8|Este es *n*k1\nYuko ya lo conocía, parece
+3AF300|Ja, ja, ja...\nBueno, bueno
+3AF318|¡Q-qué!
+3AF324|Ja, ja, ja
+3AF330|Ji, ji
+3AF338|¡N-no, es que...!\nNo Masters, sino...
+3AF36C|Je, je, je, eso es\n...Así que, ¡encantada!
+3AF3A4|Ella es Yuko\nFuimos compañeros de clase
+3AF3D4|Ah\nOs presento
+3AF3EC|Eh\nCuánto tiempo, Ryota
+3AF40C|Cuánto tiempo
+3AF41C|Ja, ja, ja, Yuko\nes una bromista
+3AF454|...Pff
+3AF464|¡Q-qué dices!
+3AF474|¡Masters*k2!
+3AF484|¡Un nombre tan largo...\nno lo voy a decir siempre!
+3AF4C0|*y¡Largo!
+3AF4CC|Es «*c1Dr. NEBU Masters*c0»\nen realidad
+3AF4FC|N-no, no Masters,\nsino...
+3AF524|*y¡Uf! ¡Qué pasa!\n¡Dices mucho «pues»!
+3AF554|*s2....*s0Esto...
+3AF56C|*s2....*s0Pues...
+3AF584|¿Eres el famoso...\nMasters*k2?
+3AF5AC|*s2....*s0Pues...\n*s2....*s0¿Tú quién eres?
+3AF5DC|Esto...
+3AF5E4|Paso, paso, paso, paso
+3AF604|(*s2....*s0¿Quién será?\n *s2...*s0Bueno, da igual)
+3AF640|(Gracias, Hitomi)
+3AF65C|(Bueno, vale)
+3AF66C|(P-perdón...)
+3AF688|(Uf...\n Qué remedio)
+3AF6B0|(N-no, no\n De verdad, estoy bien)
+3AF6DC|(Hitomi\n Ven tú también)
+3AF700|(...¿Eh?)
+3AF710|(¡Vaya, es verdad!)
+3AF728|(Sí, mira, allí)
+3AF74C|Quién iba a pensar que el encargado\nNishiyama desaparecería...
+3AF780|...pensaba yo\nque...
+3AF7A4|¡Quizá pueda ganar!
+3AF7B8|*s2El torneo oficial...\n*s0Con lo que me hacía ilusión
+3AF7E8|*s2........\n*s0No tienes ganas
+3AF810|Uf...
+3AF81C|Vaya, *n\nqué desanimado estás
+3AF850|*s2...*s0Uf
+3AF864|*s2...*s0Me voy
+3AF880|¡L-lo sé!
+3AF898|J-ja, ja...\nYuko
+3AF8B8|Si voy a escondidas,\n¿no se notará...?
+3AF8DC|¡N-no es eso!
+3AF8F8|*y¡¿Quéee?!
+3AF904|(Uf...\n Ya ni ganas de replicar)
+3AF938|(Y eso nada tiene que\n ver con la fuerza)
+3AF974|(¡No es Masters!\n ¡Es *c1Dr. NEBU Masters*c0!)
+3AF9B8|¡Vaya, he perdido!
+3AF9D0|¿Qué clase\nde relación?
+3AF9F8|¡Es *c1Dr. NEBU\nMasters*c0!
+3AFA24|¡Ay!
+3AFA2C|Y-Yuko\nNo ese «Masters», sino...
+3AFA60|¡Bien! ¡He ganado!
+3AFA78|¡N-no perderé!
+3AFA90|*y¡Que es *c1Dr.\nNEBU Masters*c0!
+3AFAD0|¡U-uau!\n¡Ryota!
+3AFB00|¡Q-qué manera de decirlo!
+3AFB20|Es mi primera vez aquí
+3AFB38|(¿M-me estará\n escuchando...?)
+3AFB6C|Ja, ja, ja, no es que\nsea fuerte...
+3AFB9C|¡Q-qué!
+3AFBAC|N-no... ¡no\nes eso!
+3AFBD4|¡P-pero si me lo dices así!
+3AFBEC|Se llama «*c1Dr. NEBU Masters*c0»\nen realidad
+3AFC20|N-no, es que...\nNo Masters, sino...
+3AFC54|*s2....*s0Pues...\n*s2....*s0¿Tú quién eres?
+3AFC8C|(*s2....*s0¿Quién será?\n *s2...*s0Bueno, da igual)
+3AFCC8|...pensaba yo\nque...
+3AFCF0|¡Quizá pueda ganar!
+3AFD08|*s2El torneo oficial...\n*s0Con lo que me hacía ilusión
+3AFD38|*s2...*s0Pues\nme voy al colegio...
+3AFDCC|...U-ugh
+3AFDDC|(Huele a *c1tomate*c0)
+3AFDF8|(Mmm, sí\n Hoy el Dr. Nebu...)
+3AFE30|Pues\nhasta luego
+3AFE4C|¡Vaya! Ya es la hora de la reunión\nSi averiguáis algo, decídmelo
+3AFE8C|«Doctor, ya casi es hora\n de la reunión de Mushiking»
+3AFEC0|...S-sí\nConfío en vosotros
+3AFEE0|Pues, Dr. Nebu\nvamos a buscarlo
+3AFF10|¡Bien!\nVamos a *c2Haneda Land*c0
+3AFF3C|¡Entonces quizá esté\nen *c2Haneda Land*c0!
+3AFF70|Por lo pronto, preguntemos a\ngente que conozca a Doctor Black
+3AFFB4|Entendido, pero\n¿cómo lo buscamos?
+3AFFF4|Estoy muy ocupado con la\ninvestigación y no puedo salir
+3B0034|En condiciones normales\nlo buscaría yo
+3B006C|Pero no tengo\nni idea de dónde está
+3B0094|Parece que Doctor Black vive\ncerca de este laboratorio...
+3B00D8|El favor es que busquéis\n*c2la mansión de Doctor Black*c0
+3B0120|¡Sí, exacto!\n¡Correcto, Yuko!
+3B0150|¡Ya entiendo! ¿Quiere que\nencontremos la casa de Doctor Black?
+3B0198|Y el favor que\nquiero pediros es...
+3B01C8|Pero no sé dónde\nestá Doctor Black...
+3B0204|Quiero hablar con él directamente\npara que pare todo esto
+3B0248|Así que Doctor Black me ataca\ny llevo días sufriendo...
+3B0294|Ah, sí\nPor eso os he llamado
+3B02C4|¿Qué «favor» es ese\nque nos quiere pedir?
+3B0300|Por cierto, Dr. Nebu
+3B0314|(No tiene ningún\n poder de persuasión...)
+3B0344|Pero vosotros comed de todo,\nsin hacer ascos
+3B0384|Ja, ja...\nQué vergüenza, pero es así
+3B03AC|¿No lo sabes, *n*k1?\nEl Dr. Nebu odia el *c1tomate*c0
+3B03F0|¿Por qué Doctor Black\nlanzará *c1tomates*c0?
+3B0430|(Quizá huele a *c1tomate*c0...)
+3B0454|(Ahora que lo pienso\n hoy el Dr. Nebu está raro)
+3B0484|A-ay... ¡arcadas!
+3B0494|El olor a *c1tomate*c0 se me ha\npegado al cuerpo y no se va
+3B04D0|Por eso ayer estuve\ncubierto de *c1tomate*c0
+3B04FC|¡Lanzó una cantidad de *c1tomates*c0\nal laboratorio, de locos!
+3B054C|Y ayer fue espectacular\nDoctor Black...
+3B0584|Viene todas las noches,\ny estoy un poco cansado...
+3B05C4|Y yo cada día\nlo echo...
+3B0604|Este aviso de robo...\nllega todos los días...
+3B0640|N-no es eso
+3B0654|¿Qué y cuánto va a robar?\n¡Doctor Black es un codicioso!
+3B0694|¡Uau!\n¡Cuántos!
+3B06B0|    ¡Cataplum, plum, plum!
+3B06CC|Y los avisos de robo\nno son lo único
+3B06F8|Sí... Doctor Black va tras\nun archivo importante
+3B0734|¿Esto es...?\n¿De Doctor Black?
+3B0778| *y¡Ua, ja, ja, ja!
+3B0790| ¡Me llevaré el archivo con datos\n para crear nuevos Mushiking!
+3B07DC|«Esta noche a las 7...
+3B07F8|¿Qué?\n¡¿Qué pone?!
+3B0824|A ver...\nEsta noche a las 7*s2......
+3B0854|*y¡Aviso de robo!
+3B0868|A-vi...so de... ro...bo*s3...*s0!
+3B0890|¡Ah, esto es...!
+3B08A4|Primero, mirad esto*s2...*s0\nahora*s2...*s0
+3B08D8|En realidad os he pedido venir\npara pediros un favor...
+3B0920|S-sí*s2...
+3B0938|Quizá esté un *s1po*s0co\ncansado, ¿no?
+3B0964|No... bueno...\nEsto...
+3B0984|*s1J-ja, ja*s2...*s0\n¿Eso parece?
+3B09B0|Dr. Nebu, usted también\n...sigue igual
+3B09D4|*s2...*s0Me alegra verte\n*s2...*s0tan bien
+3B0A04|*s2...*s0H-hola\n*s2...*s0chicos
+3B0A30|¡Dr.\nNebu!
+3B0A4C|¡Estás pensando\ncosas raras!
+3B0A6C|L-los dos...
+3B0A84|(«¡Hagamos Mushiking juntos!»\n ¡Quizá nos diga eso!)
+3B0ACC|(¿Será revisar\n cartas nuevas...?)
+3B0AF8|¿Qué favor querrá\nel Dr. Nebu?
+3B0B20|Pero el favor que quiere\npedirnos aún no lo sabemos
+3B0B70|Dice que tiene un favor\nque pedirnos...
+3B0BAC|Sí, vamos al *c2laboratorio Mushiking*c0\nEl Dr. Nebu nos ha pedido...
+3B0BF4|¡Ryota! ¡Yuko!\n¿Adónde vais hoy?
+3B0C30|¡Sí!
+3B0C38|¡Pues vamos a verlo!\n*c2Haneda Land*c0
+3B0C68|¿Por qué nos lanzará\nDoctor Black *c1tomates*c0?
+3B0CA8|¡Qué delirio\nmás conveniente!
+3B0CCC|El favor del Dr. Nebu...\n¿Qué será?
+3B0CFC|Ryota, Yuko\n¿Adónde vais hoy?
+3B0DA0|(¡Qu*s2 *s0é remedio!)
+3B0DD0|E-esto... ¿Será que...\n¿yo?
+3B0DF8|Ahora estoy libre, si me ganas\nen un duelo te lo diré, ¿eh?
+3B0E3C|¡Por la inspectora Yuko!
+3B0E5C|¡Hoy me dirás dónde está\n*c2la mansión de Doctor Black*c0!
+3B0EA4|¡Au*s2 *s0xilio!
+3B0EC4|*y¡Estruja!
+3B0ED4|¡¿Q-qué\n*yhas dicho?!
+3B0EF4|Por donde se mire, parece más\nchico que un chico, ¿eh?
+3B0F28|¡Ay! *s3 *s0¡Otra vez! *s3 *s0¡Orejas! *s3 *s0\n¡No tires!
+3B0F6C|¡Qué grosero! ¡Aunque no\nlo parezca, soy una dama!
+3B0FA8|No puedo, ¿eh? Es una\npromesa de hombre a hombre
+3B0FF0|¡Entonces,\nal menos una pista!
+3B1010|¡Q-qué...!
+3B1020|Hoy ya me voy, ¿eh?\nOtro día, ¿eh?
+3B1050|Si es así*s2...*s0\n¡duelo conmigo!
+3B107C|Venga, qué flojo eres
+3B1094|¡Ponte serio,\n*n*k1!
+3B10AC|¿Eh?\nHe ganado yo, ¿eh?
+3B10C8|¡Uau!\n¡He perdido...!
+3B10E8|Si no lo encuentras,\nsin rencores, ¿eh?
+3B1114|Pues yo\nme voy, ¿eh?
+3B1134|(¡P-por fin\n me suelta la mano!)
+3B115C|Es tan sospechosa que se\nverá a simple vista, ¿eh?
+3B1190|La casa con una antena enorme es\n*c2la mansión de Doctor Black*c0, ¿eh?
+3B11D8|Dad una vuelta\nalrededor, ¿eh?
+3B1200|¿El *c2laboratorio Mushiking*c0?
+3B1220|¿Conoces el laboratorio de Nebu?
+3B1244|(¡Ay, ay, ay!)
+3B1254|(Yuko no es\n ningún chic...)
+3B1288|(¿Hombre a hombre...?)
+3B12A8|¿¡Vas a romper una promesa\nde hombre a hombre!?
+3B12D4|¡Lo prometiste!
+3B12EC|¡Ay, ay, ay! ¡Yuko!\n¡Orejas! ¡Ay! ¡Duele!
+3B1330|¡Estruja!
+3B133C|¡¿Q-qué\nhas dicho?!
+3B135C|Pero*s2...*s0\nno os guiaré
+3B1384|Vaya\nQué remedio, ¿eh?
+3B139C|¡Bien, resígnate!\n¡¿Dónde está *c2la mansión de Black*c0?!
+3B13E0|Je, je\nHe perdido
+3B13F8|¡Bien!\n¡Ha ganado *n*k1!
+3B1414|Je, je\nMe da igual quién sea, ¿eh?
+3B143C|¡*n*k1\nserá tu rival!
+3B1458|(¡Lo sabía!)
+3B146C|¡Pues, *n*k1!\n¡El resto es cosa tuya!
+3B1498|(Uuuh, cómo dolía)
+3B14B4|Zas
+3B14BC|¡Machácalo\nsin piedad!
+3B14EC|¡Ryota\nGenial!
+3B1504|Justo\nahora estaba libre, ¿eh?
+3B1528|Je, je, vale
+3B1538|¡Ay!\n¡Ay, ay, ay, ay!
+3B154C|¡Duelo Mushiking!\n¡Si ganamos... nos lo dirás!
+3B158C|¡Pues duelo!
+3B15A0|Ay, ay, ay\nEntonces...
+3B15BC|Yo no soy lento como el de gafas,\nasí que no me pillas
+3B15FC|(¡De verdad!\n ¡Yuko! ¡Duele!)
+3B1624|Eh, tú, si no hablas\nte pasará esto
+3B165C|¡A-ay, ay!\n¡No tires de mi oreja, Yuko!
+3B1694|(...¡Ay! ¡Ay, ay, ay!)
+3B16B4|Estruja
+3B16BC|(Será mejor que\n respondas en serio*s2... *s0¡¿Eh?!)
+3B16F0|(Si la haces enfadar\n da muchísimo miedo...)
+3B1730|¡Según el caso,\nno te lo perdonaré!
+3B1754|*y¡Q-qué... tú! *s3\n*s0¡¿Te burlas de mí?!
+3B178C|Quizá no lo sepas, ¿eh?
+3B17AC|¿Quién sabe?\nQuizá lo sepa...
+3B17D8|¡¿T-tú\nlo sabes?!

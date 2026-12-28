@@ -1,0 +1,165 @@
+3E922C|¿Q-qué...?\n¿Qué has dicho ahora?
+3E9248|Eh... ¿Qué pasa,\nRyota?
+3E926C|*y¡Hi*s3 *s0¡Hitomi!
+3E928C|¡Por eso hay que\npracticar muchísimo!
+3E92B8|Pero pienso participar en el próximo\ntorneo del *c2parque marino*c0
+3E9308|S-sí\nLo sé
+3E9320|Esta vez gané de casualidad, pero\nhay muchos jugadores más fuertes
+3E9364|¡Yo seguiré\njugando a Mushiking!
+3E9394|(Hitomi está contenta...\n Pues vale, ¿no?)
+3E93CC|(M-mmm...\n No me convence, pero...)
+3E9400|Ji, ji, qué bien,\nHitomi
+3E941C|¡Uau...\n¡L-lo logré!*s3 *s0¡Lo logré!
+3E9448|¡Es un luchador Mushi tan\nfuerte que ganó el torneo pasado!
+3E9484|*n*k1 es...
+3E949C|¡Uau, Hitomi!\n¡Qué bien!
+3E94BC|...Ah\n¿H-he ganado?
+3E94DC|¡Vaya!\n¡Me rindo!
+3E94F4|(¡Pierde bien\n como te dije!)
+3E951C|(*n*k2\n La próxima vez que vengas...)
+3E954C|Hitomi, otra vez\nnos enseñará Mushiking
+3E9580|(¡Q-qué!)
+3E9594|(¡Con lo animada\n que está Hitomi!)
+3E95C8|Mmm, Mushiking...\nEs difícil
+3E95F8|(¡¿Olvidaste que te pedí\n que perdieras?!)
+3E9630|¡Ay, ay, ay... Yuko!\nMe duele
+3E965C|*y¡Zas!
+3E9668|¡Bien!\nHe ganado...
+3E9680|(¿Cuándo jugará Ryota\n a Mushiking?)
+3E96B8|Hitomi, si quieres\n¡usa mi mazo!
+3E96EC|(Bien, probemos)
+3E9708|(Perder a propósito...)
+3E9728|(Que sea la *c2clase de Mushiking\n de *n*c0, ¿vale?)
+3E976C|(Si Hitomi gana aquí\n quizá le guste Mushiking)
+3E97A8|(Sí)
+3E97B4|(¡¿Eh?!\n ¿H-he de perder?)
+3E97D8|(Esta vez... pierde)
+3E97FC|(Mm... ¿qué?)
+3E9810|(Oye, *n*k2)
+3E9820|S-sí\nEntonces vamos
+3E983C|¡S-sí! ¡Pues, maestro!\n¡Por favor!
+3E9880|Aquí quizá deba enseñarme\nel maestro
+3E98AC|Mmm, aquí\nsolo vale la práctica, ¿no?
+3E98D8|Todavía...\nSolo un poco
+3E98F8|¿Pero?
+3E9900|¡S-sí!\n...Pero
+3E9918|...¿Qué tal, Hitomi?\n¿Has entendido?
+3E9940|P-pues...
+3E9954|(Otra vez a repetir...)
+3E9978|(Qué remedio)
+3E998C|(¡R-Ryota también!)
+3E99A8|Hay que enseñarle bien,\nmaestro *n
+3E99D4|Ja, ja, ja, esto\nes importante
+3E99FC|¡Ay!
+3E9A08|Creo que es distinto\nde Mushiking
+3E9A2C|¡Sí, maestro! Lo que nosotros\nsabemos de Mushiking...
+3E9A5C|¿Qué tal?\n¿Lo has entendido?
+3E9A78|Mushiking es...
+3E9A98|¡S-sí!\n¡Maestro *n!
+3E9AB0|Pues ahora te enseñaré\ncómo se juega a Mushiking
+3E9AE4|(T-todavía me duele la cabeza...)
+3E9B08|S-sí, maestro *n
+3E9B20|Pues... llámame\n*n
+3E9B44|S-sí
+3E9B50|(¡Qué «maestro»!\n ¡No te lo creas tanto!)
+3E9B84|¡Le encantan\nlas bromas!
+3E9BA0|Uf, *n*k2,\nde verdad
+3E9BB8|¡Ay!
+3E9BC4|*y¡Zas!
+3E9BDC|(Qué problema...)
+3E9BF8|S-sí\nmaestro *n
+3E9C0C|Llámame\n*n a secas
+3E9C28|Qué vergüenza\nque me llames maestro
+3E9C48|E-esto... maestro\n¡Por favor!
+3E9C7C|Uuuh\nAy, ay, ay...
+3E9C94|(*n*k1\n ¿Estará bien?)
+3E9CB0|(Qué ruido tan fuerte...)
+3E9CD4|(¡Venga ya! ¡No seas tacaño\n y enséñale, ¿vale?!)
+3E9D10|Qué bien,\nHitomi
+3E9D28|¡*n*k2 tiene\nganas de enseñar!
+3E9D4C|¡Ay!
+3E9D58|*y¡Zas!
+3E9D64|Reverencia
+3E9D6C|Maestro\n¡Por favor!
+3E9D90|¿Eh... ah...\n¿Y-Yuko?
+3E9DBC|¡Pues\nel resto os lo dejo!
+3E9DDC|¡Qué bien!
+3E9DEC|Enseña Mushiking\na Hitomi
+3E9E14|Sí, hazte maestro\ny enséñale paso a paso...
+3E9E40|¿A mí?
+3E9E4C|Te toca a ti,\n*c1Dr. NEBU Masters*c0
+3E9E7C|Pero Hitomi nunca ha jugado\na Mushiking... Por eso
+3E9EB8|Sí, yo también\nte lo pido
+3E9EDC|¿De verdad?\n¡Entonces juguemos juntas!
+3E9F08|Hitomi quiere\njugar a Mushiking
+3E9F28|¿Qué?
+3E9F38|Verás\nQuiero pedirte un favor
+3E9F50|Yuko\n¿Me llamabas?
+3E9F68|¡*n*k2!
+3E9F70|¡Entonces yo te presento\nal maestro de Mushiking!
+3E9FB0|Ya... Pero tener interés\nen algo es bueno
+3E9FEC|Pensé que los bichos\neran monos...
+3EA024|Qu-qué cruel, Yuko\n...No soy así...
+3EA060|Para ser Hitomi, que nunca lo dice\n¿no es raro?
+3EA098|Tímida y vergonzosa\ny que quiera hacer algo...
+3EA0D8|...Pues, esto
+3EA0F0|Quiero jugar un poco con esto
+3EA118|*s1........*s0\nQuiero probarlo
+3EA140|Oye, ¿qué te pasa, Hitomi?
+3EA158|(Mira fijamente\n la pantalla, pero...)
+3EA184|(¿Q-qué le pasará?)
+3EA1A0|*s1...........
+3EA1BC|Mmm...
+3EA1CC|Esto se llama Mushiking...\nEs un juego con cartas de bichos
+3EA20C|¿Mm? Ah, Hitomi\nno conoce Mushiking
+3EA23C|¿Mushi*s2...*s0king?
+3EA258|(Bueno... se han animado\n los dos, así que bien)
+3EA28C|¡Con Mushiking siempre\nse emocionan enseguida!
+3EA2D0|...decía, pero\ntambién había en el *c2parque marino*c0
+3EA310|Quizá veas Mushiking\nen sitios inesperados
+3EA344|Quizá incluso\n*n*k1 también
+3EA35C|Hoy Mushiking es popular\nen todo Japón gracias a todos
+3EA3A0|Por cierto, el Dr. Nebu\ndijo algo así...
+3EA3CC|S-sí... ¡Que haya Mushiking\nen un sitio como este!
+3EA404|¡R-Ryota!
+3EA418|¡¿E-eso es... Mushiking?!
+3EA438|*s1...*s3 *s0¡
+3EA44C|Mmm, hay de todo
+3EA46C|¡Divirtámonos\ntodos juntos!
+3EA494|¡Parque temático de «mar y juegos»!\n¡Allí hay una sala de juegos!
+3EA4DC|¡Sí!\nEl *c2parque marino*c0 es...
+3EA500|Allí era...
+3EA51C|Oye, ¿vamos todos\nallí?
+3EA544|*s1...*s3 *s0¿Eh?
+3EA55C|(Aun así...\n ¿qué hacer?)
+3EA588|(Bueno, esto no se cura\n fácil en una sola vez)
+3EA5C8|(*s1...Pues\n ...eso... es...)
+3EA5F4|¿Por qué no hablas\nnormal con todos?
+3EA624|Ya podrías despegarte\nde mi espalda...
+3EA660|Mmm, qué bien\nentonces... Pero...
+3EA690|(Me encantan\n los pingüinos)
+3EA6B4|(Sí... El pingüino de antes\n era monísimo)
+3EA6E4|*s1...Y *s0¿qué tal, Hitomi?\n¿Te lo has pasado bien?
+3EA720|*y¡Ryota,\nhablas demasiado!
+3EA748|Plof
+3EA750|Ugh
+3EA758|Zas
+3EA760|Tienes\ncosas de Yuko, qué ambiciosa
+3EA794|Pero si lo hacen\npor la comida...
+3EA7C8|¡Es verdad! ¡Los delfines\nson listísimos!
+3EA7FC|¡Uau, el espectáculo\nde delfines de antes!
+3EA82C|     *s1*c2- Unas horas después -
+3EA850|Pues vamos a\nver cosas por ahí
+3EA87C|¿Verdad? ¡Qué divertido!
+3EA898|Su lema:\n«Mundo de mar y juegos»
+3EA8C8|Así que este es el\n*c2parque marino*c0 recién estrenado
+3EA8F8|¡Uau!
+3EA900|¡Ya hemos llegado!
+3EA914|¡Hoy\ncolaborad conmigo, por favor!
+3EA948|Por eso de verdad\nlo siento mucho...
+3EA978|Pensé que a ver si\nse le quitaba esa manía
+3EA9C0|Esta es Hitomi\nTímida a más no poder
+3EA9FC|Uf\nQué remedio
+3EAA18|(Se ha pegado\n totalmente)
+3EAA3C|(Vaya\n Detrás de Yuko)
+3EAA60|U-uf

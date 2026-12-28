@@ -1,0 +1,466 @@
+3A8D14|¡Eh, tú, Kuwa!\n¡Déjame presentarme, que sí!
+3A8D48|Pues... este niño...
+3A8D64|¡Dicen que me estaban\nbuscando a mí!
+3A8DA0|*y¡Eh, eh, eh!
+3A8DB4|¡Pero no hay error, Kuwa!\n¡Él es el *c1GP*c0, Kuwa!
+3A8DEC|¡Perdón por\nhaceros esperar, Kuwa!
+3A8E0C|¡Qué lento, bicho!\n¿Dónde estabas, bicho?
+3A8E2C|¡R-Rey Kuwa!
+3A8E44|Ju, ju, ju, justo hoy\nno es así, Kuwa
+3A8E7C|Pero siempre falla\nen lo más importante, bicho
+3A8EB8|Rey Kuwa parece, a primera\nvista, muy listo, bicho
+3A8EE8|Por cierto, vosotros dos,\ncuidado con Rey Kuwa, bicho
+3A8F18|Estaba limpiando los baños, bicho\n¡Qué cansancio, bicho!
+3A8F4C|¡R*s3 *s0Rey Mushi!\n¡¿Cuándo has llegado?!
+3A8F6C|*y¡Uah!
+3A8F78|...Qué lento, bicho
+3A8F8C|...Siempre esperando
+3A8FA4|...Últimamente
+3A8FF0|*s3.......
+3A901C|¡Pues vamos ya\na buscar al *c1GP*c0, Kuwa!
+3A9054|N-no es para\ntanto...
+3A9074|¡Ya veo!\n¡Rey Kuwa, qué listo!
+3A90A0|¡Es *c1Gran Jugador (GP)*c0,\nKuwa!
+3A90D8|Y haber ganado un torneo\noficial significa...
+3A9108|Tener el trofeo significa haber\nganado un torneo oficial, Kuwa
+3A914C|¡Pues escuchad atentos cómo\nse hace, Kuwa!
+3A918C|¿Cómo lo vamos\na encontrar?
+3A91AC|¡Este Rey Kuwa tiene mejor\ncabeza que Rey Mushi, Kuwa!
+3A91E4|¡Tranquilos los dos,\nKuwa!
+3A920C|(E-estoy preocupado...)
+3A9228|(...Con lo de Rey Mushi...)
+3A9248|¡Aquí aparece el fiable\nRey Kuwa, Kuwa!
+3A9284|¡*n,\nRyota!
+3A929C|¡Tachán!
+3A92AC|Mmm...
+3A92BC|¿Quién tendrá\nel trofeo?
+3A92EC|¡Ay!\n¡He perdido!
+3A9304|¡Bien!
+3A9310|¡Otra vez este giro!
+3A932C|(Uau, qué ánimo)
+3A9354|¡Ah!
+3A93E4|No luchar
+3A93F4|Ver pantalla
+3A9400|Preguntar
+3A940C|Luchar
+3A9418|Es GP
+3A9420|Ama el golf
+3A942C|Es rico
+3A9438|¡Ja, ja, ja!
+3A9448|Aunque, siendo rico, no\nsiempre estoy libre
+3A9484|No me agobio como\nun pobre
+3A94B0|Mmm, no me importa\nLos ricos tenemos corazón generoso
+3A94F0|Vas a retar otra vez\na este rico, ¿verdad?
+3A9530|Has aparecido,\n*c1Dr. NEBU Masters*c0
+3A9564|(Qué pedante)
+3A957C|(P-por cada cosa...)
+3A9594|¡Porque soy rico!
+3A95A8|Es que yo, ante todo,\nsoy alguien de espíritu tranquilo...
+3A95D8|Por eso aceptaré otra vez\nel reto de *n*k2
+3A9610|No soy pobre, o sea,\nno soy impaciente
+3A9650|¡Huy!\n...Tranquilo
+3A9678|(Creo que no tiene que ver)
+3A969C|(L-los ricos...)
+3A96B8|*y¡Ja, ja, ja!
+3A96C8|¡A mí, rico, esto me\nsale así de fácil!
+3A96F8|Je\nHasta el *c1Dr. NEBU Masters*c0...
+3A9724|¡H-he perdido!
+3A9738|¿Qué hago...?
+3A9754|N-no puede ser...
+3A9768|Nos lo habrá robado\nDoctor Black
+3A9794|Ah... Seguramente, como\ndice esa carta...
+3A97CC|¡E-esto es...!
+3A97DC| *y¡Ua, ja, ja, ja!»
+3A97F4| ¡Doctor Black se lo queda!
+3A9814| Yo, el maestro Mushi oscuro...
+3A9838|«El auténtico trofeo\n de *c2Sakaeya*c0
+3A986C|Papel...
+3A9878|¿Una carta...?
+3A9888|Al volver a casa...\nhe encontrado esto...
+3A98B8|¡¿P-por qué?!\n¡¿Si hace un momento lo prometió?!
+3A98EC|No puedo darte\nel trofeo...
+3A990C|.......\nP-perdón...
+3A9930|¡Yoshinobu!\n¿Qué te pasa?
+3A9954|Ah... ah...
+3A996C|    *c2- Unos diez minutos después -
+3A998C|El encargado Nishiyama\ntambién lo decía
+3A99AC|«Entre luchadores Mushi\n no hay gente mala»
+3A99DC|Presumía mucho de ser rico,\npero quizá no sea mala persona
+3A9A48|Perdón por llamarte pobre\ntantas veces...
+3A9A84|Espera un momento\nY además...
+3A9AA8|V-vale...\nLo traigo
+3A9ADC|Como prometiste,\nvas a darme el trofeo
+3A9B0C|Ugh...
+3A9B18|Bien...
+3A9B24|¡*n*k1, gracias!\n¡Así recuperamos el trofeo!
+3A9B88|¡Los *c1Dr. NEBU Masters*c0\nson fuertes!
+3A9BB8|¡Uau, lo sabía!
+3A9BCC|¿Y-yo he perdido?\n¿Yo, el *c1GP*c0 rico?
+3A9C10|¡Cuento contigo!\n*n*k1
+3A9C28|¡Pues empecemos el duelo!
+3A9C50|¡Ja, ja, ja! ¡Como era de esperar!\nEntonces, enseguida...
+3A9C84|Uuuugh...\n¡*n*k1!
+3A9CA0|¡Huy! Yo elijo al\n*c1Dr. NEBU Masters*c0
+3A9CE8|E-entonces...\nYo lo haré en su lugar
+3A9D10|¿Qué pasa?\n¿Te has acobardado?
+3A9D30|Ganar a un *c1GP*c0...
+3A9D50|¡También es un deseo\ndel encargado Nishiyama!
+3A9D80|¡*n*k1!\n¡Cuento contigo!
+3A9D94|¿Qué dices?\n¿Luchas?
+3A9DB0|Y si pierdo, devolveré\nel trofeo sin rechistar
+3A9DE8|Si piensas ir al torneo oficial,\n¿por qué no me derrotas aquí?
+3A9E2C|Me dijeron que el *c1Dr. NEBU Masters*c0\nes el luchador más fuerte
+3A9E74|Ah
+3A9E7C|¡¿Y-yo?!
+3A9E8C|¿Eras *n*k2, el\n*c1Dr. NEBU Masters*c0?
+3A9EC0|Me han llegado rumores
+3A9ED8|¿Q-qué quieres decir?
+3A9EEC|Si es un disparate o no\nlo sabrás ahora mismo
+3A9F20|Je...
+3A9F2C|¡Qué disparate!
+3A9F44|*y¡Ja, ja, ja, ja!
+3A9F58|¡Es que si voy a ese torneo,\nseguro que gano!
+3A9F98|Uf\nNo te enteras de nada
+3A9FBC|¿Por qué?
+3A9FCC|Si no, el trofeo\nvolvería a mi mano
+3AA010|(R-Ryota...\n ¡Aguanta! ¡Aguanta!)
+3AA040|¡Ja, ja, ja, ja!
+3AA054|¡Ese día hay una fiesta\nentre ricos!
+3AA090|Lamentablemente no puedo\nir a ese torneo
+3AA0BC|¿C-cuál es la condición?
+3AA0D4|¡Pero!\nTengo una condición
+3AA0F8|¡¿D-de verdad?!
+3AA10C|Devolveré el trofeo*s3......\n*s0
+3AA150|E-eh, eh...\nTranquilízate
+3AA174|¡Tiene que ser ese trofeo,\nel que guarda el cariño de todos!
+3AA1C0|¡Pero!
+3AA1CC|¡No es enorme!\n¡No es tan caro!
+3AA208|¡Antes todos aspiraban a\nganar ese trofeo!
+3AA250|R-Ryota...
+3AA268|¡No! ¡No es eso!\n¡Tiene que ser ese trofeo!
+3AA2A4|...Ugh
+3AA2B0|¡Ja, ja, ja, ja!
+3AA2C4|¡Je! Qué dura es\nla pobreza
+3AA2F4|Entonces, ¿te doy dinero,\nyo que soy rico?
+3AA334|O sea, que por pobre\nno puedes comprar otro trofeo
+3AA370|¡Ah, claro!
+3AA380|Si necesitas un trofeo para el\nsiguiente torneo, ¡cómpralo!
+3AA3C8|Es que aquí hace tiempo que no\nhacían torneos oficiales, ¿no?
+3AA404|J-ja, ja, ja
+3AA414|Es que lo acordado era devolver\nel trofeo en el siguiente torneo...
+3AA458|¡Q-qué!
+3AA46C|Ese motivo *s3 *s0no hace falta
+3AA48C|¿Devolver?\n*s2.......
+3AA4A8|Si puedes, me gustaría\nque lo devolvieras...
+3AA4D0|Lo necesito para el torneo oficial\nque *c2Sakaeya*c0 abre tras mucho tiempo
+3AA518|En realidad\nese trofeo...
+3AA538|*y¡¿Cómo?!
+3AA54C|¡Ah!
+3AA554|¡Todavía lo tengo en casa!
+3AA570|El trofeo de entonces...
+3AA590|¡Es del día que gané en\neste *c2Sakaeya*c0!
+3AA5C0|Sí...\nComo dices, si no recuerdo mal...
+3AA5EC|Vaya, ¿ha llegado\nel pobre número dos?
+3AA614|¡Ryota!
+3AA620|El torneo que ganaste...\n¿¡Era el torneo de *c2Sakaeya*c0!?
+3AA664|¡Como yo!
+3AA67C|Por eso en los torneos oficiales\nsiempre ganan los ricos
+3AA6C0|Para conseguir buenas cartas\nhay que jugar mucho
+3AA708|En Mushiking consigues\nbuenas cartas y combinas, ¿no?
+3AA750|Claro que sí
+3AA764|¿¡Q-qué relación hay entre\nser pobre y las *c1cartas GP*c0!?
+3AA7B0|¡Una carta que alguien pobre\ncomo tú no tendrá en la vida!
+3AA7F4|¡S-sí que lo es!
+3AA82C|¡Eso es!\nEsta carta es, claro...
+3AA850|¡Ja, ja, ja, ja!\nVaya, me has pillado
+3AA87C|¿Será eso...?
+3AA898|¡Es una carta\nque no había visto!
+3AA8B8|¿E-esa carta negra\nque tienes en la mano...?
+3AA8E0|¿Qué pasa?
+3AA900|Es verdad que mi casa\nno es tan rica, pero...
+3AA948|Desde siempre se dice\nque los pobres...
+3AA97C|Esas cosas...
+3AA990|Así es\nCuando uno se apresura a hacer algo
+3AA9B4|¡¿P-pobre?!
+3AA9C8|Esto pasa por ser pobre,\nqué apuro
+3AA9F8|¡P-perdón!
+3AAA10|¡Hemos chocado\ncon alguien!
+3AAA2C|¡Uah!
+3AAA34|*y¡Pum!
+3AAA40|(Hay que buscar en serio...)
+3AAA64|(Nunca había visto a Ryota\n tan asustador)
+3AAA90|Busquemos rápido\nal que sea
+3AAAAC|Si lo hubiéramos encontrado,\nno diría esto
+3AAAD0|A... no... esto...\n¡¿Y Ryota?!
+3AAB04|...Entonces\n¿has encontrado al *c1GP*c0?
+3AAB40|¡Acabo de ver un duelo genial!
+3AAB70|¡Ah!\n¡Ryota!
+3AAB84|Toc, toc
+3AAB94|¡Uau, increíble!\n¡Qué remontada!
+3AABC0|¡Vamos!
+3AABCC|¡Ha salido la habilidad especial!
+3AABE4|Oooh
+3AABEC|Ya, ya...
+3AABFC|A ver, a ver...
+3AAC14|Pues repartámonos\ny mirémoslos jugar a todos
+3AAC44|¡Hoy también hay mucha gente\njugando a Mushiking!
+3AAC84|Pues vamos a buscarlo\nahora mismo
+3AACAC|Si miramos jugar a la gente, será\nmás fácil hablar al ver que es *c1GP*c0
+3AACF8|¡Eso!\n*y¡Eso es!
+3AAD0C|...¡Ah!
+3AAD18|Sale «es *c1GP*c0»,\n¿verdad?
+3AAD44|Cuando un *c1GP*c0 escanea su carta\nde licencia...
+3AAD80|¡\n¿Qué quieres decir?
+3AADA0|Quizá te digan algo\ncomo eso
+3AADC8|«¡Soy *c1GP*c0!\n Lo seré en el próximo torneo»
+3AAE0C|Pero así será como con Densuke\nla otra vez...
+3AAE48|Se nos acaban las monedas, no\npodemos comprobar luchando con todos
+3AAE90|Claro que un *c1GP*c0 es fuerte porque\nha ganado un torneo oficial, pero...
+3AAED8|¿Cómo sabremos que esa persona\nes un *c1GP*c0?
+3AAF10|Por eso hay que hablar con la\npersona *c1GP*c0 correcta
+3AAF58|Ahí estuvo el error
+3AAF74|Pero Rey Kuwa trajo a Densuke,\nque no es *c1GP*c0...
+3AAFBC|Es decir, que la intención de Rey\nKuwa no era un error
+3AAFFC|¡Sí!\n¡Eso es!
+3AB010|Eso hay que evitarlo
+3AB02C|Si no, otra vez traerán un trofeo\ndistinto, como Nao
+3AB070|Pero nosotros no queremos\nel trofeo de golf
+3AB0B0|Se da al ganar\nuna competición, ¿no?
+3AB0E0|Ya lo sé\nSu papá es muy de golf...
+3AB108|Venga, ponte serio
+3AB120|¿E-en serio?
+3AB130|Los trofeos normalmente\nno se compran con dinero
+3AB160|No,\n*n*k1
+3AB170|Mmm, tener un trofeo\nsignifica...
+3AB1A0|Aun así, ni Rey Mushi ni Rey Kuwa\nson de fiar...
+3AB1E0|¿Q-qué es eso de tranquilo...?
+3AB1FC|¡H-he perdido...!
+3AB21C|¡Gano yo!
+3AB234|¿¡Y-yo!?
+3AB248|(R-Ryota...\n ¡Aguanta!)
+3AB27C|Eh...
+3AB288|R-Ryota...
+3AB2A4|¡Uah!
+3AB2AC|¡Ryota!
+3AB2BC|¡Es una carta\nque no había visto!
+3AB2E0|¿Esa carta negra que\ntienes...?
+3AB30C|E-es que mi casa no es tan rica,\npero...
+3AB364|(Hay que buscar en serio...)
+3AB388|(Nunca había visto a Ryota\n tan asustador)
+3AB3BC|A... no... esto...\nJe, je... ¡¿Y Ryota?!
+3AB3F8|¡Acabo de ver\nun duelo genial!
+3AB418|¡Ah!\n¡Ryota!
+3AB430|¡Uau, genial!\n¡Qué remontada!
+3AB454|¡Ha salido la habilidad especial!
+3AB478|Vaya, vaya...
+3AB490|Sale «es *c1GP*c0»,\n¿verdad?
+3AB524|Un nuevo suceso\nestaba por ocurrir
+3AB550|Y aún hoy no sé si estuvo bien\nlo que hice...
+3AB588|En aquel momento solo pude\ndejar solo al encargado Nishiyama
+3AB5C8|En aquel momento...
+3AB5DC|(Encargado Nishiyama...)
+3AB5F4|(*s2.......)
+3AB60C|(S-sí...)
+3AB620|(Vamos)
+3AB634|(¿S-será así?)
+3AB650|(Cuando pasa esto, los adultos\n quieren que los dejen solos)
+3AB694|Pero...\nNo podemos dejarlo
+3AB6B4|Vamos,\n*n*k1
+3AB6C4|Ahora quiero...\nQuedarme solo
+3AB6F0|Vosotros dos...\nPor favor, marchaos
+3AB73C|Traicionaría a todos los que\nesperaban el torneo...
+3AB784|Esta vez yo...\nYo a todos...
+3AB7B4|Ellos me traicionaron a mí\nY tampoco vuelve el trofeo
+3AB7FC|Y yo también confié en ellos\nPero...
+3AB82C|Claro que ellos dijeron\n«Nosotros no hicimos eso»
+3AB864|«Corre este rumor...\n ¿Es verdad?»... les pregunté
+3AB8A8|Una vez les pregunté\ndirectamente
+3AB8D4|De los niños de los que habló\nDoctor Black, ya corrían rumores
+3AB92C|Seguramente lo que dijo\nDoctor Black es cierto
+3AB95C|No...
+3AB968|Esa historia es mentira
+3AB984|P-pero...
+3AB994|Que me olvidara de mí mismo\npor otra conversación...
+3AB9CC|En pleno duelo,\npor otra conversación...
+3AB9F8|...Qué descuido\nYo... siendo quien soy...
+3ABA30|E-encargado Nishiyama...
+3ABA48|¡Ua, ja, ja, ja!\n¡Ua, ja, ja, ja!
+3ABA6C|¡Que era mío, durante\nmás o menos un año!
+3ABAA0|Este trofeo\nlo guardo yo
+3ABACC|Bueno, hasta la vista
+3ABAE8|U-uuh...
+3ABAF8|¿Qué tal?\n*c1Dr. NEBU Masters*c0
+3ABB24|E-eso es...
+3ABB38|...\n¿Me equivoco?
+3ABB50|*s2«Quien gane este duelo\n tiene derecho a este trofeo»
+3ABB90|Ryota, recuerdo las palabras\nque salieron de tu boca
+3ABBCC|¿Qué? ¿Un testigo?
+3ABBE8|E-ese trofeo...
+3ABC08|Zas
+3ABC10|*y¡He ganado yo!
+3ABC30|Al encargado Nishiyama, el\nencargado carismático de *c2Sakaeya*c0...
+3ABC74|¡Ua, ja, ja, ja! ¡Ua, ja, ja, ja!\n¡He ganado! ¡He ganado!
+3ABCAC|...H-he perdido
+3ABCC4|El encargado Nishiyama
+3ABCDC|¡Se ha acabado!
+3ABCEC|Ah...\nLa vida del segundo bicho...
+3ABD1C|¡La especial de Hércules\nha vuelto a salir!
+3ABD4C|...¡M-maldición!
+3ABD64|...¡Ah!
+3ABD88|Esos niños en los que confiaba\nno pueden... no pueden...
+3ABDC0|En los torneos tenía el máximo\ncuidado, y aun así...
+3ABDF8|E-en mi tienda... algo así...\n...en general, aparte de eso...
+3ABE3C|¡No pienso perder!\n¡No puedo perder!
+3ABE64|Este año, yo... yo...\n¡He soñado con este trofeo!
+3ABEB0|¡Debí ganar\nyo!
+3ABED8|Si hubiera ganado a ese niño...\n¡Yo!
+3ABF00|Además, con Yoshinobu, el finalista,\n¡yo tenía buena afinidad!
+3ABF44|¡En mi querido Mushiking...\n¡que hubiera un niño que jugara así!
+3ABF8C|...Yo... yo...\nMás que ira, sentí conmoción
+3ABFC8|¿Q-qué...?\n...¿Es posible?
+3ABFEC|«¡Ja, ja, ja, ja!»
+3AC004|«Claro, si ves qué botón\n pulsa, no hay forma de perder»
+3AC048|«Conmigo ni las cartas raras\n son rivales, ¿eh?»
+3AC08C|«Ese viejo de negro del inicio\n tenía carta rara y todo»
+3AC0D4|«Así no se ve, ¿eh?»
+3AC0F4|«Hasta la tapaba con\n una toalla en la mano»
+3AC128|«Ese ricachón...»
+3AC144|«Oye, oye, qué pena\n que perdiera en la final»
+3AC17C|...Y de camino a casa\noí esta conversación...
+3AC1C0|¡Sí!\nYo perdí en la primera ronda
+3AC1E0|Debí perder
+3AC1F0|Pero usted... si mal no\nrecuerdo, perdió fácil en la primera
+3AC228|...Lo recuerdo
+3AC23C|Hace un año yo participé en este\ntorneo de *c2Sakaeya*c0...
+3AC284|Ugh...
+3AC290|¡R-rápido, escanea\nel segundo bicho!
+3AC2D0|¡Me han derrotado!
+3AC2DC|¡El Neptuno del\nencargado Nishiyama...!
+3AC304|¡Paooon!
+3AC31C|*y¡Ua, ja, ja, ja!\n¡La especial de Hércules!
+3AC34C|¡Aaah!
+3AC368|Ugh...\nUgh...
+3AC380|(Doctor Black está pulsando\n los botones sin ton ni son)
+3AC3BC|(Dice que con habilidades seguidas\n pierde...)
+3AC3F0|¡Uriaaa!
+3AC400|¡Uria!
+3AC40C|¡Ahora, el duelo\ncon Hércules!
+3AC42C|¡A-aún no!\n¡Aún no!
+3AC44C|U-ugh...
+3AC460|¡El encargado Nishiyama ha\nderrotado al primer bicho!
+3AC494|...Uf
+3AC4A0|¡Derrotado!
+3AC4B0|¡Cataplum!
+3AC4BC|Al Neptuno del\nencargado Nishiyama...
+3AC4E0|¡El Mandibularis de\nDoctor Black!
+3AC504|*y¡U-uaaah!
+3AC51C|(Ah...)
+3AC52C|(Pero el encargado Nishiyama\n también lo encaja con frialdad)
+3AC560|(Doctor Black tiene mucho ánimo)
+3AC590|*y¡Uria! ¡Uria! ¡Uria!
+3AC5AC|(Al Dr. Black le gusta la habilidad\ny puede ser duro...)
+3AC5F0|(¡El encargado Nishiyama\n pierde la ventaja!)
+3AC620|¡Sal ya!\n¡Neptuno!
+3AC638|¡Adelante!\n¡Mi Mandibularis!
+3AC65C|(¡E-ha empezado...\n encargado Nishiyama!)
+3AC688|¡Empieza el duelo!
+3AC6A0|¡Vamos!
+3AC6AC|¡¿Qué?!
+3AC6B8|¡Solo intento recuperarlo!
+3AC6D8|Lo que olvidé\nhace un año...
+3AC6F8|Yo...
+3AC708|¡No lo perdonaré nunca!
+3AC724|Que interfieran en el torneo\nque todos esperan...
+3AC764|Pero... con un método\ntan cobarde
+3AC78C|Siempre podrías enfrentarte a\nMushiking con inocencia, y a ti...
+3AC7C8|...Doctor Black\nYo te admiraba
+3AC800|(Nunca había visto esa cara\n tan seria del encargado Nishiyama)
+3AC83C|(¡Ah!)
+3AC848|*s2....\nAh, así está bien
+3AC868|¡Ua, ja, ja, ja!\n¡No importa, no importa!
+3AC88C|¿Así está bien?
+3AC8A0|¡Quien gane este duelo tendrá\nderecho a este trofeo!
+3AC8D8|Ju, ju, ju... No te preocupes\nEstá aquí
+3AC904|¡Doctor Black!\n¿Y el trofeo?
+3AC924|¡E-esperen!\n¡Como testigo, una cosa!
+3AC964|Es hora de\nque empiece el duelo, ¿no?
+3AC984|Ya estamos todos...
+3AC998|Y los actores...
+3AC9AC|Bueno...
+3AC9BC|*y¡Ua, ja, ja, ja!\n¿Saldrá todo tan bien?
+3AC9F0|¡Porque hemos venido a\ninformar de que...!
+3ACA1C|«¡El encargado Nishiyama\n era fortísimo!»
+3ACA44|¡No se preocupe! Mañana\nnosotros a todos...
+3ACA88|Chicos... Perdonad\nque os moleste
+3ACAAC|¡Ah, encargado Nishiyama!
+3ACAC4|¡No solo yo!
+3ACADC|¡D-Doctor Black!
+3ACAF0|Ju, ju, ju...\nLlegáis tarde
+3ACB0C|¿T-todavía\nno ha venido nadie?
+3ACB48|¡Sí!\n¡Vamos a *c2Sakaeya*c0!
+3ACB6C|¡Vamos a *c2Sakaeya*c0!
+3ACB88|¡Por eso mañana\ndígamoslo a todos! «¡Fue fácil!»
+3ACBCC|¡S-sí! ¡Eso es!\n¡Seguro que gana Nishiyama!
+3ACC00|¡Avisemos a todos!\n«¡Ha ganado el encargado Nishiyama!»
+3ACC38|Un duelo así...\nNosotros lo veríamos...
+3ACC70|...H-hay que ir
+3ACC9C|Por eso no huirá\nAceptará el duelo
+3ACCD8|Parece amable, pero el encargado\nNishiyama tiene mucho orgullo
+3ACD20|El encargado Nishiyama aceptará\nCon el torneo oficial cerca...
+3ACD60|*s2.......\n*s0...Lo hará
+3ACD88|¡Encargado Nishiyama,\nno debería aceptar ese duelo!
+3ACDB8|Además, el trofeo lo robó Doctor\nBlack por su cuenta...
+3ACDFC|*y¡Q-qué!
+3ACE0C|¡Así que tenemos que ver\nquién gana ese duelo!
+3ACE4C|Por eso, aquí, el testigo del\nduelo de Doctor Black y Nishiyama
+3ACE98|Por ejemplo, en un duelo a muerte,\nsería quien da fe de lo ocurrido
+3ACEE4|V-verás,\nun testigo es...
+3ACF08|(¿Iba a *c2Sakaeya*c0 sin entender\n el significado...?)
+3ACF4C|Cataplum
+3ACF54|¿Qué es un testigo...?
+3ACF74|¿Qué pasa?
+3ACF80|...Oye\nRyota
+3ACFA0|\n         de Doctor Black»
+3ACFC4| Sed testigos de este\n duelo Mushi
+3ACFF8| *n,\n Ryota
+3AD010| Haré un duelo en serio\n en *c2Sakaeya*c0
+3AD040|«Hoy, por el trofeo,\n el encargado Nishiyama y yo...
+3AD07C|¡E-esto!
+3AD088|Rebusca, rebusca...
+3AD09C|¡S-sí!\n¡Ha llegado!
+3AD0B4|¿Ha llegado?\n¿Lo has visto?
+3AD0C4|¡R-Ryota!
+3AD0E8|Jadeo
+3AD0F4|Qué ajetreo...\n¿A quién habrá salido?
+3AD12C|Vaya, vaya,\nvolviendo y yéndose
+3AD168|¡M-me voy!
+3AD180|¡Pum, pum, pum, pum!
+3AD194|¡E-esto es...!
+3AD1A4|*s2........*s0¡
+3AD1D0|¿Eh? ¿Qué será?\nMe ha llegado una carta
+3AD200|Arriba
+3AD210|Ya estoy en casa
+3AD21C|¡Clanc!
+3AD23C|(.......)
+3AD250|(S-sí...)
+3AD264|(¿Será así...?)
+3AD280|Ryota... No podemos\ndejarlo así
+3AD2AC|P-pero...
+3AD2C0|¡Ah!
+3AD2DC|(Dice que con habilidades seguidas\n pierde...)
+3AD318|(Doctor Black tiene mucho ánimo)
+3AD33C|(¡El encargado Nishiyama\n pierde la ventaja!)
+3AD36C|(¡)
+3AD374|¡Avisemos a todos!\n«¡Ha ganado el encargado Nishiyama!»
+3AD3B0|Un duelo así...\nNosotros lo veríamos...
+3AD3EC|¡Encargado Nishiyama,\nno debería aceptar ese duelo!
+3AD420|Además, ¿el trofeo lo robó\nDoctor Black por su cuenta?
+3AD458|¿Qué es un testigo...?
+3AD47C|...Oye\nRyota
+3AD494|¡R-Ryota!
+3AD4AC|Pues...
+3AD4BC|¿Eh? ¿Qué será?\nMe ha llegado una carta
+3AD4F4|Arriba
+3AD568|Y el encargado Nishiyama lo\nestá viendo... en algún lugar...
+3AD5A0|Mi... ¿figura\ncreciendo...?
+3AD5D0|Seguro que el encargado Nishiyama\nte ve crecer

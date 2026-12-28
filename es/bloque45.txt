@@ -1,0 +1,305 @@
+436B9C|Solo hacerse fuerte.. solo ganar:\nun Mushiking que todos...
+436BDC|Ya no es una cuestión\nde eso, la verdad
+436C10|No... doctor...\nYa...
+436C30|Que esa carta no se da\npor ser fuerte...
+436C6C|¡Ese rumor*s2....\n¡hay que decírselo a todos!
+436CA8|¡Bien! ¡Ganaré el torneo!\n¡Y el Dr. Nebu me dará la carta!
+436CEC|¡Si le ganas a Takuma\npuede que te den la carta!
+436D28|Entonces, entonces\n¡nosotros ganamos el torneo y...
+436D5C|¡El Dr. Nebu daba cartas\na los mushibattlers fuertes!
+436D94|¡Ya veo!
+436DA0|Ah... ya entiendo...
+436DBC|Entonces*s2...*s0 ¿sabes por qué\nsolo Takuma recibió la carta?
+436E08|No, ni en Haneda City\nhay nadie
+436E30|Alguien que le gane a Takuma\nen este *c2Sakaeya*c0...
+436E68|¡P-pues\nTakuma!
+436E84|En este *c2Sakaeya*c0\n¿quién es el más fuerte?
+436EB8|¿Q-quién eres... tú?
+436ED4|Ja, ja, ja...\nQué ingenuos sois todos
+436F08|¡Claro! Pocos hay tan buena\ngente como Takuma
+436F48|¿No la recibió Takuma\nporque es buena persona?
+436F7C|Pero ¿por qué solo Takuma\nrecibió una carta tan genial?
+436FBC|¡Guau!\n¡En serio! ¡Qué envidia!
+436FDC|¡Dicen que el Dr. Nebu le dio\nuna carta rarísima!
+437014|Oye\nTakuma...
+437030|Doctor, es que entre los niños\ncorre este rumor...
+437068|¿Qué habrá pasado\npara esto...?
+43708C|Sí... últimamente\nestán todos alterados
+4370C4|E-el ambiente\nes algo...
+4370E0|Ah, doctor...
+437104|(¿E-este es*s2...*s0 este es*s2...*s0\n aquel... *c2Sakaeya*c0?)
+437160|Algunos graban en vídeo\ncon cámaras ocultas
+437194|Hay muchos que\ntoman notas
+4371BC|Todos con ojos atentos: miran\nqué mazo usa cada uno
+437204|Claro, solo en los torneos\nse combate en serio
+437258|¡¿Cómo dices?!
+437264|¡No hace falta recordar\nel mazo de un flojo como tú!
+43729C|Tú te aprendes mi mazo...\n¿para estudiarlo en el torneo?
+4372E4|¡Ni hablar!
+4372F0|¡No vale como práctica!\n¡Usa un mazo de verdad!
+437340|(E*s3 *s0*y¡¿Eeeh?!)
+43735C|¡En el combate anterior espiaste\nel botón que pulsé!
+437390|*y¡Pues tú!
+4373A0|¡No mires de lado cuando\nescaneo la carta!
+4373D8|*y¡Eh!
+4373E4|*s2.......*s3 *s0\n¿Eh?
+437408|Vaya, siempre que vengo a *c2Sakaeya*c0\nestán todos jugando a Mushiking
+437480|El ambiente de la tienda\nera totalmente distinto
+4374B0|Un tiempo después fui\na *c2Sakaeya*c0 y...
+4374F0|Ya veo...
+437504|Me gustaría que disfrutaran\nmás de Mushiking
+437544|¿Qué dices? ¿Lo aceptas?\nY a todos...
+43757C|Solo tienes que seguir haciendo\nlo que Takuma hace siempre
+4375BC|Ja, ja\nno te preocupes tanto
+4375E0|No, qué va*s2...*s0 yo no\nhe hecho nada especial...
+437624|Y creo que tú eres quien merece\nrecibir el primero
+437668|Quiero que lo valoren\ntantas personas como sea posible
+4376A8|Sí, este código\nlo ideé yo
+4376DC|S-sí... ¿esto es\nun código de Mushiking?
+437710|Mira el reverso de la carta
+43772C|Se la daré al jugador ideal\nque yo imagino
+437770|Se llama *c1carta\nDr. NEBU Masters*c0
+4377A4|Esta carta...\nno la había visto
+4377D0|Por cierto, quiero\nregalarte esto
+437800|Ja, ja, igualmente
+437814|B-buenas\nHola
+43782C|Encargado Nishiyama y*s2...*s3 *y*s2 *s0\n¡Dr. Nebu!
+437860|Eh*s2...*s0\nPerdón por la espera
+437884|Es digno de recibir\nla *c1carta Dr. NEBU Masters*c0
+4378C4|De verdad\nme ayuda mucho
+4378E0|Que aquí juegue tanto niño\nes gracias a él
+437920|Siempre enseña así a niños\nque no conocen bien Mushiking
+437968|Ja, ja\nqué bien
+43797C|¡Ah*s2...*s0 he ganado!\n¡Gané, Takuma!
+4379AC|Solo con eso*s2...*s0\n¿ves?
+4379CC|Intenta jugar de modo que\nno te alcance el ataque final rival
+437A08|¿Sabes? No debes ir a lo loco\nbuscando solo el ataque final
+437A48|Ahora le estoy enseñando\nmushibattle a este chico
+437A7C|Sííí\nespere un momento
+437A9C|¡Eh! ¡Takuma!\n¿Puedes venir un momento?
+437AD8|Por cierto, ¿dónde está\nahora Takuma...?
+437B08|Sí, yo también pensaba\nregalarle algo a Takuma
+437B44|Entonces... Takuma\nencaja perfectamente
+437B80|Ya veo, creo que\nes una gran idea
+437BB0|Quiero que lo tenga\nese tipo de jugador
+437BE8|Alguien que ame de verdad Mushiking\ny sirva de ejemplo para todos...
+437C34|Es*s2...*s0 una carta cargada\nde mis sentimientos
+437C70|*c1Carta Dr. NEBU Masters*c0...
+437C9C|¿Esta carta...?
+437CB4|Es que hoy\ntraigo algo
+437CE8|Je, je, je
+437CF0|Por cierto\n¿qué le trae hoy por aquí?
+437D14|Valió la pena\nesforzarme en la investigación
+437D44|Vaya, ¿de verdad?
+437D5C|¡Todos\nestán jugando!
+437D78|¡Mushiking\nsigue a tope hoy!
+437DA0|¡Hola\nencargado Nishiyama!
+437DB4|¡Doctor!
+437DBC|¿Estáis disfrutando todos\nde Mushiking...?
+437DF0|      *c2Hace unos años
+437E0C|Un momento*s3...*s0\n¿Me escuchas una historia antigua?
+437E44|¿El qué...?
+437E5C|Qué\nformal
+437E70|Hay algo que\nquiero que escuches
+437EA0|*s2....*s0\n*n*k1
+437EB8|¡No puedo ignorar a un campeón\ncon esos modales!
+437EF0|¡Es el campeón de Haneda City,\nla meca de Mushiking!
+437F2C|Y además Akira
+437F40|¡Hace cosas que van contra\nlos modales de Mushiking!
+437F7C|D-doctor Nebu...\nes que Akira...
+437FB8|Perdona\na Akira
+437FDC|Es un favor egoísta mío\npero... a Akira..
+438018|Ja, ja... pero
+438030|¡Como *c1Dr. NEBU Masters*c0\nvoy a corregir a Akira!
+438078|¡Verdad!
+438084|...Ya veo\nsí, eso no se puede perdonar
+4380B0|¡Imperdonable!
+4380D0|Rechazarlo\nde esa manera...
+4381C0|De esa manera...
+4381D4|Aquel día\nel apretón de manos de Takuma...
+438208|¡Haré que cambie\nesa forma de pensar equivocada!
+43823C|¡Sí! ¡Dr. Nebu, mire!\n¡Derrotaré a Akira como sea!
+438284|Pronto es el torneo\nen *c2Tech Arena*c0, ¿no?
+4382B0|¿Y cómo va el discípulo\nde Johnny?
+4382E8|Ja, ja\nperdón, perdón
+4382FC|Ah*s2...*s0\n¡B*s3 *s0basta, Dr. Nebu!
+43832C|¡Ja, ja, es broma, es broma!\nHe fingido un poco el llanto
+438370|Ah*s3 *s0no*s3 *s0\nes que... eso...
+43839C|¡Y eso que hasta te di la\n*c1carta Dr. NEBU Masters*c0!
+4383DC|Buaa*s2...*s0\nA ti, que aún no sabías nada
+43841C|Discípulo de Johnny\n*s2...*s0 casi seguro
+438444|Mmm...\nÚltimamente, más bien...
+438478|Por cierto, ¿y mi discípulo?\n¿Cómo le va?
+4384B0|Ja, ja, gracias\n*n*k1
+4384CC|¡Claro que sí!\n¡Soy discípulo del Dr. Nebu!
+4384FC|¿Verdad?\n*n*k1
+438508|Antes que nada, soy *c1Dr. NEBU Masters*c0\n¡es decir, discípulo del Dr. Nebu!
+438554|*n*k1 será el discípulo\nnúmero uno de Johnny, pero
+438588|Es verdad\nDr. Nebu
+4385A0|Ja, ja, perdón, perdón\nme he pasado un poco
+4385D4|¡B-basta!\nDr. Nebu...
+4385EC|«El discípulo número uno de Johnny»
+43860C|Bienvenido al\n*c2Instituto Mushiking*c0
+438644|Vaya\nvaya
+438658|Y a Akira y Takuma\nhay que hacerles disfrutar más
+438698|¡L-lo intentaré\ncomo pueda!
+4386C4|¿T-tan formal?\n¿Qué...?
+4386E4|¡Alguien así hizo algo tan cruel...\n¡No puedo dejarlo pasar!
+438724|¿Es como la cara visible de los\nmushibattlers de Haneda City?
+438760|Y hablando de Akira...
+43877C|Eso es...
+43878C|¡Como *c1Dr. NEBU Masters*c0\nhay que reñir a Akira!
+4387D4|No puedo perdonarlo
+4387F0|Pisotear así los sentimientos\nde Takuma
+438824|Aquel día...
+43883C|No lo he\nolvidado
+43885C|¡Hay que corregir esa\nforma tan cruel de pensar!
+438898|¡Sí! ¡Dr. Nebu, mire!\nLe ganaré a Akira limpiamente
+4388D8|¿D-de verdad era fingido?\n¡Qué malo!...
+438904|¿D-Dr. Nebu?\n¡N-no me diga que llora!
+438938|¡Discípulo de Johnny*s2...*s0\nque si esto, que si lo otro!
+438974|Claro que\nsoy discípula del Dr. Nebu
+4389A0|¡B-basta! ¡Dr. Nebu!
+438A3C|(Al Dr. Black\n hay que ponerle las pilas)
+438A88|(Aoi\n otra vez con esa cara)
+438AB0|Ay ay ay ay...
+438AC4|¡Siempre\ntienes que decir algo!
+438AE0|(Ryota, igual que siempre)
+438B00|¡Ay!
+438B08|¡Pum!
+438B10|Ja, ja, Yuko\nsigues tan varonil
+438B44|No hay que preocupar\na una niña tan mona
+438B7C|Si fuera por el Dr. Black\n¡habría que ponerle las pilas!
+438BB4|Dicen que esos gemidos se oyen\ndesde el *c1atardecer*c0...
+438BF8|Entonces ven otra vez este\n*c1atardecer*c0 al *c2santuario*c0
+438C40|Claro\nAoi
+438C70|Sí, nosotros también\nvamos a ir
+438C9C|Si es así*s2...*s0 ¿verdad?
+438CC0|Por si acaso*s2...*s0\npensé
+438CE4|Dicen que es de cuando el señor\nde negro dejó de ir al *c2parque marino*c0
+438D44|Quien gime... es alguien\nvestido de negro... dicen
+438D88|E-esa historia\ntodavía tiene continuación...
+438DB8|¿Eso no es lo del rumor\nque acabamos de oír?
+438DEC|Yo\noí un rumor
+438E0C|*n*s2...*s0\nA*s3 *s0¡gracias!
+438E44|No puedo dejar a un compañero\nmushibattler en apuros
+438E74|Porque soy\n*c1Dr. NEBU Masters*c0
+438EA0|Mmm... es que no tengo\nnada más que hacer
+438ED4|¿No le preguntas a Aoi qué\npasa en el *c2santuario*c0?
+438F14|¿Mm? ¿Qué?
+438F24|E-esto...\n*n*k2
+438F3C|A*s2 *s0¡gracias!
+438F60|(¿*n*k2\n tiene ese tipo de aficiones?)
+438F9C|No voy por ese tipo\nde afición
+438FC4|Yo también...\nlos fantasmas, no puedo
+438FEC|¿¡Eeeh!?\nAh... no...
+43900C|*y¡Es que!\n¡Podría salir un fantasma!
+439034|¿Da*s2...*s0 miedo?
+439054|¡Es*s3 *y*s0que!\n¡Qué dices! ¡Da miedo!
+439080|¡Quiero ir allí!\n¿Vendrías conmigo?
+4390B8|Dicen que en el *c2santuario*c0\nse oyen gemidos
+4390E0|¡Sí! Es un rumor, pero\ncuando llega el *c1atardecer*c0...
+43911C|¿Rumor?
+439128|Por eso yo\noí un rumor
+439158|Estoy\npreocupada...
+439170|Y el combate con el Dr. Nebu\nque da que hablar en Haneda City...
+4391C4|Últimamente\nya nada...
+4391E8|Hasta hace poco siempre\njugaba conmigo
+439230|Últimamente el Dr. Black\nno viene al *c2parque marino*c0
+439268|Ya veo...
+439294|¿P-puedes acompañarme\nla próxima vez?
+4392CC|Eh*s2...*s0 esto*s2...*s0\nbueno*s2...*s0 pues*s2...*s0
+439310|Aunque combatiera\njunto al Dr. Black
+43933C|Normalmente\nen el *c2parque marino*c0...
+439360|Qué raro verte\nen *c2Tech Arena*c0
+439394|A-Aoi...\n¿qué te pasa?
+4393D4|¡*n!\n¿Estás por aquí?
+4393F8|(Por cierto\n ¿quién la habrá llamado?)
+439424|(De verdad\n se han girado todos...)
+439454|(¡Uf...)
+439468|*y¡Zas!
+439474|¡Oye!\n*y*n ¡Eeeeeh!
+439498|(B-basta, Yuko\n qué mala eres)
+4394CC|(Je, je, je)
+4394E0|(Seguro que todos se giran\n ¿lo probamos?)
+439518|(Si alguien llamara a *n*k2\n a gritos)
+43954C|(Claro, el torneo es pronto\n todos están tensos)
+439588|(Eso es verdad, pero\n ¿no está más intenso últimamente?)
+4395C4|(Es normal que\n llame la atención)
+4395F0|(Y encima es *c1Dr. NEBU Masters*c0\n reconocido por el Dr. Nebu)
+43963C|(Y Akira y el hermano Takuma\n lo ven como rival)
+43967C|(¡Vaya! Ya era hora\n los dos de la cima de Haneda City)
+4396BC|(*n*k1, ¿sabes?\n llamas muchísimo la atención)
+4396EC|(Aunque ya es tarde...)
+43971C|(Vaya...\n Oye... Yuko)
+439748|Miradas, miradas
+439758|(Ryota, como siempre)
+43977C|No se puede dejar a un compañero\nen apuros, ¿no?
+4397A8|Además, como\n*c1Dr. NEBU Masters*c0
+4397D4|Ahora que lo dices\nme olvidé de preguntar
+4397F4|Yuko, ¿qué pasa?
+43980C|¡Un *c2santuario*c0 al *c1atardecer*c0\nparece sitio de fantasmas!
+43984C|¡E-es que\n¡da miedo! ¡Da miedo!
+439888|Ja, ja...\nEra Aoi
+439918|Cuando sea de verdad *c1atardecer*c0\nvolvamos al *c2santuario*c0
+439964|¡Venga! ¡*n*k2\nqué impaciente!
+439990|¿Eh? ¿La promesa con Aoi\nno era al *c1atardecer*c0?
+4399D4|Seguro que el combate de los\ndos va a empezar pronto...
+439A0C|Bueno\nda igual
+439A2C|Pero parecía en serio\nel Dr. Black de antes
+439A64|Algo así...\n¿no creéis?
+439A88|Y además: «El Dr. Black\ntampoco se irá de Haneda City»
+439AC4|Uf\neso no, ¿eh?
+439AE0|Eso es de\nlo que hablábamos
+439B00|Por eso, esta vez el Dr. Black\n¿parece que ganará al Dr. Nebu?
+439B40|R-Ryota\n¿qué?
+439B5C|*y¡¿Eh?!
+439B68|Oye\nYuko
+439B84|(¡Parece que ya lo veo!)
+439B9C|(Por fin\n hasta yo...)
+439BC8|(El guion que escribió\n el Dr. Nebu...)
+439C1C|(Y lo que le\n confió a *n*k2...
+439C44|(Se entrega de lleno al combate*s3...*s0\n Se parece a esos dos*s2...*s0)
+439C94|(Aoi*s2...*s0\n eso*s2...*s0 seguro que son lágrimas)
+439CD8|Sí*s2...*s0\nde sobra...
+439D08|Aoi*s2...*s0\nya eres bastante fuerte
+439D3C|El señor de negro se esfuerza\n¡yo también debo esforzarme!
+439D7C|*n, todos\ngracias de verdad por hoy
+439DB4|...Brillo
+439DC4|Duele*s2...*s0\npero esta es mi lucha
+439DFC|Me toca vigilar\nel combate del señor de negro
+439E24|Yo, sin huir\nabriendo bien los ojos
+439E50|Eso me lo enseñaron\npor eso ahora me toca a mí
+439E98|Hasta ese punto, como un loco\ncon tanto empeño por luchar
+439ED4|Con el Mushiking que ama\nentregándose del todo
+439F08|El señor de negro\ntan esforzado
+439F4C|Es mi turno de vigilar
+439F64|Yo*s2...*s0\nal señor de negro
+439F94|Por eso*s2...*s0\nahora me toca a mí
+43A020|Si temes el\npropio combate...
+43A040|Y lo que hay que temer\nes el propio combate
+43A0B0|Lo que me dijiste*s2...*s0\nno era mentira
+43A0E8|¿M-menos mal...?
+43A10C|*s2...*s3 *s0Sí\nmenos mal que no*s2...*s0 lo paré
+43A148|¿Menos mal que no lo paraste?
+43A164|Pero Aoi, tú\npodrías haberlo detenido
+43A19C|Alguien con esa determinación...\nnadie podría detenerlo
+43A1DC|No pudimos pararlo
+43A1F0|Jugarse todo a un combate*s2...*s0\nesa determinación
+43A220|La determinación de que\nya no hay vuelta atrás
+43A248|La determinación de\n¡ganar al Dr. Nebu!
+43A270|Yo...\na mí aún me falta
+43A294|¿Y el señor...?
+43A2AC|A casa, a casa
+43A2C0|Bueno... ya casi se acaba\nel tiempo de los niños
+43A2F8|Porque quiero ganar aunque\nsea con ayuda de los dioses
+43A324|Si me doy aquí un *c2baño de agua fría*c0\nes para pedírselo a los dioses
+43A364|Si no quieres que acabe\nyo debo ganar
+43A39C|El tiempo con la señorita\nes divertido y maravilloso
+43A3DC|Es decir, tengo tomada\nesa determinación
+43A410|¿Q*s2...*s0¿qué quieres decir?
+43A440|*y¡¡Ugh!
+43A44C|De Haneda City...\n*y¡me iré!
+43A470|Entonces yo*s2...
+43A48C|Si en este combate\nyo pierdo
+43A4B0|Pero eso también\nacabará pronto

@@ -1,0 +1,318 @@
+43A4F4|Señorita...\nTe hago sufrir, ¿verdad?
+43A528|Señor... de negro
+43A558|Nadie*s2...*s0 nadie*s2...*s0\nNadie*s2.......
+43A598|Amo Mushiking\n¡Lo amo tanto y aun así...!
+43A5DC|Dicen que no sé nada*s2...\n......*s0todos lo dicen
+43A618|El Dr. Nebu\nlo sabe todo hasta el último detalle
+43A63C|Dicen todos que yo\nno sé nada de Mushiking
+43A674|Dicen todos que yo\nsolo soy fan de *c1cartas raras*c0
+43A6A8|Yo pierdo y pierdo...\nEl Dr. Nebu gana y gana...
+43A6E0|¿Y el resultado? Pues\nya lo sabéis todos
+43A718|No creo ni por un momento que mis\nsentimientos pierdan ante Nebu
+43A754|Yo\namo Mushiking
+43A778|Eso*s2...*s0 significa que he\nperdido incontables veces
+43A7B8|Ah... no es que tenga mala\nmemoria ni nada de eso
+43A7F8|S-sí
+43A810|Eso es\nyo tampoco lo sé
+43A834|J-ju, ju, ju
+43A844|¡Y-yo eso no lo sé!
+43A864|¿Sabes, Yuko, cuántas veces\nme ha ganado el Dr. Nebu?
+43A8A4|...cuántas veces he perdido
+43A8BC|Y-Yuko...
+43A8D4|*y¡Si ya lo sabes!
+43A8EC|Aoi no se preocupa por\nel combate, sino...
+43A930|Si ya lo sabes
+43A944|¡De repente un bofetón*s2...*s3 *s0\nduele!
+43A978|Y-Yuko
+43A988|*y¡Plas!
+43A994|N-no es eso...
+43A9B0|No voy a perder\ncontra el Dr. Nebu
+43A9CC|Tranquila\nhe llegado hasta aquí
+43A9F4|Señorita... no pongas\nesa cara tan desamparada
+43AA30|Dicen que así funciona mejor\nque una oración normal
+43AA74|Es pedirles a los dioses tras\nbañarte en agua y purificarte
+43AABC|El *c2baño de agua fría*c0 es...
+43AAD8|¿Qué es el *c2baño de agua fría*c0?
+43AAF8|Si preguntas, tiene fama\nde ser muy eficaz
+43AB1C|Tras este *c2santuario*c0\nhacía un *c2baño de agua fría*c0
+43AB64|¿Para ganarle al Dr. Nebu\nlo haces aquí?
+43AB94|Si te sientas así\nestarás muy cansada
+43ABC4|Q-qué pasa\n¿Yuko?
+43ABE0|Plof
+43ABE8|Fu-fuuu*s2...*s0\nEra el Dr. Black
+43AC18|¡Dr. Black, ¿qué hace\nusted en un sitio así?!
+43AC44|¿Un sitio así...?
+43AC5C|¿Qué estáis haciendo\nen un sitio así?
+43AC90|Y además...\nvosotros...
+43ACB0|Oh\n¿no es la señorita?
+43ACEC|*y¡Nuoooooooh!
+43AD10|¡Señor de negro!
+43AD24|¡E-esa voz es*s2.......*s3 *s0\n*y¡del señor!
+43AD5C|*y¡H-hiii!\n¡Y-yo ya no puedo más!
+43AD84|(¡Es voz de persona!)
+43AD94|(¡Ah!)
+43ADA0|*y¡Nuooh!\n¡Nuoooooooooooh!
+43ADC4|¡Chof!
+43ADD0|(H-hii, h-hii, hiii)
+43ADEC|(Cada vez\n se acerca más)
+43AE18|(El ruido...)
+43AE28|*s1.*s3 *s0¡Chof!
+43AE40|*s1..*s3 *s0¡Chof!
+43AE58|(¡No estoy tranquila!)
+43AE78|(Pero volver\n sola desde aquí...)
+43AEA4|Tiriri tiriri\n(¡N-no estoy tranquila!)
+43AED8|Yuko\n¿estás bien?
+43AEF4|Sí\nparece que se acerca
+43AF1C|Vamos un poco\nmás adentro
+43AF48|(¡¿Q-qué es\n ese ruido?!)
+43AF6C|(H-hiii)
+43AF80|*s1...*s3 *s0¡Chof!
+43AF9C|Cada vez\nel ruido está más cerca
+43AFC8|Por esta zona...\nse supone, pero
+43B00C|¡N-no!\n¡No me dejéis sola!
+43B038|¿Eh...\n¿¡T-todos!?
+43B058|Sí\nespere aquí
+43B078|Bueno, de momento
+43B09C|*y¡Pa*s2aaaa*s0ra nada\nes la voz del Dr. Black!
+43B0D8|¡No sé qué ruido\nes ese!
+43B100|¡P-pero...\n«¡Chof!»*s3 *s0!
+43B130|¡Ni\n*yhablar de ir!
+43B14C|Yuko...
+43B164|Sí, aunque estemos aquí\nno se entiende bien
+43B198|Así es
+43B1A4|B-bueno\n¡vamos a ver!
+43B1C0|Ah... no... es que\n(Y encima se enfada...)
+43B1F4|¡Q-qué...!\n¿Qué pasa, tan malo es?
+43B228|¿Te dan miedo...*s3 *s0 o algo?
+43B260|Los fantasmas...
+43B274|*y¡Hiii!
+43B280|¿Será que Yuko...\nlos fantasmas...?
+43B2C4|E-esto\n...¿Yuko?
+43B2E4|(Q-qué horror...)
+43B300|Bueno, que sonara\no que lo oí sin querer
+43B334|¡S-sí! ¡Lo oí!\n¿Tú también lo oíste, Yuko?
+43B368|¿¡Oíste!?\n¿¡Se oyó!?
+43B380|*y¡H-hii!
+43B394|*s1..........*s3 *s0¡Chof!
+43B3BC|*y¡H-hiii!\n(¡Ese ruido no!)
+43B3EC|Era un ruido\nasí como...
+43B40C|Algo como\n¡Bachaf...!
+43B420|Algo como\n¡Chof...!
+43B434|E-es como... eso...
+43B460|Mmm... un poco...\nera otro ruido...
+43B49C|¿Una voz... humana?
+43B4BC|Me pareció\noír algo...
+43B4DC|¿Qué pasa?
+43B4F0|S-sí...¿!\n¡Un momento!
+43B518|Bueno, *n*k2\nvámonos ya
+43B540|S*s2...*s0sí...
+43B55C|No pasa absolutamente nada\nHoy ya*s2...*s0 ¿nos vamos?
+43B5B0|     *c2- 30 minutos después -
+43B5CC|Aunque fuera el Dr. Black\nquizá hoy descansa
+43B614|Entonces el rumor ¿era\nsolo un rumor?
+43B648|Llevo un rato mirando\ny no hay nadie
+43B674|Pues verás...
+43B698|¿Y-y qué?\n¿Había alguien?
+43B6B8|Inclinación
+43B6DC|Sí, no podemos dejar\nque Aoi vaya sola
+43B724|No pasa nada, Aoi\nademás nosotros también...
+43B75C|S-sí, es que sola\nme da cosa...
+43B790|Perdón por la espera\nde verdad, lo siento
+43B7C0|Además hace\nfrío...
+43B7E4|Qué soledad
+43B7F4|Sin gente\nalrededor...
+43B814|*c1El\natardecer*c0 del *c2santuario*c0...
+43B860|Fiuu
+43B868|Sin detenerlo...
+43B88C|Eso es...
+43B89C|¿*c2Baño de agua fría*c0?
+43B8C0|Más que\nnosotros...
+43B8E0|(¡Ay!)
+43B8F0|(...Ruido)
+43B900|¿Por aquí...?
+43B918|Mmm...
+43B928|Bueno\nvamos a ver
+43B940|Todos\n¿¡oísteis eso!?
+43B960|Era un ruido raro\nalgo así...
+43B98C|Algo como\nbachaf...
+43B9A4|Algo como\nchof...
+43B9BC|Si lo expreso\ncon onomatopeyas...
+43B9DC|Pero no creo que fuera\nese tipo de ruido...
+43BA0C|¿¡Oísteis algo!?
+43BA28|¡Eh!\n¡Esperad!
+43BA68|*c1Atardecer*c0 en el *c2santuario*c0...\nnunca había venido, pero...
+43BB10|¡Pero\nla crisis continúa!
+43BB34|¡El Dr. Nebu\nresponde con un golpe!
+43BB54|¡El Dr. Black*s1...*s3 *s0Tijera!
+43BB7C|¡E-esto es! El Dr.\nNebu*s1.....*s3 *s0Piedra
+43BBC4|(M-mm...\n ¿d-dónde...?)
+43BBF0|¡El combate vuelve al inicio!\n¿Qué hará? ¡Dr. Nebu!
+43BC2C|¡Bien! ¡Si ahora el Dr. Black\nrecibe un golpe más...
+43BC6C|(¿A quién le estará contando\n ahora lo del refrán?)
+43BCA4|(Ryota es que...)
+43BCBC|Eso significa que el Elaphus\ndel Dr. Nebu está en peligro
+43BCF8|Una llama expuesta al viento\nse apaga enseguida, ¿no?
+43BD30|La gente antigua\nusaba el fuego como luz
+43BD5C|«Tomoshibi»... se refiere\na la luz
+43BD90|«Fuzen»... es, literalmente,\nun sitio expuesto al viento
+43BDD0|Es una metáfora de que el peligro\nestá a punto de llegar
+43BE04|Claro que\nes un refrán
+43BE28|Ah, por cierto\n*c2llama ante el viento*c0 es
+43BE5C|(¡Así mi Elaphus es\n una llama ante el viento!)
+43BEB0|Esto, igual\nes que sí, ¿eh?
+43BEEC|¡Sin la subida de defensa\nhabría perdido ya!
+43BF30|El Elaphus del Dr. Nebu...
+43BF50|¡El Dr. Nebu perdió a piedra,\npapel o tijera tres veces seguidas!
+43BF88|¡Q-qué!
+43BF98|(¡Seguro que viene un ataque final!)
+43BFBC|(Uf... me ha pillado\n pero siendo el Dr. Black)
+43C004|¡Esta vez no era\nel ataque final!
+43C02C|¡Dr. Black!\n¡Aquí! ¡Aquí!
+43C04C|¡El Dr. Black*s2......*s3 *s0\nTijera!
+43C080|El Dr. Nebu hizo Papel contra\nla Piedra final de Actaeon
+43C0E0|*s1¡Q-qué...!
+43C104|¡¿Vamos a presenciar un combate\nen el que el Dr. Nebu aplasta?!
+43C140|Bueno, así\nnosotros, como siempre
+43C16C|(Este combate*s2...*s0\n ¡lo gano!)
+43C190|(Esto es*s2...*s0\n ¡el Dr. Black de siempre!)
+43C1C4|(Escanea concentrado)
+43C1E4|(Dr. Black*s2...*s0\n las cartas, igual que siempre...)
+43C220|¡MAX Customize!
+43C238|¡Incluso con el segundo bicho\nno cede ni un ápice su política!
+43C270| *c1Tijera: Salto en Cruz\n Papel : Lanz. Sísmico
+43C2AC|Y las cartas de técnica...\n *c1Piedra: Golpe Demoledor
+43C2F0|Carta Mushi*s2...*s0\n*y*c1¡Elefante Actaeon*c0!
+43C32C|¡Ahora presentamos\nlas cartas!
+43C34C|¡Anda! ¡El Dr. Black escanea\nlas cartas a toda velocidad!
+43C390|(¡Todavía!*s3 *s0\n ¡No me rindo!)
+43C3BC|(Y-yo*s2...*s0\n todavía*s2...*s0 todavía*s2...)
+43C3F8|(E-el de verde...)
+43C418|Y el bicho que usas\nes un escarabajo grande aguantón
+43C454|En ese momento difícil\nlo importante es cómo aguantas
+43C484|Por eso, cuando cambias tu ritmo\ntambién te derrotan más
+43C4C4|Y el Dr. Nebu\nes bueno leyendo ese punto
+43C4F8|Todos lo piensan\n«Así no puede ser»
+43C538|Ahí está
+43C544|E-entonces*s2...*s0\n*y¡me ganarán sin más!
+43C584|Eso es lo que te recomiendo
+43C5A4|Cambiarlo también es duro\nmejor ¡no cambies el ritmo*s2...*s0!
+43C5EC|Ahora no te voy a pedir que\ndejes ese estilo de un solo ritmo
+43C624|Entonces\n¿¡qué quieres que haga!?
+43C64C|N-nn\nnnnn...
+43C668|¡Se descubre enseguida!
+43C684|El ritmo es fijo\nasí que cuándo cambias la jugada...
+43C6BC|Contra rivales que lo esquivan\nse vuelve muy débil
+43C6F8|Si impones tu ritmo\nobtienes el mejor resultado
+43C738|Los de tu tipo...
+43C758|Al esquivarte el ataque final\nse quedan con un solo ritmo
+43C78C|Dr. Black\ntu punto débil es ese
+43C7B8|¡¿P-por qué?!\n¡¿Por qué no acierta mi final?!
+43C7EC|¡Toma*s3 *s0toma*s3 *s0\n*y¡Tomatomatoma!
+43C824|G... guah...
+43C838|¡Uoooh! ¡Uoooh!\n¡Uoooh! ¡Uoooh!
+43C864|¡Al Giraffa del Dr. Black\ny sin daño alguno!
+43C898|Quien atacó primero es...\n¡el Elaphus del Dr. Nebu!
+43C8D8|¡Zummm!
+43C8E8|¡Se acierta el Súper abrazo\ndel martín!
+43C914|Ahora\nel Elaphus bailando en pantalla...
+43C938|Y por supuesto esto es...\n¡un ataque final supremo!
+43C968|¡Ataque final!\n¡Ataque final: Tijera!
+43C988|Mientras que el Dr. Nebu*s2...*s0\n¡Q*s3 *s0qué!
+43C9B8|¡Contra la Piedra repetida\ndel Dr. Nebu elige Papel!
+43CA08|¡Esto es...! ¡Aquí los dos\nhan cambiado de jugada!
+43CA3C|...¡¡Ugh!!
+43CA4C|Sonrisa
+43CA54|¡¿Q-qué tal?!
+43CA68|(Así que no se trata\n de pura palabrería)
+43CA94|(Por algo está a la altura\n del hermano Takuma y de Akira)
+43CAC8|(*s2...*s0Ya veo)
+43CAE4|¿Eh?...*n*k2\n(¿Tú sabes de eso*s2...*s0?)
+43CB1C|El Dr. Nebu*s2...*s0\npuede que vaya a por todas
+43CB44|(¡Respingo!)
+43CB50|(¡E-esto es...\n la jugada que gana a esa!)
+43CB84|(¡Qué lamentable!)
+43CBA8|(El poder de ataque final\n de mi querido Giraffa...)
+43CBE8|(¡Me ataca solo con jugadas que\n ganan a mi ataque final!)
+43CC24|(¡G-grrr! ¡Dr. Nebu!)
+43CC44|¡El Dr. Black ya*s2...*s0\n¡en un gran apuro!
+43CC74|¡Así es lógico que\nsea presa del Dr. Nebu!
+43CCA8|¡El Dr. Black, como siempre,\nsolo ataques finales!
+43CCD8|Y no es para menos...
+43CCF0|¡Ah! ¡Dr. Nebu\nacierta tres ataques seguidos!
+43CD34|(Desde luego, cuando empieza\n el combate se pone serio)
+43CD84|N... nnn
+43CD94|¡Ataque bajado!
+43CDB0|¡Y aquí se activa\nuna técnica especial!
+43CDEC|¡Estalla la Piedra contra\nel ataque final del Dr. Black!
+43CE30|Bien, el golpe inicial*s2...*s0
+43CE58|¡Chasquido!
+43CE6C|(Glups)
+43CE78|(Todo quedó en silencio...)
+43CE98|(El r-recinto...)
+43CEB8|*s1......*s0Silencio
+43CED4|¡Desde aquí la cuenta atrás*s2...*s3 *s0\n¡¡acaba de empezar!
+43CF1C|Por eso no se puede decir que hoy\nsea favorable como hasta ahora
+43CF60|Al usar escarabajos pequeños\nel Dr. Nebu quizá esté en desventaja
+43CF98|¿Y si ataca...?
+43CFB0|Si tiene eso en cuenta\ny ataca...
+43CFF0|Pero esta vez\nel Dr. Black
+43D010|Si recibes dos ataques supremos\nte derrotan
+43D044|Aunque sea un bicho de fuerza 200
+43D060|Por eso creo que hasta ahora\nel Dr. Black perdía ante Nebu
+43D0A0|Lo eficaz es sacar\nuna victoria de ataque final
+43D0D4|Pero, claro\neso conlleva...
+43D0FC|Ni victoria ni derrota de final,\nsolo busca ganar el juego de manos
+43D13C|Por eso\nes difícil leer su jugada
+43D160|Hay que cuidar\nla coordinación
+43D17C|Los que usamos habilidades\ncomo yo y el Dr. Nebu...
+43D1B0|Juega a una jugada fija
+43D1D0|En el caso de los mushibattlers\nque prefieren MAX Customize
+43D20C|¿Qué quieres decir con eso?
+43D228|Primero, no se puede\nleer del todo la jugada rival
+43D254|Ah, eso de que no se puede\ndecir que el Dr. Nebu va en ventaja
+43D290|Y... lo de antes\n¿tiene continuación, no?
+43D2C0|Creo que es un combate que\ndeberían ver todos los mushibattlers
+43D2FC|Desde luego\neste combate sí
+43D314|Kei también*s2...*s0\nhas venido a verlo
+43D34C|Aunque no se\npuede asegurar
+43D36C|En la composición de mazo...\n¿¡va en ventaja el Dr. Nebu!?
+43D3A4|¡En la mayoría de casos\nel Dr. Black pierde!
+43D3DC|Y en este caso\nlo normal es que gane el Dr. Nebu
+43D414|¡Es el combate de siempre\nde estos dos!
+43D444|¡MAX Customize!
+43D45C|Y en todas\nno incluye técnicas especiales...
+43D494| *c1Tijera: Bloqueo Toro\n Papel : Lanz. Sísmico*c0
+43D4D0|Y las cartas de técnica...\n *c1Piedra: Cien Puños*c0
+43D510|*c1Ciervo sierra jirafa
+43D52C|¡Y el Dr. Black!\n¡Su carta Mushi es...!
+43D554|En resumen\n¡priman las habilidades!
+43D574| *c1Tijera: Súper abrazo del martín\n Papel : Baja el ataque
+43D5B4|Cartas de técnica, desde Piedra...\n *c1Piedra: Sube la defensa
+43D5F4|*c1Ciervo rojo esbelto
+43D610|¡El Dr. Nebu...\n¡su carta Mushi!
+43D630|¡Los dos han terminado de escanear!\nAhora, presentación de los mazos
+43D678|Insertan monedas de combate...\n¡Comienza el combate!
+43D6AC|Los dos ocuparon sus asientos...
+43D6DC|¡Este es el Dr. Nebu!
+43D6F8|¿Y qué pensará\ntras esa sonrisa amable?
+43D740|Mostrando total ardor\nmirando fijamente al Dr. Nebu...
+43D780|¡Ya, ya! Entre los dos\n¡saltan chispas!
+43D7BC|Bueno, antes del combate...
+43D7D8|(¿Esto también*s2...*s0\n está en el guion?)
+43D818|(Usó las palabras\n que siempre usa)
+43D844|(El Dr. Black\n a propósito)
+43D874|N... nnn
+43D884|Mushiking, que\namo sin cesar
+43D8AC|Y yo ahora\nvoy a jugar a Mushiking
+43D8D8|Pero*s2...*s3 *s0\nhoy es hoy, ¿no?
+43D90C|Por supuesto, aquello\nno lo he olvidado
+43D938|Lo apostaré todo*s2...*s0\n*y¡hoy lucharé!
+43D970|Para que no sea en vano\nel esfuerzo hecho hasta ahora
+43D9A8|¡Aunque pongas esa cara\nno me engañas!
+43D9D4|Sonriente y divertido
+43D9EC|Si eso es lo que sientes de verdad\n¿cómo estás ahora tú?
+43DA24|¡Aquí zanjaré*s2...*s0\n*yesta cuenta!
+43DB14|Esa cara tan severa\nque pusiste entonces
+43DB40|Cuando antes, aquí, dijiste\nque aceptabas combatir contra mí
+43DB74|Hmph
+43DB7C|¿El qué?

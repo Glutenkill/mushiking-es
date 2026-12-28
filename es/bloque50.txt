@@ -1,0 +1,282 @@
+448220|¡Estaba tan absorto\ncon la merienda, Kuwa!
+448240|¡Yo ya había visto al\nseñor *n antes que tú, bicho!
+44825C|¡¿Qué dices, Kuwa?!
+448270|¡Yo ya tenía echado el ojo\nal señor *n, bicho!
+448290|¡¿Qué?! ¡¿Qué dices, bicho?!\n¡El Rey Mushi fue antes...!
+4482CC|Con razón el Rey Kuwa\nlo eligió, Kuwa
+4482F8|¡El señor *n\nes alucinante, bicho!
+448324|¡Honey, Honey, Honey, Honey!
+448360|Un pobretón no está mal
+44837C|Pero si se puede llegar\na ser *c1GC*c0...
+4483A4|Otra vez\nmi mala costumbre
+4483C8|La pobreza*s2...*s0\nes irrelevante
+4483FC|Ahora sé que se puede\nser *c1Gran Campeón*c0
+448440|Incluso un pobretón,\nsi no se rinde
+448460|Más que admiración...\nme has dejado atónito
+448488|Increíble, de verdad
+4484A8|Vaya, a ver si por fin\nme das unas clases a mí
+4484E0|Y pensar que llegarías\na *c1Gran Campeón*c0
+448510|*n\n¡Quién lo iba a decir de ti!
+448524|¡Tengo que esforzarme!
+44853C|Ahora...\n¡me toca a mí dar la cara!
+44856C|Me has dado ánimos
+448580|¡Tengo que\nseguir tu ejemplo!
+4485A0|Sacas pecho\ny tienes valor
+4485C4|*n...\nqué fuerte eres
+4485DC|*n,\n¡enhorabuena!
+4485F0|¡...Eh!\n¡Escuchadme cuando hablo!
+448618|¡Con este alboroto\nno basta, qué va!
+448648|Claro que cuando ganó\nel señor Densuke...
+44867C|¡Como era de esperar del rival\nrival de Densuke, que sí!
+4486B8|*y¡Ja, ja, ja!\nQué te voy a decir
+4486DC|Gracias,\nmaestro *n
+4486F4|Te estoy\nmuy agradecida
+448710|Me sacaste de mi timidez\ny me llevaste fuera
+44874C|E-enhorabuena...\nmaestro *n
+44876C|¡Ya hay\n*c1Gran Campeón*c0!
+4487A0|Seguro que en el *c2colegio*c0\nse montará un buen revuelo
+4487D4|Eres un fuera de\nserie, en serio
+4487F4|¡Eh, *n!\n¡Lo has logrado!
+448814|¡Ha nacido una estrella!
+448830|¡Un nuevo\n*c1Gran Campeón*c0!
+448860|¡Aquí y ahora!\n¡Aquí y ahora!
+44887C|¡Todos los presentes!\n¡Todos!
+4488A4|¡Enhorabuena de verdad,\njugador *n!
+4488CC|¡Enhorabuena!
+4488DC|...¡Ha conseguido!
+4488F8|¡La tercera\n*c1Carta de Gran Jugador*c0...!
+448930|¡El *c1Dr. NEBU Masters*c0!\n¡El discípulo de Johnny!
+44896C|Como ya les hemos presentado\nuna y otra vez
+4489C0|¡Maestro *n!\n¡Qué guay has estado!
+4489E4|Ah... ¡s-sí!
+4489F8|Con este jaleo\n¡nadie se dará cuenta!
+448A2C|¡Venga, Hitomi\ntambién grita algo!
+448A7C|¡Es de verdad\nmuy fuerte!
+448A9C|¡Qué combate!
+448AB4|¡Así se hace! ¡Así se hace!
+448ACC|¡Jugador *n!
+448AE0|Se dieron un apretón de manos\nfirme, muy firme...
+448B0C|Ahora el campeón de Haneda City\nAkira y...
+448B3C|Y por supuesto, el ganador es...
+448B5C|¡Porque se anuncia ahora!
+448B78|Porque lo siguiente es,\npor supuesto... el ganador
+448BB0|¡Aquí\nparamos un momento!
+448BD0|¡Vamos, vamos!\nLa emoción está bien, pero
+448C00|(Qué hombre eres...\n No hay quien te entienda, Dr. Nebu)
+448C40|(Estoy sin palabras\n líder del *c2Instituto Mushiking*c0)
+448C88|(Vaya...\n hasta aquí todo según el guion)
+448CBC|...¿Eh? ¿Yuko?\n¿Por qué no aplaudes?
+448CF8|¡Ugh... qué...\n¡qué escena tan emotiva!
+448D60|*s1(¿Qué es esta\n emoción que no puedo contener?)
+448D90|*s1(¿Qué es... esto...?)
+448DB0|*s1(Yo... yo...)
+448DCC|¡Es su primer\napretón de manos!
+448DEC|Después del mushibattle...
+448E08|¡Y ahora!\n¡El mismísimo Akira!
+448E28|¡Aquí! ¡Aquí! ¡Aquí!
+448E44|*s1............*s3 *s0Estruja
+448E70|Te lo reconozco*s2...*s0
+448E8C|Pero hoy*s2...*s0\nsolo por ti*s2...
+448EC0|No he dejado de pensar que la fuerza\nes una herramienta que se busca
+448F04|T-todavía Mushiking
+448F1C|¿Qué hará\nAkira?
+448F44|¡Vamos!\n¡En medio de este coro!
+448F60|¡El «coro del apretón»!
+448F7C|En *c2Tech Arena*c0\ndesde que empezó...
+448FAC|¡Oh!\n¡Y ahora aquí!
+448FC8|¡A-pre-tón!*s3 *s1¡A-pre-tón!*s3 *s1\n¡A-pre-tón!*s3 *s1¡A-pre-tón!
+44901C|¡A-pre-tón!
+44902C|¿No estaría mal prometer\nel próximo combate?
+44905C|Ya que has ganado\ndale un apretón al menos una vez
+44908C|No he perdido*s2...*s0\n¿no soy un blandengue, verdad?
+4490C8|¿Y-yo un apretón\ncon un blandengue...?
+4490F0|¡El instante de pedir\nun apretón emocionante!
+449124|¡Del jugador *n\nal jugador Akira...!
+449150|¡Oh!\n¡Aquí! ¡Aquí! ¡Aquí!
+44917C|Solo pensé en que\nquiero volver a luchar contigo
+4491B4|Me lo pasé\nmuy bien en ese combate
+4491DC|N-no me hago el bueno
+4491FC|¡Eh!\n¡No te hagas el bueno!
+449218|Otro día\n¿combatimos de nuevo?
+449244|Solo quería darte las gracias\npor el divertido combate
+449274|Nooo\nNada, Akira
+449294|Tú, que lo tienes todo...\n¿qué quieres de mí?
+4492C8|Ugh...\nA mí, que perdí...
+4492E8|Hoy... bueno...\nGracias por el combate
+449318|¡Ah!
+449334|*s1Ah... ah...
+44934C|¡Que te diviertes\ny por eso te haces fuerte!
+449368|¡Dilo ya, anda!\n¡Que Mushiking es divertido!
+4493A0|¡Eres así de fuerte!
+4493B4|¡Pero aun así tus combates\nme parecían geniales!
+4493F0|Siempre te hemos odiado\npero...
+449428|¡No te hagas\nel duro!
+449444|¡Akiraaa!
+4494C0|Anda\nmira hacia atrás
+4494E0|Tú sabes que Mushiking tiene algo\nque otros no*s3 *s0*y¡tienen!
+44952C|O sea, otra cosa\nque no es la fuerza...
+449554|¡S-sí!\nYo solo tengo... fuerza...
+449580|Tú mismo lo dijiste antes\nque solo tenías fuerza
+4495BC|¿Q-qué...\ndices?
+4495D8|Ya lo sabes, ¿verdad?
+4495FC|Pero\nya estás bien, ¿no?
+44961C|Fue porque yo era más fuerte\ny eso solo es vacío
+44965C|Aunque entonces te hubiera ganado\ny hubieras hecho lo que dije
+44969C|Por eso\nno combatí
+4496C0|E-eso es...
+4496D4|Quizá querías que alguien más fuerte\n*s2...*s0te lo dijera
+449720|«Te equivocas»*s2 *s0\nTe lo dijera
+449748|Quizá querías que\nalguien te lo dijera
+449770|Eso
+449778|¿Yo*s2...*s0la respuesta*s2...?
+4497A0|El Akira de entonces\nquería imponer una respuesta
+4497D8|Gane quien gane
+4497F0|Seguro que habría sido\nalgo vacío
+44981C|Si entonces\nhubiera combatido contigo...
+44984C|Pero no creo que el yo de entonces\nestuviera equivocado
+449890|Quiero combatir*s2...*s0\ncontigo
+4498BC|Al ver el combate\nde hoy lo pensé
+4498E8|Tengo que\ndisculparme con Akira
+44991C|...J-Johnny
+449934|Tu pasión merece\nun aplauso
+44996C|Aunque se haya dirigido\nsolo a ganar...
+4499AC|Era algo magnífico
+4499C4|No, tu pasión por\nMushiking siempre
+4499F8|Fue algo magnífico
+449A10|El combate que\nlibraste hace un momento...
+449A44|Pero\nte aplaudiré
+449A68|Estoy en total desacuerdo con\nla idea de Akira
+449AA8|«Lo único importante es ganar»\n«Mushiking es así»
+449AE4|Akira...\nYo aún sigo...
+449B28|E-esto*s2...*s0 ¿qué*s2...*s0\n¿quién aplaude*s2...*s3 *s0¡Ah!
+449BB4|Nada... no tengo nada...
+449BD4|Ni amigos\nSi no gano... yo...
+449C10|Ni siquiera soy *c1Dr. NEBU Masters*c0\nni discípulo de Johnny
+449C50|Al fin y al cabo, sin fuerza\nsoy un niño engreído
+449C94|Así es, supongo
+449CAC|*s1Ah...\n¿Qué es esto...?
+449CD8|(Aplaudir...)
+449CF4|(¿No es solo un  niñato engreído?)
+449D18|(Si no fuera el número uno...)
+449D38|(Si no fuera tan fuerte...)
+449D5C|(Lo respetábamos y\n lo animábamos)
+449D88|(A Akira)
+449DA0|(Ah, hasta ahora era fuerte...)
+449DC8|(Es que... ¿verdad?)
+449DE0|(O-oye... ¿qué hacemos?)
+449E00|¡Un gran aplauso para\nel subcampeón!
+449E2C|T-todos...
+449E70|¡Es el jugador Akira!
+449E88|Su nivel, incluso en Japón,\nes sin duda de los mejores
+449EC8|De Haneda City... no
+449EE4|Primero\nal que perdió en la final
+449F04|¡Entregamos el premio\nal subcampeón!
+449F28|Si hiciéramos eso\nno bastaría el tiempo
+449F64|Me gustaría premiar\na todos
+449F8C|En realidad querría premiar a todos\nlos participantes de esta Tech Cup
+449FCC|¡Por fin*s1...*s0\npasamos a la ceremonia de entrega!
+44A024|¡Quizá sea un genio!
+44A040|Como dijo el Dr. Nebu...
+44A060|¡Ganó hasta\na Akira...!
+44A084|Ganar a Takuma ya\nera una proeza...
+44A0BC|¡Increíble!\n¡Increíble!
+44A108|¡El jugador *n\nlo ha conseguido!
+44A148|Apareció de repente\nen Haneda City
+44A17C|Ni los veteranos\nni nadie más
+44A1A0|Ni el «Caballero de la remontada»\nTakuma
+44A1CC|Quien se la llevó no fue\nel mejor luchador, Akira
+44A204|¡La Tech Cup de *c2Tech Arena*c0!
+44A22C|La más difícil de conseguir\nde Haneda City
+44A270|¡Y ahora, nada menos que...!
+44A290|¡Guau!\nParece mentira*s1...*s0
+44A2B4|¡De verdad!\n¿¡De verdad!?
+44A2DC|¡Lo he conseguidooo!
+44A2F8|¿He... perdido?
+44A30C|¿Y-yo? ¿¡He perdido yo!?
+44A32C|¡Gané!\n¡He ganado!
+44A344|¡Sííí*s1............\n..........*s0, sí!
+44A388|Qué remedio\nme queda...
+44A3A4|(¡No me llaméis\n *c1Dr. NEBU Masters*c0!)
+44A3E0|(Solo cuando os conviene)
+44A3F4|¡El gesto de victoria\nes...!
+44A420|Bueno... yo hasta ahora...\nesto...
+44A45C|E-esa voz es...
+44A478|Pero decir «¿combatimos otra vez?»\nno estaría mal, ¿no?
+44A4B4|Así que... ¿vale?\nUn apretón al menos una vez
+44A4E0|No he perdido*s2...*s0\n¿no soy una blanda, verdad?
+44A520|*s2...Pues
+44A534|Yo... bueno...\nEl combate fue divertido, ¿verdad?
+44A56C|¡Ah! ¡No!\nNo es eso...
+44A594|La próxima\n¿combatimos de nuevo*s2...*s0?
+44A5C4|Fue divertido...\nasí que es un agradecimiento
+44A5F8|Je, je\nTras el combate...
+44A614|¡Y-yo! ¡¿He ganado?!\n¿¡He ganado!?
+44A63C|¡Guau*s1............\n..........gané!
+44A6D0|¡Es el rival más fuerte y grande\npara llegar a ser *c1GC*c0!
+44A714|Entonces... vamos
+44A730|Antes del combate\nprepárate bien
+44A768|¡El mushibattler más fuerte\nde Haneda City!
+44A790|Quien nos espera es sin duda\nel auténtico...
+44A7D0|*s2....*s0\n¡Ya llegó!
+44A958|Además usa muy bien\nlos movimientos especiales
+44A998|Suele usar bichos con\nnúmeros de fuerza altos
+44A9CC|Pero los fuertes que\nsalen en este torneo...
+44A9FC|Usa los bichos que\nmás te gusten, *n*k1
+44AA48|¡No hay ninguna\nrestricción!
+44AA74|La fuerza del bicho\nde la carta
+44AA90|«Sin distinción»\nes que
+44AAB0|¿Quieres que te explique\n«sin distinción»?
+44AAD8|¡Es «sin distinción»!
+44ABF4|¿No vas a\nsalir?
+44AD4C|(¡Qué voz tan grande!)
+44AD68|(¡Ah, ah, ah!)
+44AD7C|¡He ganado yo!
+44AD94|*y¡Ay, perdí!
+44ADA8|¡Guau!
+44ADBC|(Sigue siendo igual\nde retorcido...)
+44ADF0|(Ay...)
+44AE04|Si te desanimas tan rápido\nno tiene gracia molestarte
+44AE3C|Últimamente ni Noboru\nse me acerca...
+44AE78|(¿Está siendo amable?)
+44AE98|(Takeru...)
+44AEB0|¡Así parece que\nyo te estoy fastidiando!
+44AEE4|Chasquido...\nNo pongas esa cara de pena
+44AF14|Tienes méritos para ser\nuno de los tres fuertes
+44AF48|Yo también soy el número uno\ndel *c2parque marino*c0
+44AF7C|¡Es el momento\ndel *c1Dr. NEBU Masters*c0!
+44AFB4|Je, je, je...\nPrimero, uno de los tres fuertes
+44B22C|(Sí\n quizá fue un comentario de más)
+44B254|(Ja*s3 *s0, ja, ja\n aquello del Dr. Nebu...)
+44B288|¡A mí también\nllámeme genio!
+44B2AC|Si sigo así y gano\ncon un bicho pequeño
+44B2DC|¡Gané con un escarabajo pequeño!\n¡Dr. Nebu!
+44B304|¡He ganado!\n¡He ganado!
+44B334|(Ugh...\n ¿¡Cuántas victorias lleva!?)
+44B3B8|¡Y además, el capítulo cuatro!
+44B454|(Por cierto, Kumagoro\n era de Yamagata, ¿no?)
+44B4B0|¡Si eres tú, a esos dos los vences\ny quizá ganes el torneo!
+44B4F0|¡Otro fuerte\nque aparece!
+44B518|K-Kumagoro...
+44B534|*y¡Uf!\n¡He perdido!
+44B558|¡He ganado!
+44B564|(Mi hermano...\n hace como que no le importa)
+44B594|(¡Pensé que por un momento\n me animaba!)
+44B5D4|¡No te acostumbres\na perder!
+44B600|¡Ya te daré yo\nuna derrota dura!
+44B634|¡No pierdas!
+44B640|¡Q-qué te pasa!
+44B650|Oye, *n
+44B65C|Por hoy\nlo dejamos aquí
+44B684|Vale, vale\nVale
+44B6AC|Ugh...\n¿Otro bofetón?
+44B6CC|¿Qué?\n¿Te has despejado un poco?
+44B6F8|...Ah
+44B71C|¡En serio!\n¡Un golpe en la mejilla...!
+44B73C|*s1¡Maldición!\n¡Pues entonces...!
+44B75C|Una vez, no\n¡Dos veces...!
+44B784|Qué... ugh...
+44B79C|¡Bien!\n¡Victoria sobre Takeru!
+44BA84|(No soy *c1Dr. NEBU Masters*c0\n pero bueno...)
+44BAC4|(Usar escarabajos pequeños)
+44BAE0|¡Atraviesa este torneo\ncon un escarabajo pequeño!
+44BB14|Si fuera *c1Dr. NEBU Masters*c0

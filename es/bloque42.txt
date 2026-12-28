@@ -1,0 +1,307 @@
+40D9BC|Necesitamos dos cartas:\nla 140 y la 160, ¿no?
+40DD88|¡Otra vez, un gran\naplauso!
+40DF74|¡Oooh, vaya!\n¡Qué bonita estampa!
+40DFBC|¡...pero qué!\n¡Haz lo que quieras!
+40DFD8|....Grrr
+40E0F4|¿Qué es eso de\nDr. NEBU Masters?
+40E1B8|¿Qu*s3 *s0Qu*s3 *s0Qué*s2...*s0\n¿Qué dices, tú?
+40E508|Ya es su segundo GP,\no sea...
+40E57C|¡Otro gran\naplauso, por favor!
+40E5BC|Esta rabia*s2...*s0 la desquitaré\nen el próximo torneo.
+40E698|Perdí mi racha en el\ntorneo del parque marino...
+40E800|¡I-imposible!
+40E814|¡G-gaah...!
+40E848|Eh, Dr. NEBU Masters
+40E8A8|¡T-todavía no!
+40EB38|¡Somos unos perdedores, vaya!
+40EB74|Y es que nosotros\nsomos GP
+40ECFC|¡He ganado!\n¡Ahora, la final!
+40ED2C|(Ah...)
+40ED3C|Eh... esto...\nEncantada
+40ED7C|(¡Si no la ha criado\n el Dr. Black!)
+40EE80|¡Bien hecho,\njovencita!
+40EFAC|¡La jovencita pasa\na semifinales!
+40F048|¡Eh!
+40F06C|¡Bien!\n¡Segunda ronda superada!
+40F0D4|¡Eh!\n¡Dr. NEBU Masters!
+40F204|¡Y encima, el capítulo 2!
+40F280|¡Uaaa!\n¡¿Pierdo en la primera?!
+40F3C8|¡Bien!\n¡Primera ronda superada!
+40F454| «Esto fue, de hecho,\n  la final»
+40F480|¡Chocar de buenas a primeras\nes de lo más dramático!
+40F53C|¡Sí!\n¡Campeón del Parque Marino!
+40F578|¡Con toda la concentración\nen cada combate!
+40F998|Sea como sea, Akira\naunque venga ahora, no entra
+40F9CC|Como se inscribe el mismo día,\nhay que llegar pronto o no entras
+40FB1C|¿Qué dices, Ryota?
+40FBF4|¡Aquí, en el parque marino,\ncomienza el torneo oficial!
+40FC84|Mejor confirma con el personal\ny luego te inscribes
+40FCBC|Quien piense participar\nen un torneo oficial
+40FCE4|Esto varía según la tienda\ny según el torneo
+40FD28|Hay torneos en los que\nte inscribes el mismo día
+40FD50|Torneos donde hay que inscribirse\nantes de que empiece, y
+40FD90|Los torneos oficiales de Mushiking
+40FDA8|Así es, Ryota
+40FDC0|Era inscripción\nel mismo día, ¿eh?
+40FDDC|No es de inscribirse\nen el torneo con antelación
+40FE10|Aun así,\nen este parque marino
+40FE64|Dr. NEBU Masters sí\nque es de fiar
+4100DC|...Perdón.
+4100EC|...¡Pero qué\n...pero qué tipo!
+4102A0|Aquí...\nEste parque marino
+4102E4|¡Para!
+4102F0|*s3...*s0\n¡¿Qué has dicho?!
+410470|¡Vamos a juego!
+410480|Hola, a todos
+4104A4|*n tenía\nrazón en lo del otro día
+4104EC|...No, da igual
+4105C0|¡Yo también!
+4105D0|¡Hoy vengo\ncon muchas ganas!
+410C3C|¡He ganado!\n¡Ya estoy en la final!
+410CC4|¡Bien!\n¡Segunda ronda superada!
+410D00|¡Buaa!\n¡Perdí en la primera ronda...!
+410D3C|¡Vamos!\n¡Primera ronda superada!
+410D70|¡Eso conduce a ganar\nel parque marino!
+42D7B8|¡Cuando quieras!
+42D7C8|No, no
+42D7D4|Jejeje
+42D7E0|B-bien, ¡a por ello!
+42D7FC|¡El camino de *n*k1 al\n*c1Campeón Máximo*c0!
+42D830|Y ahora es cuando empieza
+42D854|(Yo ya no*s2...*s0*y huiré más!)
+42D880|(¡Esperad! ¡Esperad! ¡Esperad!\n Yo ya no...)
+42D8B8|Ganaste dos torneos,\n¡ten más confianza!
+42D8F8|¡Venga, espabila!\n*n*k1
+42D918|Bueno, es verdad\n¡has ganado dos torneos!
+42D94C|¡Ja, ja, qué fiable!
+42D968|Pero ten cuidado,\n¡aquí todos son muy fuertes!
+42D9B0|Ya que estamos\nluchemos aquí
+42D9E0|(¡Machacaré a *n en el\n próximo torneo!)
+42DA1C|(F-fiu*s2...*s0 ya estoy calmado)
+42DA4C|(Derrotaré a su discípulo...\n ¡y sacaré a Johnny a rastras!)
+42DA8C|(É-él es...\n ¡el discípulo de J-Johnny!)
+42DAC0|(¡A *n\n lo derrotaré seguro!)
+42DAE8|(...Lo derrotaré\n en el próximo torneo...)
+42DB1C|(T-todo esto*s2...*s0\n ¡es culpa suya!)
+42DB50|(Uuuf...)
+42DB64|(¡¿Yo, el campeón invicto,\n ando así a escondidas?!)
+42DBC4|¿Adónde habrá ido...?
+42DBE0|Vaya\nno veo a Akira
+42DBFC|(É-es él...)
+42DC20|(¡Me da miedo perder contra él!)
+42DC44|(¡M-me da miedo!\n ¡Me da miedo perder!)
+42DC6C|¡Brrr!
+42DC78|(É-él ya está aquí\n para derrotarme...)
+42DCBC|(¡*n, que además es\n discípulo de Johnny!)
+42DCE4|(¡*c1Dr. NEBU Masters*c0!)
+42DD0C|(E-está aquí*s2...*s0 detrás*s2...*s0\n detrás de mí...)
+42DD58|¡Brrr!
+42DD60|(Contra el legendario Johnny\n perder no me daba miedo)
+42DDA4|(Por eso yo, con Johnny...\n quería luchar contra Johnny)
+42DDE8|(¡M-me da miedo...!\n ¡Me da miedo perder!)
+42DE18|(Y sin embargo*s2...*s0\n estoy muerto de inquietud)
+42DE5C|(¡Soy el más fuerte en\n Haneda City!)
+42DE8C|(Desde entonces, ni una derrota)
+42DEAC|(Aquí mismo...\n seré el *c1Campeón Máximo*c0 y)
+42DEF0|Por cierto, ¿adónde\nhabrá ido Akira?...
+42DF2C|¡Oh! ¿¡De verdad!?
+42DF44|...O sea que seguro\n¡aquí también habrá torneo!
+42DF80|Las obras\nya han terminado...
+42DFA0|Sí, hasta hace poco\nestaban de reformas, pero
+42DFD8|*c2Tech Arena*c0*s2...*s0 ¿se llamaba así?
+42E008|¡Ah! Esto es...
+42E020|(Se siente distinto de\n siempre. ¿Adónde irá...?)
+42E064|(Ese de ahí*s2...*s0\n ¿no es Akira?)
+42E0A8|Ese es el significado
+42E0BC|tarde o temprano\nte lo cobrarán
+42E0D8|si no haces más que\nmolestar a los demás
+42E0FC|Por muy importante que seas,\nsi vas por libre
+42E124|Pues esto es...
+42E138|«El soberbio poco dura»
+42E158|«El soberbio poco dura»\n...eso es lo que
+42E188|¡Muy bien! *n*k1\nlo entiende perfectamente
+42E1B8|Yo todavía\nestoy muy verde...
+42E1D4|«El soberbio poco dura»,\ndiciendo eso...
+42E204|¡y no vayas pensando eso!
+42E21C|Si te subes aquí a la parra\n«¡El campeón es genial!»
+42E254|¡Ni hablar, ni hablar!
+42E264|¡*c1GC*c0 *c1Dr. NEBU Masters*c0!\nSuena genial
+42E2A8|Si ganas el próximo torneo\nserás *c1Campeón Máximo*c0
+42E2E0|¡Segunda *c1carta GP*c0 conseguida!\nVaya, vaya
+42E30C|Últimamente *n*k1\nes un ídolo en clase
+42E354|¡Buena idea!
+42E368|Mmm\n¿adónde habrá ido Akira?
+42E390|¿¡Eh!?\n¿Eso es verdad?
+42E3B0|Creo*s2...*s0\nque en *c2Tech Arena*c0, ¿no?
+42E3E0|(Oye, ese de ahí...\n ¿no es Akira?)
+42E418|Qué va,\nyo aún me falta...
+42E4A4|No muy bien
+42E4B0|Estoy en racha
+42E4C0|Entrenarás hasta\nhartarte
+42E4E8|Cuando te quedes sin monedas\nven aquí cuando quieras
+42E51C|¿Basta con dejarlo\nconfigurado?
+42E53C|Bueno, por ahora...\npara el torneo de *c2Tech Arena*c0
+42E574|Eso es
+42E588|¡Esto será una gran ayuda\npara el torneo!
+42E5C0|¡Guau... increíble!
+42E5D8|Johnny imita el estilo de todos\ny lucha contra ti
+42E624|Eso es todo, más o menos\nen cuanto a los rivales...
+42E658| *c2- Combate contra\n  todo tipo de rivales
+42E684| *c2- No gastas monedas\n *c2- No salen cartas Mushiking
+42E6C8|Lo especial de esta máquina...
+42E6E8|(¡E-escúchame,\n Johnny!)
+42E70C|Bien, toca explicar\ncómo se usa esta máquina
+42E744|Eh, bueno, es que\nfue cosa de Noboru...
+42E770|El mejor discípulo\nde Johnny... ¡por eso!
+42E79C|Sí, claro.\nPorque *n*k2 es...
+42E7C8|¿D-de verdad?
+42E7E0|Desde ahora, *n*k2\ntambién puede usarla
+42E804|Hasta ahora solo\nla usaba Johnny, pero
+42E844|(A veces no entiendo\n cómo es Johnny...)
+42E880|(¡S-se llama a sí mismo\n legendario Mushibattler...)
+42E8BC|*s2...*s0 Es broma,\n¡ja, ja, ja!
+42E8DC|¡Era porque entrenaba\nen secreto...!
+42E914|¡Je, je! ¿Impresionante?\nEl secreto del legendario Johnny
+42E94C|¡Guau!\nQué pasada
+42E960|En todo el mundo\nsolo hay una, aquí
+42E98C|Por*s3 *s0eso*s3 *s0es*s3 *s0\nespecial
+42E9C0|P-pero las máquinas Mushiking\n¡solo están en salas de juegos!
+42EA04|¡Una máquina Mushiking!
+42EA1C|¡Una especial!
+42EA30|¡Hay una máquina Mushiking\nespecial!
+42EA60|Je\nEn esta tienda de campaña
+42EA7C|¿Qué*s2...*s0\n¿Estás de camping?
+42EAA8|*c2El escondite de Johnny*c0
+42EAC4|E-esto es...
+42EAD8|Salgamos un momento
+42EAFC|¿De verdad quieres\nser discípulo de Johnny?
+42EB2C|*s2...*s0.\nEntonces, ya puestos...
+42EB58|(Uf, uf... qué apuro)
+42EB8C|¡Era verdad!
+42EBA4|Así que el rumor\nde que es discípulo de Johnny...
+42EBD0|¡Quien habla con Johnny\nes *c1Dr. NEBU Masters*c0!
+42EC14|(*n*k1...\n ¡Todos nos miran!)
+42EC5C|Y como dije eso,\nse corrió ese rumor
+42ED50|No*s3 *s0*y¡no me callo!
+42ED70|Noboru malinterpretó\nlo que hablé con Johnny..
+42EDB4|Bueno*s2...*s0 esto*s2...*s0\nes que
+42EDE4|*n*k2\nes mi discípulo..., dicen
+42EE10|Jaja, pero por ahí\nno se habla de otra cosa
+42EE44|¡B-basta ya!\n¡No se burle de mí!
+42EE68|¿J-Johnny?\nDiscípulo... ¿y eso...?
+42EE94|No te preocupes\nmi discípulo *n*k2
+42EEC8|Bueno, a todos nos\ntoca un mal día
+42EF10|Cuando el discípulo\nestá en racha
+42EF28|¡Oh, qué fiable!\nJohnny está orgulloso
+42EF68|¿Y qué tal\nte va últimamente?
+42EF90|(Solo me he\n sorprendido...)
+42EFB8|(No, eso solo fue...)
+42EFE4|¡Ja, ja, qué animados\nestáis siempre!
+42F014|¡Jo*s3 *s0Johnny!
+42F030|*y¡Uah!
+42F044|*s1H o l a...
+42F05C|(¡Johnny!\n ¿Me estás escuchando?)
+42F090|Eh, no, verá\nesto es de Noboru...
+42F0D4|(Se dice a sí mismo\n legendario Mushibattler...)
+42F110|Aquí...
+42F120|(¡Ay, ay, qué apuro!)
+42F154|Y como dije eso,\nse corrió el rumor de golpe
+42F198|Noboru malinterpretó\nmi charla con Johnny..
+42F1E4|Eh*s2 *s0no\nes que*s2 *s0eso*s2...
+42F210|¡B-basta!\n¡Deje de burlarse!
+42F238|(No, eso\n más que animado...)
+42F264|*y¡Aaay!
+42F2D8|Parece divertido
+42F2E4|Parece aburrido
+42F2F4|Entendido
+42F304|¿Podré?
+42F314|¡Eso no es cierto!\n¡A luchar!
+42F330|Y*s2...*s0\n¡esta vez también gano yo!
+42F36C|¡Si eres tan listo\nganarás cada vez!
+42F3A4|Retarme a un combate\nque perderás
+42F3C8|Je, je, los humanos\nsiempre son tan necios
+42F400|¡Rey Kuwa, a luchar!
+42F414|¡D-doctor Nebu\nperdón, bicho!
+42F43C|¡Rey Mushi, espera!
+42F450|Yo también\nvoy, Honey
+42F468|¡Eh!\n¿Adónde vas de repente, Kuwa?
+42F4A0|¡H-hiii!\n¡Vamos rápido, bicho!
+42F4C0|*s1N...no puede ser...*s3 *s0\n*y¡otra vez el Rey Mushi!
+42F4F4|V*s3 *s0vamos\n*y¡rápido, bicho!
+42F51C|¿Qué?*s3 *s0¿Qué te pasa, Mushi, Kuwa?\nAntes no querías ir...
+42F55C|R-Rey Kuwa... vamos ya a la\n*c2sala de juegos Tashiro*c0, bicho
+42F59C|¡Glups!
+42F5AC|¿Alguien\nse lo ha comido?
+42F5D8|¡Mi pudin\nde la nevera ha desaparecido!
+42F60C|¡E-el Rey Kuwa es\nmás tonto, bicho!
+42F630|¡Porque el Rey Mushi\nes tonto, Kuwa!
+42F64C|Pero, ¿por qué\nse ríen todos, bicho?
+42F674|Honey estudiará más\ny será gracioso, Honey
+42F6A8|Je, je, los senpai\nsiempre son graciosos, Honey
+42F6DC|A estos dos les sienta\nmucho mejor ser graciosos
+42F710|Ja, ja\nes cierto
+42F72C|...Pfff
+42F750|¡Mientras como tarta, bicho,\nhago feliz a los niños!
+42F794|Eso no lo entiendo\nen absoluto, bicho
+42F7B8|¡La tarta no es trabajo, Kuwa!\n¿Lo entiendes, Kuwa?
+42F7F0|Si no es en unos almacenes*s2...*s0\n¡no venden tarta, bicho!
+42F82C|¿Por qué, Kuwa?
+42F840|Rey Kuwa,\n¡aquí mejor no, bicho!
+42F860|Mmm...\n*c2sala de juegos Tashiro*c0...
+42F890|¡Me*s3 *s0me alaban!\nQué contento, Honey
+42F8C0|Ja, ja, es verdad\nclaro que también agradezco a Honey
+42F8F8|¡Siempre me esfuerzo\npor todos, Honey!
+42F92C|¡Ah, Dr. Nebu!\n¡Agradézcame a mí, Honey!
+42F968|Por eso estoy muy agradecido\nal Rey Mushi y al Rey Kuwa
+42F9AC|Hacen tonterías, estallan risas\ny los niños se alegran
+42F9EC|Me ha ayudado mucho\ncon esto, donde vayáis los dos
+42FA28|Sí, gracias a ti\nGracias, *n*k1
+42FA50|El Rey Kuwa parece\nestar ya curado
+42FA9C|¡Elegimos esta, Kuwa!
+42FAB0|¿Adónde\ndebo ir ahora, bicho?
+42FB18|Parecía engreído\nno transmitía diversión
+42FB58|El Rey Kuwa de antes\nno me gustaba mucho
+42FB8C|Ryota,\n¿tú qué pensaste?
+42FBAC|*n*k1\ntiene un sentido poco común
+42FBD8|¿Eh... eso?
+42FBF0|Y quiero que otros niños\nse diviertan también
+42FC28|*n*k1,\nRyota
+42FC40|Por eso no basta con\nser listo
+42FC78|Es un robot escarabajo\ncreado para alegrar a todos
+42FCB4|Verdad, el Rey Mushi\ny el Rey Kuwa...
+42FCD8|(¿¡R-robots!?)
+42FCF8|(¡La vida!)
+42FD0C|Una vida de tonto*s2...*s0\nes dura*s2....
+42FD50|Al volver, habrá que mejorarle\nla cabeza al Rey Mushi
+42FD8C|¡Uf, así no puedo revisar\nel ordenador del Rey Kuwa!
+42FDC8|Je, je, como esperaba\ntú no eres rival
+42FDFC|¡Uaa!\n¡El Rey Kuwa es fuerte! ¡Perdí!
+42FE20|¿El Rey Kuwa de antes era divertido\ny emocionante?
+42FE64|Mmm\nEntonces, *n*k1
+42FE80|¿Eso\nes malo?
+42FE9C|Ser listo suele\nser mejor, ¿no?
+42FEE0|¡Ah, claro! Por eso era\ntan listo
+42FF18|Pero esta vez el Rey Kuwa\nlo usaba al revés
+42FF58|El grande sirve para\npensar cosas divertidas
+42FF94|¿Para qué sirve\nel grande?
+42FFB8|Y con el pequeño\npiensa cosas difíciles
+42FFEC|Uno pequeño... y uno grande
+430000|Uno grande
+430010|Pues... el Rey Mushi y el Rey Kuwa\ntienen dos ordenadores dentro
+430058|¿Qué ocurre?
+430080|Clic clic...\nClic clic clic...*s3 *s0¡Listo!
+4300B8|¡G-gracias, *n*k1!\nLo revisaré enseguida
+4300EC|(Se ha cortocircuitado...)
+43010C|(Ay, el Rey Kuwa...)
+430124|    Pshh pshh...
+430140|     Piii zzz\n     Piii zzz
+430174|*s1T*s3 *s1Teóricamente... yo...\nperder... jamás...
+4301B8|*s1¿Qué...?\nI-imposible...
+4301E0|¡Vaya! ¡Eres el mejor\ndiscípulo de Johnny!
+430218|¡Allá voy!\n¡A luchar!
+43022C|¡Cuando quieras!
+430240|¡Te pondré\na prueba!
+430258|Entonces\nel mejor discípulo de Johnny...
+430288|Solo el legendario Johnny\npuede ya ganarme
+4302C8|Je, je\nno me subestimes
+4302F0|Si eres tan listo\nseguro luchas bien, ¿eh?

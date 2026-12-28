@@ -1,0 +1,374 @@
+3B17F4|Buscáis *c2la mansión de Black*c0,\n¿verdad?
+3B1830|Ji, ji, ji, ji
+3B1840|Mmm...\nEstamos sin salida
+3B1860|También he preguntado en otras\nsecciones, pero nadie lo sabe
+3B1898|Mmm...\nNada de nada
+3B18B4|¿Qué tal?\n¿Alguna pista?
+3B18D8|     *s1*c2- Una hora después -
+3B18FC|Pero...\nParece difícil...
+3B1920|Bueno\nPero acabamos de empezar
+3B193C|¡Qué!\n¡Qué antipático!
+3B1958|Ah..
+3B1964|...No lo sé
+3B1978|Oye, tú, ¿sabes dónde está\nla casa de Doctor Black?
+3B19C4|¡Pues vamos ya\nal interrogatorio!
+3B19E8|J-ja, ja...\n(¡Todos conocen a Doctor Black!)
+3B1A20|Ja, ja\n(¡Y ni siquiera tenemos foto!)
+3B1A50|¡Es\n*s1fa-bu-lo-so!
+3B1A70|¡Como\nen una serie policíaca!
+3B1A9C|Eso de «¿conoce al hombre\nde esta foto?»
+3B1AD0|¡Es que ahora nos toca\nhacer interrogatorios y todo!
+3B1B14|*s1...¿Q*s3 *s0ué?
+3B1B30|¡De policía!\n*s1¡Po-li-cí-a*s0!
+3B1B4C|¿Eh?\n¿De qué?
+3B1B5C|¡Yo\nlo admiraba!
+3B1B78|¡¿Y-Yuko?!
+3B1B90|Ji, ji...
+3B1BA0|Oye\nYuk*s1...*s3 *s0¡Ah!
+3B1BC8|Esto se está\ncomplicando
+3B1BF4|Mmm
+3B1BFC|¡Aquí solo queda interrogar\na todo el mundo!
+3B1C38|Hemos venido a *c2Haneda Land*c0, pero...\n¿cómo lo buscaremos?
+3B1C84|Así que
+3B1C94|(Uf... qué problema)
+3B1CB0|E-esto... ¿Será que...\n¿yo?
+3B1CD8|¡Ay!\n...He perdido
+3B1CF4|(¡Ryota, tonto!)
+3B1D14|*s2...*s0Nada\nde nada
+3B1D44|Así que\nnosotros
+3B1DC4|Quiero huir
+3B1DD4|Claro
+3B1DE4|Vamos\nal *c2laboratorio Mushiking*c0
+3B1E08|Sí, vale
+3B1E18|Ahora solo falta informar\nal Dr. Nebu
+3B1E48|Ah, ah... Yo tampoco esperaba\nque saliera tan bien
+3B1E8C|Ah, ah... ¡Era Doctor Black,\ncomo pensaba!
+3B1EC0|Ah, ah... Parece que\nhemos escapado bien
+3B1F04|¡Vendedor de periódicos!\n¡¿Dónde está el vendedor?!
+3B1F30|P-perdón la espera*s2....*s0\n¿Eh?
+3B1F60|*s3 *s0*y¡¿Cómo?! ¡¿Una *c1carta rara*c0?!\n¡Me suscribo! ¡Quieto ahí!
+3B2004|¿V-vendedor de periódicos?*s2...*s0Uf\n¡No quiero! ¡Ya tengo!
+3B206C|(*s1...*s0Sí\n Probemos)
+3B2098|(Pero es mejor que nada\n ¡Probemos!)
+3B20D0|(¿Eh? ¿Con eso\n nos abrirá la puerta?)
+3B2108|Cuchicheo\nCuchicheo
+3B2124|(¡Ya sé! ¿Y si hacemos esto?\n Vosotros dos, un momento)
+3B2168|(Mmm\n ¿Habrá alguna idea?)
+3B2194|(Sí\n No nos abre la puerta)
+3B21BC|(Pero si no lo vemos en persona\n no podemos confirmarlo)
+3B2200|(J-ja, ja...\n Parece que se ha confundido)
+3B2234|¡Por favor!\n¡Te lo suplico!
+3B2254|¡Pero solo un poco más!\n¡Perdón, casero!
+3B228C|¡Tengo la culpa!\n¡Yo, que no pago el alquiler!
+3B22CC|*y¡Piedad!\n¡Espera! ¡Espera, por favor!
+3B22FC|(Pues\n normalmente decir «espera»...)
+3B2328|(Por cierto\n ¿qué es lo de «esperar»...?)
+3B2350|(¡Es verdad!\n ¡Entonces era aquí!)
+3B2380|(¡Es la voz de Doctor Black!)
+3B239C|*s1Solo un poco más...*s3 *s1\n¿Puedes esperar?
+3B23CC|*s1...Perdón\nSolo un poco más
+3B23EC|(¡Se oye algo\n dentro del edificio!)
+3B2414|(¿Se habrá ido corriendo\n a otro sitio?)
+3B244C|(Mmm, no responde)
+3B2468|*s1..............Silencio
+3B2490|(¡«Lo sabía»!)
+3B24AC|(*s1....*s3 \n *s0Lo sabía, ¿s-será?)
+3B24E4|(¡T-te pasas!\n ¡Te pasas!)
+3B2504|(¡Ay, Yu-Yu-Yu-Yuko!)
+3B2524|¡Pum, pum, pum, pum!\n¡Pum, pum, pum, pum, pum!
+3B255C|¡Pum, pum!\n¡Pum, pum!
+3B2584|(¡Qué dices!\n Aquí hay que ir a por todas)
+3B25B8|(Quizá\n no sea aquí...)
+3B25D8|(N-no responde)
+3B25F0|Silencio...
+3B2600|Toc, toc, toc
+3B2610|(S-sí)
+3B2620|(S-sí)
+3B2630|Es casa de alguien*s2...*s0\n¿Llamamos primero?
+3B2660|P-primero*s1...*s3 *s0\ncomprobemos
+3B2694|¿Q-qué hacemos?
+3B26A8|Una antena enorme... ¿Entonces\nes *c2la mansión de Doctor Black*c0?
+3B26F8|*y¡\nE-esto es*s1...*s3 *s0una puerta?
+3B2728|¡*n*k1!\n¡Yuko!
+3B2740|Qué va, por aquí no hay\npuertas*s1...*s3 *s0¿Eh?
+3B277C|¿Una puerta cerrándose?
+3B2798|Pero me ha parecido\noír un «¡pam!»...
+3B27D0|Qué raro... Seguro que\ncorría hacia aquí...
+3B2808|N-no está\n...Doctor Black
+3B283C|Nosotros, bueno*s2...*s0 el Dr. Nebu\nnos lo pidió... ¡Perdónenos!
+3B2888|¡D-Doctor Black!\n¡Hay una razón! ¡Una razón!
+3B28C4|(¡Uaah!)
+3B28D4|(¡Y-ya no llegamos!)
+3B28F4|(¡Hay que\n esconderse como sea!)
+3B2918|(¡¿Q-qué?! ¡¿Por qué?!)
+3B293C|(¡¿Se ha enterado de que buscamos\n *c2la mansión de Doctor Black*c0?!)
+3B2980|(*y¡¿Qué?! ¡¿Nosotros,\n por encargo del Dr. Nebu...?!)
+3B29C0|(¡V-viene corriendo\n hacia aquí!)
+3B29F0|(¡¿S*s2 *s0sale corriendo de pronto?!\n ¡¿Por qué?!)
+3B2A28|(¿Por qué... nos escondemos\n tras el muro*s1...*s3 *s0¡ah!)
+3B2A68|(Oye, Doctor Black\n mira raro a todos lados, ¿no?)
+3B2AAC|(Ah, ya... Perdona\n Pero pensé que me moría)
+3B2AE8|(¡Ay! ¡Qué tonta!\n ¡Doctor Black nos descubrirá!)
+3B2B20|¡Es v-verdad!... Mmf, mmf\n(¡M-me ahogas, Yuko!)
+3B2B68|(¡Ah! O-oye\n ¿ese no es Doctor Black?)
+3B2B9C|¿Q-qué pasa,\n*n*k1?
+3B2BB8|¡Aaah!
+3B2BC4|Busquemos *c2la mansión\nde Black*c0*s1...
+3B2BFC|Venga\nÁnimo...
+3B2C1C|Je, je*s2...*s0\nGracias
+3B2C3C|*n*k2*s2...
+3B2C4C|Pero no soporto ver que\nregañen solo a Yuko
+3B2C88|Claro que no quiero\nque me regañen, y quiero huir...
+3B2CC0|P-pero\nno huiré
+3B2CFC|Ah*s2...
+3B2D0C|Pero si no encontramos\n*c2la mansión de Black*c0...
+3B2D54|*y¡Qué golpe! ¡No creía a *n*k1\ncapaz de ser tan cruel...!
+3B2D8C|*s0¡¿Eh?!
+3B2D98|Ja, ja*s1...
+3B2DA8|Ji, ji, ji
+3B2DC0|Quizá sea cierto\nEstaba muy desmejorado, ¿no?
+3B2E00|Si otra vez lo cubren de *c1tomate*c0\nquizá se enfade...
+3B2E48|Pero nunca se sabe...
+3B2E64|Pero el Dr. Nebu es amable\nY creo que no haría eso
+3B2EA4|Claro que me da miedo\nque nos regañen, pero iremos juntos
+3B2EEC|¡N-no haría eso!\n*n*k1, ¿verdad?
+3B2F1C|Así que si no quieres que\nte regañen, huid vosotros
+3B2F60|Además fui yo quien propuso\nbuscar *c2la mansión de Black*c0
+3B2FA8|Es que\nno hay otra
+3B2FC4|Qué valiente
+3B2FD8|Ah...\nNo... esto...
+3B2FFC|(Mirada fulminante)
+3B3008|Yuko es\ntodo un hombre
+3B3024|¡Pero primero hay que\nencontrar *c2la mansión de Black*c0!
+3B3070|Con lo que nos pidió...\nQuizá se enfade
+3B30A8|Si no lo encontramos,\n¿qué le decimos al Dr. Nebu*s2...?
+3B30EC|Aunque lo digas, no hay\notras pistas, no hay remedio
+3B3130|¿De verdad estará *c2la mansión de\nBlack*c0 por aquí cerca?
+3B3174|Hemos llegado al *c2laboratorio*c0,\npero...
+3B31A4|Vamos al *c2laboratorio\nMushiking*c0
+3B31D0|Ah, ah... Parece que\nhemos escapado bien
+3B31FC|(Pero es mejor que nada\n ¡Probemos!)
+3B3234|(Pues\n así no nos abrirá la puerta...)
+3B3274|(¿Qué es «esperar»...?)
+3B3294|(¿No se oye algo\n dentro del edificio?)
+3B32C0|(¡Aaah\n Yu-Yu-Yu-Yuko!)
+3B32E8|(N-no responde)
+3B3334|Pero me ha parecido oír\nun «¡pam!»...
+3B3384|(Mira raro\n a su alrededor...)
+3B33C0|¡Uaaa!
+3B33CC|Busquemos *c2la mansión\nde Black*c0*s1...
+3B3400|Venga\nÁnimo
+3B341C|Pero no soporto ver que\nregañen solo a Yuko
+3B3458|Claro que\nno quiero que me regañen...
+3B3480|P-pero\nno huiré
+3B349C|*s0¡¿Eh?!
+3B34AC|Ji, ji*s1...
+3B3528|*c2La mansión de Doctor Black*c0*s3 *s0
+3B3550|Pues\nclaro
+3B356C|¿Eh?\n¿Adónde vamos?
+3B3584|Bueno*s2...*s0vamos\nnosotros también
+3B35B0|Tranquilo\nSeguro
+3B35C8|Se ha ido...
+3B35E4|Ah, Dr. Nebu...
+3B3614|¡Hasta luego!
+3B3654|¡S-si es así, hay que darse prisa!
+3B3680|*s3 *s0*y¡¿D-de verdad?!
+3B36A0|¡Lo hemos encontrado!
+3B36B8|Verá, Dr. Nebu, en realidad\nacabamos de ver *c2la mansión de...*c0
+3B3708|Pues quizá lo mejor sea ir\na *c2la mansión de Doctor Black*c0
+3B3750|Pues...
+3B375C|¡*n*k1!\n¿Tú qué crees que hacemos?
+3B378C|¡Pero ahora lo importante\nes el archivo! ¡Ay! *s3 *s0¿Qué hago?
+3B37DC|...Quería que aguantaran hasta\nque estuviera el tercero, pero...
+3B3824|Esos dos son algo despistados...\nQuizá Doctor Black los atrapó
+3B3870|Los dos\nhan desaparecido
+3B3894|Sí, entonces...
+3B38AC|¿Y qué\npasó?
+3B38D0|Pensé que Rey Mushi y Kuwa\naguantan *c1tomates*c0 y Black no sabría
+3B3920|Me dio miedo pensarlo\ny se lo dejé a Rey Mushi y Rey Kuwa
+3B3964|Quizá *c1zumo de tomate*c0 entre\nal laboratorio... y cosas así
+3B39AC|O quizá esta vez lancen más\n*c1tomates*c0 que antes
+3B39F0|A-ah... Es algo\nmuy vergonzoso
+3B3A2C|¿No lo tenía usted,\nDr. Nebu?
+3B3A5C|Uuuh... Si lo hubiera tenido\nyo, entonces...
+3B3A98|¡No puedo\ndecir eso!
+3B3AB4|«¡Me robaron el archivo!\n ¡Otra vez a investigar desde cero!»
+3B3AF4|Uuuh, ¿qué hago...?\nA los investigadores
+3B3B28|Ah, era eso...
+3B3B48|Por fin me han robado\nel archivo, como avisaron...
+3B3B8C|Sí\nEso mismo...
+3B3BA4|¿Eh*s2...*s0\n¡¿N*s3 *s0no será!?
+3B3BC8|Sí*s2...*s0En realidad\npor fin lo han logrado
+3B3BFC|¿Entonces por qué\nestá tan abatido...?
+3B3C2C|Hum, hum... Es verdad,\nno huele a *c1tomate*c0
+3B3C68|No, ayer no acabé cubierto\nde *c1tomate*c0, pero...
+3B3CB4|¡Ah!\n¿Otro ataque de *c1tomates*c0?
+3B3CE4|Esto...\nparece que no está *s2 *s0animado
+3B3D10|H-hola...\nSois vosotros
+3B3D2C|¿Q-qué le pasa?
+3B3D44|(Es como si\n se le hubiera ido el alma...)
+3B3D70|(Qué raro...)
+3B3D84|(El Dr. Nebu...)
+3B3D9C|Atónito...
+3B3DAC|*s2...*s0D*s3 *s0¿Dr. Nebu?
+3B3DD0|Nosotros lo encontramos de\ncasualidad*s1...*s3 *s0¿no?
+3B3E08|¡Dr. Nebu!\n¡Por fin lo sabemos!
+3B3E2C|¡¿Dr. Nebu?!
+3B3E3C|¿Y si vamos a ver\n*c2la mansión de Doctor Black*c0?
+3B3E80|S-sí, claro...
+3B3E98|¿Entonces por qué está tan\nabatido, Dr. Nebu?
+3B3ECC|Dr. Nebu...\n¿Está bien...?
+3B3F60|(Pero ¿nadie se preocupa\n por Rey Mushi y Rey Kuwa...?)
+3B3FA8|¡Confío en vosotros\nsobre el archivo!
+3B3FC8|¡Vamos!
+3B3FD8|¡Sí!
+3B3FE0|¡Bien!\n¡Pues vamos, todos!
+3B4008|De verdad que sin\nese archivo estoy perdido
+3B4034|Os molestaré otra vez*s2...*s0\n¡Cuento con vosotros!
+3B4070|¿De verdad?
+3B4080|¡Dr. Nebu!\n¡Lo buscaremos!
+3B40A4|¡Bien, decidido!
+3B40B8|Quizá alguien de Haneda City\npueda saberlo
+3B40EC|Con esa pinta, si salen,\nseguro que llaman la atención
+3B4130|¿Y si lo probamos\nantes de nada?
+3B415C|Pero*s2...*s0¡¿cómo?!
+3B4180|¡Ah, es verdad!\n¡Buena idea!
+3B41A4|¡Bien, busquemos a\nRey Mushi y Rey Kuwa!
+3B41D4|U-uuugh...\nYuko, me ahogas
+3B4200|Zas
+3B4208|¡¿Eh?! ¡Eso es un problema!\n¡Haz algo!
+3B4240|*y¡¡¿Quéee?!!
+3B4258|*y¡¿Q*s1...*s3 *s0\n¡¿Quéee?!
+3B4284|Sin el archivo de investigación\nno puedo crear nuevos Mushiking
+3B42CC|Uuuh..
+3B42D8|¿Qué querrá decir esto,\nDr. Nebu?
+3B4300|Si lograron robarlo pero no\nvienen a mí, es que...
+3B4340|Si solo robaran y trajeran,\nno tardarían tanto
+3B4388|Ahora que lo dices, hace\ntiempo que no veo a los dos
+3B43BC|Pensaba que habían\nfallado en el robo
+3B43EC|Por eso\nyo creí...
+3B440C|Pero*s2...*s1Rey Mushi y Rey Kuwa\nno vienen nunca a mí
+3B4454|¡Esperad, esperad!\n¡L*s3 *s0la historia sigue!
+3B448C|¡Doctor Black!\n¡Así que *s3 *s0fue usted!
+3B44B8|Por eso ordené a Rey Mushi y Kuwa\n«Robad el archivo»
+3B4504|Bueno, eso\nes lo de menos...
+3B4528|(Mirada fulminante)
+3B4534|*y¡Ua, ja, ja!*s2 *s0¡El plan *c1tomate*c0\nsigue dando resultado!
+3B457C|..U-ugh
+3B458C|¿Eh?\n¿Qué pasa?
+3B45A4|¡No olvido el olor a *c1tomate*c0\nque se me pegó al cuerpo*s1...*s3 *s0!
+3B45F8|Aún ahora, al recordarlo,\nme enfurezco y a la vez..
+3B462C|Es verdad\nLos atrapé muchas veces
+3B4658|¡Pero el Dr. Nebu me descubría\nsiempre y no logré mi objetivo!
+3B46A0|Ah, bueno, y además...\nme colé en el *c2laboratorio Mushiking*c0
+3B46E8|Este es
+3B46F4|*s1Incluso saqué\nel aviso de robo
+3B471C|Es verdad que yo\nintenté robar ese archivo
+3B474C|¡Eh*s2 *s0\n¡Esperad, esperad!
+3B476C|M-mmf*s1...*s3 *s0!
+3B478C|¿No será que robó el importante\narchivo de Mushiking*s2...*s0?
+3B47DC|¿Doctor Black usó\na Rey Mushi y Rey Kuwa?
+3B4808|*y¡N*s3 *s0\n¡No se haga el tonto!
+3B4830|¿P-por qué?
+3B4844|¡Estoy\nenfadado!
+3B4860|¡Hoy no es una\nhistoria tan tranquila!
+3B4894|*y*s2...*s0¡Que no!\n¡Que no!
+3B48BC|*s1Ja, ja, ja, ja, ja...
+3B48DC|*y¡Ua, ja, ja, ja!
+3B4900|Ja, ja
+3B490C|Vaya, no es para tanto...
+3B4928|Sois niños de verdad\nfiables y buenos
+3B4960|Así que era eso\nAsí que era eso
+3B4980|No encuentro\nlas palabras de gratitud
+3B49AC|De verdad, ellos siempre\nme ayudan
+3B49DC|¡*n*k1 y los demás\nlo encontraron!
+3B49FC|¿Eh?*s2 *s0\nAh, pues...
+3B4A20|¡¿Cómo supisteis dónde está\nmi mansión?!
+3B4A58|*y¡Caramba!\n¡¿Dr. Nebu?!
+3B4A74|Si es otra\nbroma*s2...
+3B4A94|Chirrido
+3B4AA0|¡Pum, pum, pum!
+3B4AB0|¡Un año de *c1cartas raras*c0\nincluido!
+3B4ADC|¿No quiere el periódico?\n¡¿No quiere el periódico?!
+3B4B2C|¡Pum, pum, pum!\n¡Pum, pum, pum, pum!
+3B4B50|¡Pum, pum!\n¡Pum, pum, pum!
+3B4B68|Pues\n¡vamos todos!
+3B4B8C|¡Dr. Nebu!\n¡Lo buscaremos!
+3B4BB4|¡Entonces decidido!
+3B4BC8|¿Y si lo primero\nes buscar a Rey Mushi y Rey Kuwa?
+3B4C18|Ay\nQué vergüenza
+3B4C98|¡N-no\nlo permitiré!
+3B4CB4|*y¡No está nada mal, que sí!
+3B4CD0|Hacer una racha de victorias\ncontra *c1Dr. NEBU Masters*c0...
+3B4D1C|Pero\nbueno...
+3B4D30|*y¡Pesado!
+3B4D40|Informante, por favor\nDime dónde está Rey Mushi...
+3B4D78|(¿Yuko se parecerá\n a...?)
+3B4DA4|(Q-quizá\n a Densuke...)
+3B4DCC|¡Buaaa!
+3B4DD8|¡Y *n*k2\nha perdido!
+3B4DFC|La historia era que el jefe\nme felicitaba y todos hurra
+3B4E38|¡Inspectora Yuko!\n¡Caso resuelto sin problemas!
+3B4E60|¡N-no está nada bien!
+3B4E7C|(¡¿Y-Yuko?!)
+3B4E98|¡Ay, ay, ay!
+3B4EA4|¡Zas!
+3B4EB0|(Un poquito...\n perder estuvo bien...)
+3B4EE4|(¡Q-que se alegre tanto!)
+3B4F08|¡Este día*s2...*s0Este Densuke\nesperaba que llegara, que sí!
+3B4F58|Uuuh\nQué largo se me hizo...
+3B4F84|¡He ganado\nal *c1Dr. NEBU Masters*c0!
+3B4FB8|¡H-he ganado!\n¡He ganado!
+3B4FD4|¡He perdido\ncontra Densuke!
+3B4FF4|Bueno*s2...*s0\n¿Alguien tiene algo de comer?
+3B5040|A Rey Mushi lo atrapo\ncuando quiera, que sí
+3B5074|Pero\nPero, inspectora Yuko
+3B5098|Qué lenta\nen darte cuenta, que sí
+3B50C8|Co-cof, cof
+3B50E8|Ah...\nAhora que lo dices, es verdad
+3B5110|Lo que sé es «cierta información\n sobre Rey Mushi», que sí
+3B515C|¡El legendario Densuke\nno miente, que sí!
+3B5198|¿E-entonces, Densuke\nmintió?
+3B51CC|*y¡Cof!
+3B51D8|¡M-mmf! ¡Chi-chica...\n*s1¡N-no me estrangules...!
+3B5218|Zas
+3B5220|*y¡¿Q*s3 *s0¿Quéee?!
+3B5244|P-pero\nantes dijiste que lo sabías...
+3B5278|*s1¡N-no... no... no...\n¡N*s3 *s0no sé nada!
+3B52BC|(Entonces, aunque queramos una cita\n no nos la darán...)
+3B52F4|(Y-Yuko\n da miedo)
+3B5314|*y¡Hi*s3 *s0¡Hiii!
+3B5328|*s1Me dirás dónde está\nRey Mushi, ¿verdad?
+3B535C|Bien, informante\nAhora, como prometiste...
+3B5398|*y¡Eh, Densuke!
+3B53B0|¡La legen... la legen...\ndaria de Densuke...!
+3B53E0|(Se habrá metido\n en su mundo)
+3B5408|(O-otra vez...)
+3B541C|Derrotado...
+3B5434|¡Densukeee!
+3B5448|S-sin...
+3B5464|Oye...
+3B546C|¡E-este Densuke...!
+3B5498|O-otra...\notra vez...
+3B54C0|Como era de esperar\n¡*n*k1!
+3B54DC|Ugh...\n¿Q-qué...?
+3B54F4|¡Bien, he ganado!
+3B550C|(Serie policíaca...)
+3B5524|(Je)
+3B5530|¡Esta es tu escena\nde serie policíaca! ¡Ánimo!
+3B5568|*c1¡Inspector Dr. NEBU Masters!*c0
+3B5590|*y¡Te diré la información\nde Rey Mushi, que sí!
+3B55C0|¿Vale?\nSi ganas a este Densuke
+3B55E8|(¿O-otra vez?)
+3B5604|¡¡¿Quéee?!!
+3B5620|*y¡Duelo Mushi contra*s1...\n*s0ti!
+3B564C|¡¿Yo?!
+3B5658|¡*c1Dr. NEBU Masters*c0!
+3B567C|¡El único deseo de este\nDensuke es...!
+3B56A4|¡A una damita\nse le respeta!
+3B56C4|¡T-tres veces\nme lo has negado!
+3B56F4|Plof
+3B56FC|¡Uf!
+3B5708|Ni de broma\nEn todo caso, tranquilo*s1...
+3B573C|¡E*s3 *s0eso no!\n¡Imposible!
+3B5768|*y¡Ugh!

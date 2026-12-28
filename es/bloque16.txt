@@ -1,0 +1,419 @@
+39A1C0|Juega mucho mejor que el\nDoctor Black de antes
+39A1F4|Lo importante es\nganar a Doctor Black
+39A228|¿Y si aprovechas eso\npara llevar el duelo?
+39A25C|Con una carta Mushi de Piedra\npuedes ganar con habilidad especial
+39A290|Rey Kuwa solo usa cartas\nMushi de ciervo
+39A2C4|Si sigue así, la fuga de Ai\nse nos va a complicar
+39A2FC|Lo importante es\nganar a Rey Kuwa
+39A328|Habrá que conseguir buenas\ncartas y esforzarse
+39A358|Aun así, es\nbastante fuerte
+39A37C|Densuke no llega a ser\nuna leyenda, pero
+39A3AC|En fin, el mundo del\ndar y tomar es duro
+39A3E0|Lo importante es\nganar a Densuke
+39A410|Eso sí, creo que no saca\nla misma mano seguida
+39A448|Quizá no se fije mucho en la\nespecial ni en la mano previa
+39A48C|Pero... ese Kazuaki\nsaca manos raras, ¿eh?
+39A4C4|Porque conoce el sitio de la\n*c2mansión de Doctor Black*c0
+39A504|Lo importante es\nganar a Kazuaki
+39A534|Pues vaya con Yuko,\nqué terca...
+39A568|Creo que ya no perderás, pero\nojo con la habilidad especial
+39A5AC|Si has ganado todos\nlos duelos, *n*k1...
+39A5DC|Nunca te dejará jugar a\nMushiking en *c2Haneda Land*c0
+39A61C|Yuko es muy tozuda,\nasí que si no ganas
+39A650|Lo importante es\nganar a Yuko
+39A680|Procura no sacar\nfallos de habilidad especial
+39A6AC|Usa bichos con superhabilidad\ncomo especial...
+39A6E4|¡Es muy duro!
+39A6FC|Es *c1Gran Jugador*c0\ncertificado
+39A738|Pero lo que es\nYoshinobu...
+39A764|Lo importante es\nganar a Yoshinobu
+39A794|Pero ojo con las habilidades\nrepentinas
+39A7C0|Parece que intenta ganar\na la mano de *n*k1
+39A7F0|Siendo *c1GP*c0, es\nmuy duro de verdad
+39A81C|Lo importante es\nganar a Densuke
+39A850|Prueba a fijarte\nen eso en el duelo
+39A880|Tras Piedra, tras Tijera,\ntras Papel...
+39A8AC|Nao saca las manos\nde forma algo rara
+39A8E4|¡Pero ten cuidado!
+39A8FC|Lo importante es ganar\na Nao
+39A930|Creo que basta con sacar\nla técnica que gane
+39A95C|Por eso *n*k1 debe\nir con cuidado a la habilidad
+39A988|¡Es de los que\nsueltan habilidades seguidas!
+39A9B4|¡Tiene un solo punto débil!\nEs...
+39A9E0|Doctor Black es un rival duro\nque usa *c1cartas raras*c0, pero...
+39AA24|Lo importante es ganar\na Doctor Black
+39AA5C|Irás avanzando cada vez\nmás
+39AA8C|Así la historia de\n*n*k1 también
+39AAB8|Lo importante es\nir a *c2Tech Arena*c0
+39AAE8|Lo importante es ir\nal *c2parque marino*c0
+39AB14|Lo importante es ir\na *c2Haneda Land*c0
+39AB40|Lo importante es ir\na *c2Sakaeya*c0
+39AB68|Lo importante es ir\nal *c2escondite de Johnny*c0
+39AB9C|Lo importante es ir\nal *c2hospital*c0
+39ABC8|Lo importante es ir\nal *c2santuario*c0
+39ABF0|Lo importante es ir\nal *c2colegio*c0
+39AC14|Prueba a volver\nuna vez a *c2tu casa*c0
+39AC44|Lo importante es ir a la\n*c2mansión de Doctor Black*c0
+39AC78|Lo importante es ir al\n*c2laboratorio Mushiking*c0
+39AD78|No revisar
+39AD88|Revisar
+39AD94|¡Las técnicas puestas las\ndominas todas a la perfección!
+39ADD4|Con esto no creo que saques\ntodo el potencial
+39AE10|Hay supertécnicas que\nno son superhabilidades
+39AE48|La verdad, no tiene\nmucho sentido
+39AE74|Aunque pongas cartas de\nsupertécnica a este bicho
+39AEA0|Al bicho le falta técnica y hay\nmovimientos sin fuerza
+39AEDC|Dicen que los fuertes de los\ntorneos arman mazos así
+39AF10|¡Un mazo de defensa\nque ataca poco a poco!
+39AF40|¡El *c1máximo nivel*c0 también\nte sale perfecto!
+39AF74|Con un bicho grande\ny con vida
+39AF94|Combinar cartas de efecto\namplía los duelos
+39AFD4|Todas las cartas de técnica\nson de ataque
+39AFF8|¿Y si usas también cartas\nde técnica variadas?
+39B030|Todas son cartas\nde efecto
+39B05C|Combinar técnicas de ataque\namplía el duelo, ¿no?
+39B0A0|Un kabuto pequeño tiene técnica\ny domina muchos movimientos
+39B0E8|Combinar técnicas de ataque\nte dará ventaja en el duelo
+39B128|Aunque es un bicho técnico,\ntodas son cartas de efecto
+39B168|¡Como era de\nesperar de *n*k2!
+39B17C|¡Tener puesta\nuna superhabilidad...!
+39B1A8|¡Así puedes luchar de tú a tú\ncon los bichos grandes!
+39B1D4|¡Increíble!\n¡Puedes usar habilidad final!
+39B1F8|*c1¿Eh?\nHa dado error la revisión
+39B224|Así, en el duelo\nsaldrá un kabuto, pero...
+39B260|¿Eh? Este mazo no\ntiene carta Mushi
+39B28C|Con este mazo no\npuedo revisar nada
+39B2BC|*y¡No hay\nni una sola carta!
+39B2E8|Es mejor poner tres\ncartas de técnica
+39B320|Sin cartas de técnica el bicho\nno se hace fuerte, ¡ojo!
+39B360|¿Eh? No hay ni una\ncarta de técnica
+39B394|Tienes bien puestas\nla carta Mushi y las técnicas
+39B3C8|¿Eh?\n¿Ya no quieres revisar?
+39B3E8|¿Qué tal?\n¿Revisamos otro mazo?
+39B40C|Pues hasta luego.\n¡Cuando quieras, te miro el mazo!
+39B440|¿Eh? ¿No quieres\nrevisar el mazo?
+39B46C|Pues elige el mazo\nque quieras revisar
+39B49C|¡Vamos con el diagnóstico\ndel mazo de Yuko!
+39B4CC|*n*k2,\n¡ya has llegado!
+39B5B0| *c2La abuela Taeko habló así\n del *c1profesor Tokunaga*c2
+39B5FC|Es que el profe le tiene\nmucho miedo a su mujer
+39B630| *c2La abuela Taeko habló de\n *c1Nao*c2 y *c1Na-min*c2
+39B67C|Ahora que lo dices, se les ve\nsalir en época de rebajas
+39B6B8| *c2La abuela Taeko habló así\n de *c1Hitomi*c2
+39B704|Ahora que lo dices, esa niña\nsonríe mucho últimamente
+39B744| *c2La abuela Taeko habló así\n de *c1Kimihiro*c2
+39B790|Es muy bueno: él cuida\nlas gallinas del *c2colegio*c0
+39B7D4| *c2La abuela Taeko habló así\n de *c1Catherine*c2
+39B820|Esa chica rubia\nes muy mona
+39B850| *c2La abuela Taeko habló así\n de *c1Densuke*c2
+39B89C|Ese chico siempre\nha sido un poco raro
+39B8D0| *c2La abuela Taeko habló de\n *c1Takuma*c2 y *c1Kei*c2
+39B920|De joven, yo...*s2...*s0\nAy...*s2...*s0señor Hiroteru
+39B960| *c2La abuela Taeko habló así\n de *c1Honey*c2
+39B9A8|Es mona, pero parece que\nse va a descontrolar
+39B9E4| *c2La abuela Taeko habló de\n *c1Rey Mushi*c2 y *c1Rey Kuwa*c2
+39BA38|Son unos robots monísimos\ny a mí me encantan
+39BA6C| *c2La abuela Taeko habló así\n de *c1Johnny*c2
+39BAB4|Ese aire fuerte que\nflota por ahí me gusta
+39BAF4| *c2La abuela Taeko habló así\n del *c1Doctor Black*c2
+39BB40|Ese hombre, en el fondo,\nes de buen corazón
+39BB74| *c2La abuela Taeko habló así\n del *c1Dr. Nebu*c2
+39BBBC|Guapo e inteligente...\nUn doctor encantador
+39BBF8| *c2La abuela Taeko habló así\n del *c1laboratorio Mushiking*c2
+39BC48|Seguro que ahí\nhay algún secreto
+39BC88| *c2La abuela Taeko habló así\n del *c1santuario*c2
+39BCD0|Si vas el domingo por la\nmañana te pasa algo bueno
+39BD04| *c2Y hablamos con la abuela Taeko\n de la *c1habilidad final*c2
+39BD4C|La *c1Súper Cuchilla Corredora*c0\nno tiene precio
+39BD8C| *c2Y hablamos con la abuela Taeko\n de las *c1cartas de efecto*c2
+39BDD4|Yo, sobre todo,\nla de *c1cura*c0
+39BE08| *c2Y hablamos con la abuela Taeko\n de las *c1cartas Mushi*c2
+39BE50|El encanto del *c1ciervo sierra*c0\nes insuperable
+39BE94|Pues cuéntame algo\nde Mushiking
+39BECC|¡Abuela Taeko!
+39BEE0|Vaya, tanta gente joven\njunta en el *c2hospital*c0
+39BF20|Je, je, je\nEl punto débil de Doctor Black
+39BF4C|Yuko, ¿qué has\ndicho?
+39BF6C|Pum, pum, pum, pum...
+39BF84|¡Si estoy enfermo de lo\nque sea es cosa mía!
+39BFBC|¡C-cállate!
+39BFD0|¿Será que\nes esa en-fer-me-dad?
+39BFF4|Je, je, je\nDoctor Black...
+39C010|V-vosotros...
+39C028|Sobresalto
+39C030|¡¿Doctor Black?!
+39C044|...¡E-eso es...!
+39C05C|¿Qué pasará...?
+39C078|Salvo la habitación de Aoi
+39C094|¿Se ha contagiado la habitación?
+39C0B4|¿Qué habrá pasado\ntras la operación...?
+39C0E8|¡Venga, vamos a llamar\nal Doctor Black!
+39C118|E-es que\nahora íbamos, ¡ahora!
+39C14C|Ah*s3 *s0no*s3 *s0es que...
+39C174|El señor de negro\n¿seguro que no viene?
+39C1A0|S-sí...\nHagámoslo así
+39C1C4|Vengamos otra vez\nel próximo domingo
+39C1EC|Además, ya se ha acabado la hora\nde visitas del *c2hospital*c0...
+39C230|Aoi...\n¿Estará bien?
+39C258|(Mejor nos volvemos...)
+39C274|(Q-qué cansada\n estoy...)
+39C29C|Las cartas raras son de verdad\nde verdad, ¡una pasada!
+39C2DC|   *s1*c2- Una hora más tarde -
+39C304|¡Yo le dije:\n«¡Dr. Nebu, ríndete!»!
+39C33C|    *s1*c2- Ha pasado una hora -
+39C360|Escuchad, las\nenfermedades...
+39C380|(¡Ay!)
+39C38C|(¡Lo sabía!)
+39C39C|*y¡Ua, ja, ja, ja!
+39C3B4|(¿C-cómo estará?)
+39C3CC|(¿Hoy también habrá venido...?)
+39C3F0|S-sí\nVuelvan otro día
+39C410|Pues hasta luego, Aoi
+39C42C|Nosotros nos\nvamos ya
+39C448|Bueno, ya casi se\nacaba la hora de visita
+39C47C| *c2Y quedamos en que algún día\n haríamos un duelo Mushi
+39C4C0| *c2Entre todos charlamos\n un buen rato de todo
+39C500|Ja, ja, ja, hola
+39C514|También hemos traído\nal campeón
+39C534|Claro, aquel a quien\nAoi admira...
+39C560|¡Uau, habéis\nvuelto a venir!
+39C58C|Hola
+39C598|¡Eh!
+39C670|    *c2Ya no se puede ir al\n    escondite de Johnny
+39C6AC| Me esforzaré por ser\n mejor luchador Mushi)
+39C6E8|(Johnny... para que te\n sientas orgulloso...
+39C720|¡S-sí!
+39C72C|Y debo partir hacia\nnuevos duelos
+39C75C|Por eso ya toca despedirse\nde este lugar
+39C790|Johnny me...\nestá vigilando...
+39C7BC|Quizá esté vigilando\na *n*k1
+39C7E0|Quizá, cambiado de aspecto,\nen algún lugar de Haneda
+39C824|Johnny dijo, ¿no?\n«Os vigilo»
+39C854|Hay que alegrar\na Johnny
+39C87C|Así que tú\nsigue luchando con ánimo
+39C8A8|S-sí
+39C8BC|Seguro que algún día\npodrás oírlos siempre
+39C8EC|Ahora que ha vuelto,\nlos rumores de Johnny
+39C918|Tranquilo, con\nun luchador así
+39C940|Es verdad que da pena\nque Johnny se haya ido
+39C974|¡Dr. Nebu!
+39C980|¡Ah!
+39C988|Así que no\nhay que preocuparse
+39C9B4|Sí, Johnny siempre\nos está vigilando
+39C9EC|Me...\nestá vigilando...
+39CA0C|Johnny...
+39CA1C|\n     Mushiking Johnny»
+39CA40| Johnny siempre os vigila\n desde la sombra
+39CA78| Seguid disfrutando\n de Mushiking
+39CAA8| Y...\n *n*k2
+39CAC0| Cuando todos disfruten,\n un día volveré aquí
+39CB00| En todas las ciudades,\n como en Ciudad Haneda
+39CB40| Quiero apoyar a esos\n luchadores Mushi
+39CB78| Los que les falta valor\n para ir a un torneo oficial
+39CBB0| Los animaré a ellos,\n a los luchadores Mushi
+39CBE4| Johnny va a viajar ahora\n por todo Japón
+39CC18| He descubierto lo que quiero\n y debo hacer
+39CC54| En la Copa Tech vi el duelo\n de *n*k2 y Akira
+39CC8C| Perdonad esta\n despedida repentina
+39CCBC| Supongo que cuando leáis\n esto ya me habré ido
+39CCF4| Cuando leáis\n esta carta
+39CD20| *n*k2\n Ryota
+39CD38|«*s1¡H-o-l-a-a!*y*s0\n Soy Mushiking Johnny
+39CD74|¡Es una carta de Jo*s3 *s0Johnny\npara *n*k1!
+39CDA4|Johnny y la máquina de Mushiking\nya no están...*s3 *s0*y!
+39CDE4|La tienda sigue,\npero
+39CDFC|Qué rápido\nse ha ido...
+39CE34|Había dicho que iba\na viajar, pero...
+39CE58|Fiuuu
+39CE60|¡Bien! ¡Pues elige\ncon quién quieres luchar!
+39CE98|¡Hola! Has venido,\n*n*k2
+39CEAC|(Johnny... para que te\n sientas orgulloso...
+39CEE4|¿Johnny\nme...?
+39CF04|¡Ah!
+39CF0C|Me...\nestá vigilando...
+39CF64|Mushiking Johnny
+39D024|Volver
+39D054|Koichiro
+39D064|Otros
+39D0A4|Todos
+39D0FC|¡Vale!\n¡Vamos al duelo!
+39D284|Ojalá terminen\npronto las obras...
+39D2B4|*c2Haneda Land*c0 parece\nestar aún en obras
+39D3B0|Ya volveré\nentonces
+39D3D0|Pero he quedado en ir con\nYuko
+39D400|¡Así que este es el\n*c2parque marino*c0!
+39D420|Hoy mejor no voy
+39D438|Pero he quedado en ir\ncon Yuko...
+39D468|Así que este es el\n*c2parque marino*c0
+39D6C8|Y ahora, por fin,\n¡empieza el juego!
+39D6F4|¿Eh? Parece que hoy\nhas quedado con alguien
+39D734|Comienzas el camino al\n*c1Campeón Máximo*c0
+39D76C|Conoces a mucha gente...
+39D788|¡Julio, a un paso de las vacaciones!\nIrás a muchos sitios
+39D7CC|Empieza un poco después\nde mudarte a Ciudad Haneda
+39D810|Esta historia es\nla tuya, protagonista
+39D8BC|¡Ah! ¡Yo también tengo prisa!\n¡Ryota me va a regañar!
+39D900|  *c2El señor se ha ido
+39D924|Adiós. Si volvemos a vernos,\n¡a jugar a Mushiking!
+39D95C|¡Huy! ¡Va a empezar\nuna reunión importante!
+39D994|Gracias, contigo las\nhe recogido enseguida
+39D9CC|Uf\n¿Ya están todas?
+39D9E4|(¿Qué será Mushiking?\n Bueno, ¡da igual!)
+39DA44|Arriba... arriba...\nBicho... rey... ¿Mushiking?
+39DA80|¡Venga, a empezar!
+39DA98|¿En serio?\n¡Gracias! ¡Qué ayuda!
+39DAC0|Perdón...\n¡Te ayudo a recogerlas!
+39DAF8|S-sí\n(Oiga, que no soy un señor)
+39DB58|Sí, al chocar y caerme\nlas cartas...
+39DBA4|Menos mal que no nos\nhemos hecho daño, pero...
+39DBDC|S-sí...\nPerdón
+39DBFC|Pero correr por la calle\nes peligroso, ¡ojo!
+39DC4C|Ah... sí\nEstoy bien
+39DC74|Ayayay...\nEh, chaval, ¿estás bien?
+39DCB4|*y¡Catapuuuuuuuuum!
+39DD00|Si corro, creo que llego\n¡Venga!
+39DD34|Bueno,\n¡me voy!
+39DD50|Eso dijo, pero ¿qué será?\n¡Qué emoción!
+39DD88|¡*n*k1! ¡La próxima vez\njuguemos a un juego divertido!
+39DDE4|Hoy he quedado en ir a la\n*c2casa de Ryota*c0, mi mejor amigo
+39DE28|Bueno, pues...\n¿Está todo listo?
+39DE4C|¡Ah! ¡Yo también tengo prisa!\n¡Ryota me va a regañar!
+39DE94|Uf\n¿Ya están todas?
+39DEB0|(¿Qué será Mushiking?\n Bueno, ¡da igual!)
+39DEE0|¡Venga, a empezar!
+39DEF8|Perdón...\n¡Te ayudo a recogerlas!
+39DF30|Ah... sí\nEstoy bien
+39DF80|Si corro creo que llego\n¡Venga!
+39DFAC|Eso dijo, pero ¿qué será?\n¡Qué emoción!
+39E004|Hoy he quedado en ir a la\n*c2casa de Ryota*c0, mi mejor amigo
+39E048|Arriba... ya está\n¿Está todo listo?
+39E0DC|¡Hacia el\n*c2laboratorio Mushiking*c0!
+39E0FC|Pues entonces...
+39E110|Sí, seguro que está\nbuscando las cartas que perdió
+39E154|En fin, vayamos al\n*c2laboratorio Mushiking*c0
+39E18C|El Dr. Nebu investiga\nMushiking allí
+39E1BC|¡Es el *c2laboratorio Mushiking*c0!
+39E1E4|¿Devolverla? ¿Adónde?
+39E1FC|Mmm... Al final...\n¡habrá que devolverla!
+39E230|Pero ¿qué hacemos?
+39E244|¡Qué emoción poder ver\nuna de verdad aquí!
+39E280|¡Es una carta de leyenda que\nsolo tienen los que reconoce Nebu!
+39E2C4|Doctor Nebu...\n¿Carta Masters?
+39E2EC|*c1¡Carta Masters del\nDr. NEBU (Doctor Nebu)!*c0
+39E324|¡E-esto es...!\n¡La carta de leyenda...!
+39E354|Pone algo en inglés\n*s2M-A-S-T-E-R-S?
+39E394|Y es una carta que no conozco...\n¿Será de antes de salir a la venta?
+39E3D8|¡¿Eeeh?!\n¿Era alguien tan importante?
+39E408|¡El Dr. Nebu es el\ndoctor que creó Mushiking!
+39E440|¿Dr. Nebu?
+39E450|¡Eeeh!\n¡E-ese es el Dr. Nebu!
+39E48C|Es que ha pasado esto...
+39E4B0|¿Cómo que por qué...?\n¿No es de *n*k1?
+39E4D8|*s2....*s3 *s0¿Eh?\n¿Por qué está en el bolsillo?
+39E510|Es que he encontrado\nesta carta por ahí
+39E544|Ah... no... bueno...\nN-no he jugado nunca
+39E580|¿Eh? ¿Lo conoces?\nEntonces será más fácil
+39E5B0|¿«Mushiking, el rey de los bichos»?
+39E5CC|Se llama...
+39E5DC|¡Le enseñas técnicas a kabutos\ny ciervos de las cartas y luchas!
+39E624|¿Bichos? ¿Cartas?
+39E634|¿Cómo es...? Pues a ver,\nsalen bichos de las cartas
+39E674|¡Anda, en serio!\n¿Y cómo es ese juego?
+39E6A4|No te preocupes, hoy vamos a\njugar a un juegazo, ¡vamos!
+39E6E4|Perdona de verdad\npor llegar tarde...
+39E714|Ryota es bueno en los estudios\ny conoce muchos juegos, ¡es genial!
+39E75C|¿Chocaste con alguien\nal correr? *n*k1, ¡qué impaciente!
+39E798|En fin, ¿qué tal si vamos\nal *c2laboratorio Mushiking*c0?
+39E7D8|Pero ¿qué hacemos?
+39E7F8|Pone algo en inglés\n*s2M-A-S-T-E-R-S?
+39E838|¡¿Eeeh?!\n¿Era alguien tan importante?
+39E868|*s2....*s3 *s0¿Eh?\n¿Por qué está en mi bolsillo?
+39E8A4|Es que he encontrado\nesta carta por ahí
+39E8D8|Ah... no... bueno...\nN-no he jugado nunca
+39E910|Perdona de verdad\npor llegar tarde...
+39E940|Ryota es muy bueno en\nestudios y juegos
+39E9F0|Ja, ja, tranquilos.\nVosotros, no se lo digáis a nadie
+39EA30|*c2Señor Hori*c0\n«¿S-seguro, Dr. Nebu?»
+39EA64|Bueno, aquí no.\nVenid a mi cuarto
+39EA94|Mmm\nQué hago...
+39EAAC|Ja, ja, bueno, da igual,\nla próxima vez ten cuidado
+39EAE8|S-sí... Antes... bueno...\n¡Perdón!
+39EB20|¿Eh?\nTú eres el de antes...
+39EB40|Hola\n¿Querías algo de mí?
+39EB70|¡El señor de antes!
+39EB94|Qué rígido\neres, *c2señor Hori*c0
+39EBBC| Ahora está muy ocupado,\n creo que no podrá»
+39EBF8|Guardia\n«Mmm, el Dr. Nebu...
+39EC18|Quiero ver\nal Dr. Nebu...
+39EC3C|Perdone,\nseñor guardia
+39EC58|No era del laboratorio\nPues habrá que lanzarse...
+39EC94|...Se ha ido, ¿eh?\nEl señor de negro
+39ECB8|Murmullo, murmullo...
+39ECD0|No, así no...\nAsí tampoco...
+39ECF8|*s2.......Mmm
+39ED10|Esta juventud de hoy en día\nno tiene remedio
+39ED50|¡Perdón!
+39ED60|¡Por vuestra culpa\nse me ha olvidado!
+39ED90|Hace un momento tenía una\nidea genial en la cabeza
+39EDD0|Ugh
+39EDD8|*y¡Soy yo\nel que debería preguntar!
+39EDFC|Vaya,\neso...
+39EE18|¿N-no lo sabrá...?
+39EE34|Quería saber cómo\nse puede ver al Dr. Nebu...
+39EE6C|Ah... no... bueno...
+39EE84|*y¡Llevas todo el rato\nmirándome!
+39EEB8|¡Hi-hiii!
+39EEC8|*y¡¿Qué hacéis vosotros?!
+39EEE4|Sobresalto
+39EEEC|Mirada fulminante
+39EEF4|¿Me escucha?
+39EF04|¡Quizá pueda dejar\nal Dr. Nebu sin habla!
+39EF38|Oiga...
+39EF44|Ah*s3 *s0¡Se me ha ocurrido!\n¡Con esta idea...
+39EF70|Pe-perdone...
+39EF7C|*s2....*s3 *s0¡Mmm!
+39EF98|(¡Se puede!)
+39EFAC|(¡Dejar al Dr. Nebu\n sin habla...!)
+39EFE0|(¿Cómo...\n lo hago?)
+39F000|Perdone...\nDisculpe
+39F014|¡Huy! Viene alguien.\n¿Será del laboratorio?
+39F048|¿Qué hacemos?
+39F060|¿Nos dejarán entrar?
+39F07C|Qué grande...    
+39F098|Vaya
+39F0A0|¡Este es el *c2laboratorio Mushiking*c0\nque admiramos los fans!
+39F0E8|Bueno, ¡hemos llegado!
+39F104|Eh...\n¡¿El señor de antes?!
+39F124|¡Uaaah!
+39F134|¿N-no lo sabrá...?
+39F160|¡No pensé que fuera\ntan grande...!
+39F180|Uaaau
+39F1F4|(¡Va a cambiar el mundo de\n los duelos Mushi...!)
+39F230|(Sabía que era él.\n Con *n*k1, todos...)
+39F268|¡Uy, Ryota!\n¡Espérame!
+39F29C|En la azotea de allí está\nMushiking. ¡Vamos!
+39F2DC|¿*c2Sakaeya*c0?\n¿Ese grandes almacenes?
+39F300|Bueno, según lo planeado,\n¡vamos a *c2Sakaeya*c0!
+39F33C|Ja-ja-ja
+39F348|¡Como un sueño ser tan\namigo del Dr. Nebu!
+39F388|¡Sí! ¡Con gusto!
+39F39C|¡Volved cuando queráis!
+39F3B0|¡Bien, qué guay!
+39F3C8|No se lo digáis a nadie
+39F3E4|Le diré también al *c2señor Hori*c0\nque sois especiales
+39F424|¡¿En serio?!
+39F438|Si tienes dudas, ven\nsiempre que quieras
+39F46C|Por cierto, *n*k1,\n¿aún no conoces bien Mushiking?
+39F4A8|Ja, ja, ja\nAsí es
+39F4BC|¡O sea, que me reconoce\ncomo *c1Dr. NEBU Masters*c0!
+39F504|Entonces, el Dr. Nebu\nha...*n*k1...
+39F528|*c1Dr. NEBU Masters*c0: creo\nque te lo mereces. ¡Seguro!
+39F570|Ese ánimo de ayudar\na quien tiene problemas
+39F5A0|La *c1carta Dr. NEBU Masters*c0\nno es prueba de fuerza
+39F5E4|Por eso lo sé todo\nde Mushiking
+39F620|Soy el líder de este\n*c2laboratorio Mushiking*c0
+39F64C|Me presento de nuevo.\nMe llamo Dr. Nebu
+39F688|Ja, ja, ja, así que\n*n*k1 se llama el chaval
+39F6B4|*y¡¿C-cómo?! ¿*n*k1\nno conoce Mushiking?
+39F6E4|Y así ya eres\n*c1Dr. NEBU Masters*c0 oficial
+39F72C|E-eso es...

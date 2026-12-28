@@ -1,0 +1,378 @@
+3F7DA4|Ahora pensaba ir\nal *c2Tech Arena*c0
+3F7DDC|Oye, Ryota\n¿A dónde vamos?
+3F7E0C|*s2....*s0*y¡¡¿¿Eeeeh??!!
+3F7E30|Akira...\nQuizá no nos escuche
+3F7E5C|Pero...\nNo hay remedio, ¿no?
+3F7E78|¿Eh? Yuko\n¿has dicho algo?
+3F7E9C|Lo importante en Mushiking\nes más que ganar o perder...
+3F7ECC|¡Sí! ¡Venceré a Akira!\n¡Y se lo haré entender!
+3F7F14|¡No se lo perdono!
+3F7F24|¡Yo pienso igual\nque Ryota!
+3F7F58|Uau...
+3F7F64|¡Ah... ah!
+3F7F78|Glups
+3F7F80|¡Eh!
+3F7F88|¿De qué?
+3F7F94|¡¿Eh?!\n¡¿Un torneo?!
+3F7FA8|Oye, Ryota
+3F8040|Quizá no
+3F804C|Eso pienso
+3F8058|¿Vale? ¡Hasta que me ganes\nel entrenamiento no termina!
+3F8090|Vaya, ya vienen
+3F80A0|...Así que\nparece que participaré
+3F80CC|(Creo que no es\n para tanto, pero...)
+3F80F8|(Malvado y despiadado...)
+3F8118|¡No dejaré que Akira, tan malvado\ny despiadado, se salga con la suya!
+3F815C|¿Yuko?
+3F816C|*y¡Uah!
+3F8178|*y¡¿Qué dices?!
+3F8190|¡¿Eh?!\n*n*k1, ¿qué...?
+3F81AC|Sigamos
+3F81C4|Venga\n¿Aún vas a entrenar?
+3F81E4|(Ojalá el único fuerte\n fuera *n...)
+3F8214|No, ya lo sé
+3F822C|¡P-pero qué dices! ¡Sin probarlo\nno se sabe!
+3F8258|Ganar el torneo*s2...*s0\nparece difícil
+3F8284|Ya no hay remedio\nYo también participaré, pero...
+3F82C4|Je, je\nTe espero
+3F82DC|Bueno, a entrenar\nhasta que me ganes
+3F8328|¿No sería mejor dejar eso de\nderrotar a Akira?
+3F8360|¡Vaya, he ganado!\nJe, je, si pierdes ante mí
+3F83A4|¡Uah!\nH-he perdido...
+3F83BC|Si hay otro torneo aquí\n*n participará, ¿no?
+3F83EC|¿El qué?\n¿Noboru?
+3F8404|Ya no hay remedio
+3F8420|¿Mm?\nNoboru, ¿has dicho algo?
+3F8440|(Tú quizá*s2...*s0\n puedas ganar a mi hermano)
+3F8488|Por mucho que lo intente\nno siento que pueda ganar
+3F84BC|¡Uf\n¡Pierdo, pierdo!
+3F84E8|¡O*s3 *s0¡Otra vez he perdido!
+3F8504|¡Bien!\n¡He ganado!
+3F851C|¡Bien, duelo!
+3F8530|(¡No pienso  perder*s2...*s0!)
+3F8554|(No sé por qué...\n Noboru está muy animado)
+3F859C|¡Voy!\n¡No será como la otra vez!
+3F85C8|¡E*s3 *s0¡En fin! ¿Vamos a entrenar?\n¡Acabemos pronto!
+3F860C|...¿?
+3F8618|Así yo también\nme habría cansado menos...
+3F8654|Si pudiera ser como Akira\nese monstruo...
+3F8694|*y¡No es eso! ¡No es eso!
+3F86B8|¡E*s2...*s0esp*s2...*s0espera!
+3F86E8|¿Será que Noboru también\nquiere derrotar a Akira?
+3F8724|¡¿Noboru?!
+3F8740|¿Me dejáis unirme\na ese entrenamiento?
+3F876C|Yo también...
+3F877C|¿Qué pasa,\nNoboru?
+3F8794|O-oye*s2...*s0\n¿Puedo pedirte algo?
+3F87BC|¿Noboru?
+3F87CC|*y¿D-derrotar a Akira*s2...*s0\na alguien tan alucinante?
+3F8808|Por eso yo también quiero\nechar una mano aunque sea un poco
+3F8848|Dicen eso, pero\nlo que importa es practicar
+3F887C|Dicen que vamos\na derrotar a un chico, Akira
+3F88A0|Ahora el mejor de Mushiking\nen Haneda City
+3F88D0|Este\n*n*k2...
+3F88E8|¿E-entrenar?
+3F88F8|Mira, ahora vamos a hacer\nentrenamiento de combates
+3F8934|Sí, yo también quiero Mushiking\npero tengo menos cartas que Noboru
+3F8980|No jugarás\ntanto a Mushiking, ¿verdad?
+3F89B4|¡Venga! ¡No lo escondas tanto!\nQuién odia a Mushiking...
+3F89FC|¡C-cállate!\n¡No es eso! Esto es...
+3F8A28|¡Es verdad! ¡Noboru\njuega muchísimo!
+3F8A6C|¡Q*s2...*s0¡Q*s2...
+3F8A8C|Pero tienes un montón\nde cartas de Mushiking
+3F8AC4|Dice, Noboru
+3F8ADC|Eh...\n¿Tú quién eres?
+3F8B00|Ji, ji, mientes fatal\nPues... Noboru... ¿era?
+3F8B40|*y¡No me gusta!\n¡Mushiking, ni hablar!
+3F8B74|*s2...*s0No es verdad
+3F8B8C|(¡Q-qué pasa?\n Este silencio...)
+3F8BBC|Como hablabas mal de Mushiking\nme sorprendió un poco...
+3F8C00|...¿Qué?
+3F8C10|H-hola, Noboru
+3F8C28|Ah...\n(¡Parece que nos ha visto!)
+3F8C54|(He perdido...)
+3F8C6C|(Ah)
+3F8C78|*y¡M*s3 *s0¡Maldición!
+3F8C94|Parece que el combate\nha terminado...
+3F8CB8|(¿Quién será? Me pareció que salió\n del *c2parque marino*c0)
+3F8D04|(Entonces\n lo que vi antes era...)
+3F8D2C|Ah... no...\nNo es eso...
+3F8D54|Sí\nNoboru, de mi clase
+3F8D74|¿E-eh?\nEse chico*s2...
+3F8D98|Eso es...
+3F8DA8|¿Qué os pasa a todos?\n¿No jugáis*s1...*s3 *s0a Mushiking?
+3F8DE8|Ah, Yuko
+3F8DFC|Bueno, da igual\n¡Iré con los demás!
+3F8E24|Uf... ¿Siempre\nfue un chico tan temible...?
+3F8E54|(*y¡Uah!*s2...*s0 Qué miedo)
+3F8E74|Mirada fulminante
+3F8E7C|¿No era ese un chico\nde la clase de *n*k2?
+3F8EC4|Uf...\nBueno, no hay remedio
+3F8EF4|¡Vamos!
+3F8F00|¡Vamos!
+3F8F10|¿Vamos?
+3F8F20|Pues vamos ya
+3F8F38|Bien\nHemos llegado al *c2parque marino*c0
+3F8F5C|(Uf...\n Mushiking es temible...)
+3F8F8C|(Quién iba a decir que Mushiking\n nos engancharía tanto...)
+3F8FB8|(Que Hitomi esté más alegre\n está bien, pero...)
+3F8FF0|J-ja, ja...
+3F9014|Más bien, si acaso\n¡«Mushiking»!*s3 *s0, ¿no?
+3F9050|Vaya, Yuko, a mí me vale\ncon solo Mushiking
+3F908C|Solo fui\nla primera vez que vine
+3F90B8|De vez en cuando, ¿qué tal ir\na la parte del «mar»?
+3F90F0|Solo vemos\nescarabajos y ciervos volantes
+3F9118|Ni siquiera vemos los atunes
+3F9134|Y ni vemos delfines\nni pingüinos
+3F915C|Y luego vamos\nal *c2parque marino*c0, ¿no?
+3F9190|Y así, con Hitomi también\nnos juntamos los cuatro, ¿no?
+3F91D0|Pues... mira...\nEs que... esto...
+3F9200|...¿Mm?\nYuko, ¿has dicho algo?
+3F9228|Hoy también,\ncomo siempre, Mushiking*s2...*s0 ¿eh?
+3F9258|Yo...\nParece que participaré
+3F928C|C-claro
+3F929C|Eh, eso... hay que probarlo\npara saber... creo yo
+3F92E4|¡P-pero no me digas eso!
+3F9304|¡Ay!\n¡He perdido...!
+3F9324|¿No tiene remedio?
+3F9338|¿Mm? Noboru...\n¿Qué has dicho...?
+3F9360|Je, je, hola
+3F9370|¡Bien!\n¡He ganado!
+3F938C|¡Mi preparación está lista!
+3F93A8|(Yo tampoco...\n ¡pienso perder*s2...*s0!)
+3F93E4|(¿Qué le pasa a Noboru...?\n Está muy motivado)
+3F9424|L-lo sé
+3F9438|(¿Qué querrá decir...?)
+3F9460|S-sí\n¿Qué?
+3F9474|Noboru\n¿Pasa algo?
+3F949C|Como hablaba así pensé que\nodiaba Mushiking, pero..
+3F94E8|Hola\nNoboru
+3F9500|¡Uah!\n(Parece que nos ha visto...)
+3F952C|(Vaya, vaya...)
+3F9540|¡Vamos!
+3F954C|Pues entonces\nya no puedo aguantar más...
+3F9578|Je, je, je
+3F962C|Descuidarse
+3F9638|Resfriarse
+3F9644|Cansarse
+3F9654|Fracasar
+3F9670|¡Bien, combate!
+3F9688|(¡Para la próxima descubriré\n su identidad!)
+3F96C0|(Aún no sé quién es\n el de verde...)
+3F96FC|(Grrr...\n Por falta de tiempo)
+3F972C|*y¡Ja, ja, ja, ja!\n¡Has venido sin huir!
+3F9758|¡Sí!\n¡Me esforzaré!
+3F976C|¡G-gana!\n¡*n!
+3F9780|...N-no perderé
+3F9798|¡Esta vez\nno perderé!
+3F97B0|¡Ya vengo!
+3F97D4|Hasta entonces, yo me\nquedo con tu identidad
+3F9814|Bien, el de verde
+3F9840|¡B-bien!\n¡Ya lo entiendo!
+3F9858|(Solo hay que averiguar\n la identidad del de verde...)
+3F989C|(Pero para la próxima\n y hasta entonces...)
+3F98D0|U-ugh...
+3F98E4|¡La próxima vez\n*y¡lucha aquí otra vez!
+3F990C|¡Hoy *n*k2\nestaba de mala racha!
+3F993C|¿Aplazar...?
+3F9950|¡Este combate*s2...*s0 se aplaza!
+3F9974|¡¿Q*s3 *s0¿Qué pasa?!
+3F998C|¡D*s3 *s0*y¡Doctor Black!
+3F99A8|(Qué problema)
+3F99BC|(¡No puedo decir que\n no sé quién es el de verde!)
+3F99F8|(U-ugh\n Con lo que costó llegar...)
+3F9A1C|¡Van a revelar\nla identidad de Johnny!
+3F9A48|¡Esto es malo,\n*n*k1!
+3F9A60|¡Yeeeah!\n¡He ganado!
+3F9A80|¡Uah, qué fuerte\nes el Doctor Black!
+3F9A9C|(*s2....\n *s0¿Qué hago...?)
+3F9AC4|*n\n*y¡Allá voy!
+3F9AD8|Bien, ahora era yo\nquien entrenaba contigo, ¿no?
+3F9B0C|(He visto el punto débil\n del Doctor Black...)
+3F9B54|Pero, si esas gafas fueran de verdad\n¡qué divertido habría sido!
+3F9B9C|Vaya, los adultos\nsiempre con prisas
+3F9BCC|¡Todos, esforzaos\nen el entrenamiento!
+3F9BEC|Pues yo\nme voy
+3F9C08|No, no, ¿una deuda...?\n(¿Qué será ese «otra vez»?)
+3F9C44|Ya tienes\notra deuda conmigo
+3F9C6C|Aun así, *n*k2\nGracias por hacerlo por mí
+3F9C9C|J*s3 *s0¡Ja, ja, ja!
+3F9CB4|¡Ja, ja, ja, ja!
+3F9CC4|Eso de «que revelen su identidad»\ntambién era mentira, ¿no?
+3F9D00|Entonces\nlo del punto débil de Johnny
+3F9D24|Si hubiera unas gafas así\n¡sería un invento genial!
+3F9D64|Pero, si lo piensas normal\nes lo lógico, ¿no?
+3F9D8C|Vaya, qué tal
+3F9D98|Son unas gafas normales\nNormales y corrientes
+3F9DC0|¡V-vaya, Doctor Black\nqué mentiroso!
+3F9DF0|J-ja, ja\nJa, ja, ja
+3F9E14|Bueno, con esas gafas\n¿viste algo en el Doctor Black?
+3F9E48|Ah...\nEsto... ¿qué?
+3F9E6C|¡Yukooo!
+3F9E84|*s1(Cómo puede ser...)
+3F9EA0|*s1(...¿Qué significa esto?)
+3F9EC4|Yuko
+3F9ED4|*s1(...Ah)
+3F9EE4|Vaya\nHa huido...
+3F9F00|Pum, pum, pum, pum
+3F9F14|¡E-el de verde!\n¡Acordaos de esto!
+3F9F38|¡Uah!\n¡P-para, para!
+3F9F54|Mirada fija...
+3F9F64|¡Uah! ¡P-para!
+3F9F78|De momento, ¡Doctor Black!*s3 *s0\nVoy a mirarte
+3FA014|¡A*s2...*s0¡U*s2...
+3F9FB0|Con estas gafas, de verdad\n¿se ven los puntos débiles...?
+3F9FE8|Mmm...\nParecen unas gafas normales
+3FA034|¡Zas!
+3FA03C|¡Si te pones estas gafas...\nclaro, son mías!
+3FA084|*s1....Ah
+3FA094|Dame esas gafas\nPorque antes dijiste esto
+3FA0CC|P-perder\notra vez...
+3FA0E8|Bueno... Doctor Black
+3FA100|E-este...\nEs fuertísimo de verdad
+3FA12C|¡Como se esperaba\nde *n*k1!
+3FA140|P-perdí otra vez...
+3FA158|¡Uah, uah, uah!
+3FA168|¡Combate!
+3FA178|¡Te mostraré mi fuerza\nmuchísimo mayor que antes!
+3FA1B8|Ji, ji, ji, tú otra vez\nLa otra vez me ganaste, pero...
+3FA1FC|¡No te eches atrás\ny combate ya!
+3FA22C|¿Eh...\nP-pero...
+3FA248|¡Porque es *c1Gran Jugador*c0!
+3FA270|Y *c1Dr. NEBU Masters*c0...
+3FA298|*n*k2 es
+3FA2A0|C-claro
+3FA2AC|¡¿Por qué\nme señaláis todos a mí?!
+3FA2D4|¡¿E-eh?!
+3FA2E4|Zas
+3FA2EC|¿Quién creéis que debe luchar\ncon el Doctor Black*s2...*s0?
+3FA338|Eh, en este caso\nvamos a votar por mayoría
+3FA36C|N-no puedo, contra ese...\nPara empezar, no tengo confianza...
+3FA3B0|Mirada
+3FA3B8|¡¿Y-yo?!
+3FA3CC|(¡Por decir eso de repente\n Hitomi se ha quedado de piedra!)
+3FA418|¡Cataplán!
+3FA424|¡Eso no lo sabes\nseguro!
+3FA44C|¡M-me baño\ntodos los días!
+3FA470|¡Cataplán!\n(Negro y parece sucio...)
+3FA498|¡No quiero luchar con un señor\nnegro y que parece sucio!
+3FA4CC|¡N-no quiero!
+3FA4DC|*s1Uoooh
+3FA4E8|¡¿Y-yo?!\n¿Con el Doctor Black?
+3FA50C|¡¿Ngh?!
+3FA518|¡N*s3 *s0¡No!\n*y¡No! ¡Yo no puedo!
+3FA54C|*s1Y-yo, yo...*s3 *s0¡¿Yooo?!
+3FA570|Quien luche con\nel Doctor Black...
+3FA594|¡Y*s3 *s0¡Yo lucharé!\n¿Verdad? *n*k1
+3FA5D0|(Aquí... ¿vale?)
+3FA5E8|(*n*k1)
+3FA5F4|(No se puede...)
+3FA614|(Por eso no puedo saber\n la identidad del de verde...)
+3FA65C|(Solo puedo ver\n los puntos débiles)
+3FA684|(Qué problema\n En realidad estas gafas...)
+3FA6B4|U-ugh...
+3FA6C8|¡Johnny!
+3FA6D8|E-eso no\npuedo hacerlo
+3FA6F8|¿Alguno de estos chicos...\nluchará con el Doctor Black?
+3FA734|Apostando\nmi identidad...
+3FA758|Q-qué...
+3FA768|*y¡El de verde!
+3FA77C|*y¡Entre los chicos que hay aquí\nelegid a quien luchará conmigo!
+3FA7C0|¿Elegir?
+3FA7CC|Por eso...*s1elegid
+3FA7EC|Hasta yo, tras perder tanto\nhe aprendido eso
+3FA82C|¡Tú eres\ndemasiado fuerte!
+3FA854|¡No lucharé\ncon el de verde!
+3FA874|...¡Bien!\n¡Ven, Doctor Black!
+3FA8A0|¡Con estas gafas puestas\nlucharemos en Mushiking!
+3FA8D0|Pero\nyo tampoco soy un ogro
+3FA8EC|¡Q*s3 *s0*y¡¿Qué dices?!
+3FA90C|*y¡Se ve todo\nde su punto débil!
+3FA938|*c1«¡Gafas descubre-puntos-débiles!»*c0\nSi miras a alguien con ellas...
+3FA97C|¡Y entonces\nhice esto!
+3FA99C|¡Qué falta de educación\nen el Dr. Nebu!
+3FA9CC|¡E-eh! ¡No hables\nmientras comes!
+3FA9FC|Lo hago\ntodo, Honey
+3FAA18|¡Eh! ¡Espera!\n¡Aún queda la promesa...!
+3FAA3C|Ñam, ñam\nÑam, ñam
+3FAA50|¡Yupi!
+3FAA5C|Puedes comer lo que quieras\nPero tendrás que hacerme algo
+3FAAA0|¡Honey, tu plato favorito:\ntortitas de miel!
+3FAADC|*y¡Bum!
+3FAAE8|Ja, ja, ja\nQué fácil
+3FAB08|...Ugh\n¿Cómo lo sabes?
+3FAB28|Teme muchísimo que\nrevelen su identidad
+3FAB64|Eso es\nEse hombre...
+3FAB7C|¡¿Identidad?!
+3FAB8C|De Johnny...
+3FABA4|¡Que\n*yrevelen su identidad!
+3FABCC|¡Exacto!\nTu punto débil es...
+3FABF0|¡He captado\n*ytu punto débil!
+3FAC24|Pero...\nAhora yo soy diferente
+3FAC48|Yo solo, sin descanso...\nPerdí contra ti una y otra vez
+3FAC94|¡Aaaaargh!
+3FACAC|¡Recibe\nmi ataque!
+3FACCC|Y yo...
+3FACE4|Cuando aparecías,\nluchabas en lugar del Dr. Nebu
+3FAD18|Pero cada vez que\nsorprendía al Dr. Nebu...
+3FAD44|¡Doctor Black!\n¿Otra vez?
+3FAD64|*y¡Dr. Nebu, combate!
+3FAD7C|Yo atacaba al Dr. Nebu\nsin descanso en todas partes
+3FADC4|(¿He tenido\n éxito alguna vez?)
+3FADEC|(...El plan del Doctor Black)
+3FAE14|Desde que apareció el de verde\nmis planes solo fracasan
+3FAE54|¡E-eso es!
+3FAE64|...Vaya\nSoy yo
+3FAE7C|¿J-Johnny?
+3FAE94|*y¡Tú, el de verde!*s3 *s0\n¡Tú!
+3FAEC0|Quien me interesa es...
+3FAEE0|Ji, ji, ji\nEso ya lo sé
+3FAF08|Lástima\nAquí no ha venido el Dr. Nebu
+3FAF38|Pero, Doctor Black
+3FAF4C|(Las chicas tímidas\n no son lo mío...)
+3FAF88|A-ah... No...
+3FAF98|¡Hitomi es muy tímida\nno la mires así!
+3FAFCC|¡Q*s3 *s0¡¿Qué pasa?!
+3FAFF0|Bien...
+3FB000|*y¡Ja, ja, ja!\n¡Así es!
+3FB024|*y¡¿Doctor Black?!
+3FB038|¡E-esa voz!
+3FB060|*y¡Ja, ja, ja!\nQué divertido, ¿eh?
+3FB084|¡Kyaa, kyaa!
+3FB0AC|¡N-no te esperes!\n¡Otra vez me ahogas, tú!
+3FB0E0|¡Espera!
+3FB0EC|*s2....*s0\nEl Dr. Nebu es increíble
+3FB12C|(Parece que algo\n está cambiando seguro)
+3FB164| (que le confió a *n*k2\n*c1 la carta Dr. NEBU Masters*c0)
+3FB1A4|(El Dr. Nebu*s2....
+3FB1BC|Lo que decía el Dr. Nebu\nera verdad
+3FB1EC|«¡Ganemos más compañeros\nde Mushiking con los combates!»
+3FB228|Ahora, no sé por qué, todos\njuegan juntos a Mushiking
+3FB26C|Noboru era el\nalborotador de la clase, pero
+3FB2A0|Sí, Hitomi\nya era muy tímida de por sí
+3FB2D8|Alrededor de *n*k2\nha aumentado mucho la gente
+3FB308|Ja, ja\nPor cierto...
+3FB324|Johnny\nEstá raro
+3FB350|Opuestos... Es verdad\nTiene razón Ryota
+3FB38C|Porque el Dr. Nebu y el Doctor Black\nson opuestos en todo, ¿no?
+3FB3D0|Ja, ja, Johnny\n¡Eso no puede ser!
+3FB3FC|Ah, hace poco\npor fin lo entendí
+3FB428|¿El Dr. Nebu y\nel Doctor Black?
+3FB444|¡¿S-se parecen?!
+3FB458|Esos dos*s2...*s0\nse parecen
+3FB480|Ja, es verdad, pero Ryota\nno tiene nada de que preocuparse
+3FB4C0|Dicen que últimamente el Doctor\nBlack ataca mucho al Dr. Nebu...
+3FB508|¿Qué pasa?\nRyota
+3FB520|Oye, Johnny
+3FB540|Estruendo\nEstruendo
+3FB554|¡Uah!
+3FB560|*y¡Kyaaa!
+3FB570|*y¡¿Qué es eso?!
+3FB584|¡Castigo por saludar\nmal a Johnny!
+3FB5B8|¡Castigo, castigo!
+3FB5C8|¡¿Q-qué es eso?!\n¿Ahora no le toca a Yuko?
+3FB5F8|¡Ahora tu rival, *n*k2\nque sea Noboru!
+3FB628|¡Vaya!\n¡Noboru!
+3FB644|*y(¿Quién...*s2...*s0\n será en realidad?)
+3FB678|(Últimamente siempre\n van juntos, pero...)
+3FB6B0|(Y además es el misterioso\n *c1Dr. NEBU Masters*c0)

@@ -1,0 +1,351 @@
+4070AC|*s2...*s0¿Q-qué pasa?
+4070C4|¿Dejar que gane\n*n*k2...?
+4070E0|¡Eso es! Hasta ahora\nhemos entrenado todos juntos
+40710C|¿Q-qué dices?\nNoboru
+407130|Parece que, al final, el que derrote\na Akira seré yo
+40716C|Bueno\nEsto es lo que hay
+407188|Y *c1Dr. NEBU Masters*c0, que\nquiere derrotar a Akira...
+4071D8|¡Je! Más o menos esto...\n...Pero qué soso
+407214|¡Uah!\n¿Pierdo en la final?
+407234|...He aprendido
+40724C|Parece que en el torneo hay que ir\nen serio o me meto en un lío
+40728C|Vaya\nEsto no pinta bien
+4072AC|¡Bien!\n¡Con esto gano el torneo!
+4072D8|¡Allá voy!\n¡Empiezo!
+4072F0|(Q-qué raro\n Noboru no es el de siempre)
+407330|Je, je, je, eso es\nPorque es «entrenamiento»
+407370|¡Si dices eso\nacepto el reto!
+407398|¡¿Q-qué?!
+4073A8|¿Es que *c1Dr. NEBU Masters*c0\nes un miedica?
+4073EC|Vaya, vaya\nQué gallina
+407410|¿Qué tal? ¿Hacemos tú y yo\nun combate de final?
+40744C|¡¿Eh?!\n.......¡Noboru!
+407470|Tenemos que ganar\nla siguiente final también
+407494|Vaya, entonces todavía no\nte llevas la *c1carta GP*c0
+4074D4|¡Bien!\n¡Con esto paso a la final!
+4074F8|¡Con esto\npaso a semifinales!
+407518|¡Bien!\n¡Supero la primera ronda!
+407534|Ay, ay, ay
+407540|Entonces quizá yo participe\ny busque ganar el torneo
+40757C|Ji, ji\n¡He ganado!
+407594|¡Vaya!\n¡He perdido!
+4075AC|(¡P-pues entonces Yuko\n podría ir en serio al torneo!)
+4075F0|¡Vaya!\n¡Qué desastre!
+407618|¡Yo, si juego en serio un poco\nperder así...!
+407650|¡Uf! ¡He perdido!
+407664|(¡Eso lo dijo Noboru\n por su cuenta!)
+4076A0|Ya que he dicho eso\nno puedo echarme atrás
+4076DC|Eh, eh, ponte serio\nDije eso contra Akira...
+40771C|¡Uah, he perdido!
+407730|¡Voy!
+407740|En el torneo no se puede perder\nni una vez, así que cuidado
+407774|O sea que *n, maestro\nperdió en algún sitio
+4077A8|¡Estoy otra vez\ncombatiendo...!
+4077C8|¡No te lo digo!\n¡Toma!
+4077E0|¿S-siempre\nno iba en serio?
+407804|¡Esta vez\nvoy en serio!
+407824|¡Ahora me toca a mí!
+407840|¡Uah!\n¡Qué ritmo tan rápido!
+40785C|¡Ahora yo soy el rival!\n¡Voy!
+407884|¡Eh!\nNo hay tiempo ni para respirar
+4078AC|¡Bien, empieza el combate!
+4078C8|«3 victorias seguidas» es...\nganar 3 combates seguidos
+407908|Escucha, *n*k1\n*c13 victorias seguidas contra todos*c0
+407944|(Es verdad, es un entrenamiento\n adecuado para el torneo...)
+407980|Pues, número 1\n¡Hitomi, allá voy!
+4079A4|Je, je\nQué divertido
+4079C0|Uuuh
+4079CC|*n*k2, piensa que es\nbuena práctica antes del torneo
+407A08|¡Ah, es verdad!
+407A1C|¿El torneo es por eliminatorias, no?\nEntonces ¡hay que ganar seguidas!
+407A64|¡¿Por qué de repente?!
+407A7C|¡N*s3 *s0*y¡Qué dices!
+407A94|¡Es un combate con la regla\nde que hay que ganar 3 seguidas!
+407AD4|Pues ahora\nel maestro *n...
+407AF8|Dije «¡he venido!» y\nno se dio cuenta de nada
+407B3C|¿Qué pasa?\nQué lento
+407B54|Vaya\n¿Cuándo has venido?
+407B68|¡Uah!\n¡Hitomi!
+407B80|Je, je, ¡entonces\nentrena conmigo!
+407BB0|¡N-no hago eso!
+407BD0|¡Eh, Noboru!\n¡No te relajes!
+407BFC|¡Uah, he perdido!
+407C10|¡Bien, he ganado!
+407C24|Por eso hoy todos entrenan\nconcentradísimos
+407C70|¡P-por fin\nel torneo oficial!
+407C90| *c2¡Segundo torneo del\n parque marino!
+407CC8|Sí, mira\n¡Mira eso!
+407CE8|¿Por fin?
+407CF4|Es que por fin...
+407D0C|Seguro que todos están\nmuy concentrados
+407D40|Ja, ja\n(Hitomi habla muy bajito...)
+407D6C|Les hablo y\ntodos... no responden...
+407DA0|E-esto... Es que...
+407DBC|¿Qué pasa?
+407DD8|¡De verdad, perdón!
+407DF4|¡R-Ryota\n¡Te pido perdón!
+407E24|Ah, Hitomi
+407E44|(¡¿M*s3 *s0*y¡¿Me ignoran?!\n ¿Será que llegué tarde?)
+407E88|*s1P*s2 *s1Perdón\npor llegar tarde...
+407EB4|*s1Esto...
+407ED0|Han venido
+407ED8|Ya todos...
+407EEC|¡Uah!\nHe llegado tarde
+407F04|¡En el torneo hay que ganar\nsin falta a Takeru!
+407F38|¡Sí!
+407F40|Uuuh...
+407F44|U...
+407F58|¡¿Si eres fuerte en Mushiking\npuedes hacer lo que quieras?!
+407F90|¡Tendrás que disculparte!\nTakeru, ¡estás equivocado!
+407FCC|En el próximo torneo\nsi yo gano a Takeru
+407FF8|...Yo eso no lo haré\nA cambio tendrás que prometer algo
+408040|¡Takeru!\n¡Me has enfadado!
+408068|¡No pienso\nperdonarte!
+408094|Y-Yuko...
+4080B8|Entonces tú también...
+4080D0|¿Qué es eso de territorio...?
+4080F0|¡¿Gemelos?!
+408108|¿Soso...?
+40811C|¡Uah!\nHe perdido...
+408140|¡He ganado!\n¡Con esto consigo la *c1carta GP*c0!
+408170|¡Bien!
+40817C|(Mmm... Algo es diferente\n del Noboru de siempre...)
+4081C0|¡Si dices eso\nno puedo retirarme!
+408200|Ah... eh\nNoboru...
+408220|¡Bien!\n¡He llegado a la final!
+408244|¡Con esto\nsemifinales!
+40825C|¡Con esto\nsupero la primera ronda!
+408278|Uuuh...
+408288|¡H-he perdido!
+408298|(Yuko podría ir en serio\n y participar en el torneo...)
+4082DC|¡Uah! He perdido...
+4082F8|(¡Eso lo dijo Noboru por su cuenta!)
+408320|¡Ay!\n¡He perdido!
+408338|¡¿Eh?! Entonces hasta ahora\n¿escondías tu fuerza?
+408370|¡¿Y-ya el siguiente combate?!
+40838C|¡Entonces\nvamos al combate!
+4083AC|(Pero si lo pienso bien\n quizá sea buen entrenamiento)
+4083EC|Uuuh
+4083F4|*y¡Qué dices!\n¿No es muy duro?
+408410|Ah...\nH-Hitomi, eres tú
+408430|¡Bien, he ganado!
+408444|*s2U...
+4084B8|Si puedo
+4084C4|Déjamelo
+4084D4|¡Las reglas de hoy son estas!
+40850C|Ji, ji, ji\n¡Lo he vuelto a hacer!
+40852C|*s1¡H o l a*s0 ¡Uah!
+408560|¡Otra gran\nsalva de aplausos!
+408580|¡Para estos dos, unidos por una\nsólida amistad!
+4085C0|(Ugh...)
+4085D0|(¡Eh, mira, todos miran!)
+4085F0|(...¡Q-qué! ¡Tú!)
+40860C|(«El que gana es el importante»)
+408630|(Es lo que dijo Takeru, ¿no?)
+408654|(¡Si me ganabas en el torneo!)
+408678|(¿Mm?... ¿Q-qué pasa?)
+408698|(Pero...)
+4086AC|(Je, je, vale)
+4086C0|(¡Si me haces esto\n no te lo perdono!)
+4086F8|(Takeru, gracias)
+408714|¡Un fuerte,\nfuerte apretón de manos!
+408734|¡Los dos que lucharon\nen la final!
+408754|¡Vaya, vaya!\n¡Esto es maravilloso!
+408780|Gracias\nTakeru
+4087A0|*y¡...¿Qué?!\n¡Haz lo que quieras!
+4087C0|*s1....Uuuh
+4087D4|*s1...Ugh
+4087E4|Basta con dar\nla mano y ya está
+408804|¡Con tanto\nambiente...!
+408824|Takeru
+408830|Y-yo no lo haré\nEso
+408850|¡Q*s3 *s0¡Q...\n¡¿Qué es *s3 *s0esto?!
+408884|*s1¡Apretón!*s3 *s1¡Apretón!
+4088A4|¡Bien!\n¡Dale la mano!
+4088C0|¡Qué detalle\nmás elegante!
+4088E8|¿Qué es eso\nde *c1Dr. NEBU Masters*c0?
+408914|¿Y eso\nlo hacen en la ceremonia de premios?
+40893C|Es que\nno nos dimos la mano
+40895C|Aún con Takeru...
+408978|Después de un combate\nlo normal es darse la mano
+4089B4|¡Q*s3 *s0¡Q*s3 *s0¡Q*s2...*s0\n¡¿Qué dices, tú?!
+4089F4|Aquí*s2...*s0\nquiero darte la mano
+408A20|¿Q-qué?
+408A30|Y... Takeru
+408A48|Y...
+408A54|¡Eh... qué\nvergüenza, oye!
+408A78|Uau*s2...*s0 llamamos la atención\nQ-qué vergüenza...
+408AAC|¿Recibimos ovaciones...?
+408ACC|Vaya\nNosotros también
+408AE0|¡Vosotros\nsois geniales!
+408AFC|¡Compañeros de entrenamiento!\n¡Qué envidia!
+408B24|¡Creo que es\ngracias a todos!
+408B48|Los que apoyaron\nmi entrenamiento
+408B68|Esta victoria\nno es solo mía
+408B98|Entrenaban\ncombates de bichos, ¿eh?
+408BC4|Antes de este torneo\nsiempre aquí
+408BE4|El jugador *n\ny su amigo
+408C04|Y es normal\nque...
+408C1C|Sí\nHay muchos, ¿eh?
+408C38|A ver...\nUno, dos, tres...
+408C5C|Zas, zas, zas, zas
+408C78|Zas, zas, zas
+408C90|¡Quien lo haya visto\nlevante la mano!
+408CAC|Creo que\nmuchos lo conocéis
+408CCC|En realidad, este\njugador *n
+408CF8|¡Es el jugador *n!
+408D0C|Y esta ya es\nsu segunda *c1GP*c0
+408D34|Con lo corta que\nes su historia en Mushiking
+408D58|¡Y ahora, atención\na este de aquí!
+408D8C|¡Otra gran\nsalva de aplausos!
+408DB0|Y para el jugador\nTakeru...
+408DD0|¡Esa rabia*s2...*s0 la desquitará\nen el próximo torneo!
+408E14|Pone una cara\nde muchísima rabia, pero
+408E68|¡Es el jugador Takeru!
+408E80|Aun así, nos mostró\nun combate maravilloso...
+408EB0|Perdió la ocasión de revalidar\nel torneo del *c2parque marino*c0...
+408EE8|Le faltó un paso
+408F00|¡Primero\nanunciamos al subcampeón!
+408F44|¡Pues ahora pasamos\na la ceremonia de premios!
+408F78|¡Sí!\n¡Sí, sí!
+408F98|¡Gracias a todos!
+408FB0|¡Es el resultado de entrenar\ncon todos vosotros!
+408FD4|¡Todos!
+408FE0|¡Bien!
+408FF0|...E-enhorabuena
+409018|¡Bien!\n¡*n*k1!
+40902C|*y¡A*s3 *s0¡Aargh...!\n¡Increíble!
+409058|¡Bien!\n¡He ganado!
+409074|Señor *c1Dr. NEBU Masters*c0
+40909C|Je, je, je\nTe espero
+4090B4|¡Ganaré sin falta!
+4090C8|En el próximo torneo\n*n*k1
+4090E0|¡T*s3 *s0¡Todavía no!
+409104|«*s2Perdón por ser tan débil*s0»\n¡Eso dirás!
+40912C|Eres tú quien\ndebería pedirme perdón, ¿no?
+409150|¿Con esta fuerza\nquieres que te pida perdón?
+409188|Je, je, je\n¡He ganado!
+4091A4|¡Uah!\n¡H-he perdido!
+4091BC|¡El que perderá\nserás tú!
+4091D8|¡Q...\n¡¿Qué amigos?!
+4091F8|¡Voy a combatir!
+40920C|¡Como amigo!
+409220|¡Y que Yuko y Noboru\nreciban tus disculpas!
+409258|¡Por eso\nvoy a ganar a Takeru!
+409274|Si somos amigos\nnos llevaremos bien, ¿no?
+409294|Entonces...\n¡Seremos amigos!
+4092BC|Darnos la mano
+4092CC|Cuando termine el combate
+4092E0|Porque ahora vamos\na jugar a Mushiking
+409314|Yo también*s2...*s0 creo que podría\nllevarme bien con Takeru
+40934C|¡Ugh...\nEse tío!
+409364|Ji, ji, ji, ji
+409378|¡Son como\nperdedores!
+40939C|Y los\ndemás...
+4093B8|Al fin y al cabo\n¡nosotros somos *c1GP*c0!
+4093D8|Yo creía que contigo\npodría llevarme bien, pero
+409420|Bueno\n¡Así debe ser!
+40944C|¡Aquí están!
+40945C|Las reglas del torneo de hoy son...
+40948C|Sí... Ya solo\npodemos mirar
+4094C0|¡Sí!\n¡El torneo del *c2parque marino*c0!
+4094EC|Ese resultado...
+409500|¡En cada combate\n*yconcentración total!
+409534|Con lo que hemos\nentrenado todos juntos
+40955C|Tranquilo\n*n*k2
+409574|...Ah, sí\nGracias
+409590|Je, je, Hitomi también\nes más fiable de lo que parece
+4095C4|Si pierdo antes de eso\nno sirve de nada, ¿no?
+4095F0|Que te preocupe ese odioso Takeru\nno tiene remedio, pero...
+40962C|S-sí, claro
+409648|Primero, concéntrate\nen el combate que tienes delante
+409688|Y quizá te preocupe también\nTakeru, pero...
+4096C0|Algún día\nluchareis en alguna parte
+4096F0|Y Akira, que\nahora no está aquí...
+409728|Sí...\n¡Es verdad!
+409740|¡Sí!\n¡Qué buena frase!
+40976C|¡Ay!\n¡Acabas de decir algo bueno!
+40978C|¡Perdón por\nser tan atrevida!
+4097BC|H-Hitomi...
+4097D0|Creo que es mejor, pero...
+4097F0|Primero será mejor\nconcentrarse en el combate de ahora
+409824|En vez de preocuparse\npor Akira...
+409850|E-esto... todos
+40987C|Mmm...
+40988C|Creo que\nno es así, pero...
+4098B0|¿Akira\ntiene miedo de alguien?
+4098D4|¿Qué... opináis?
+4098E8|Mmm\n¿Akira?
+409900|Evitó\nparticipar en el torneo
+409924|Por miedo a\nperder contra *n
+40993C|Seguro que es eso
+40994C|¡Q-qué raro!
+409958|Akira no está
+409970|Yo he mirado todo\nel recinto, pero
+4099A4|¡¿Q-qué?!\n¡¿Aún no ha venido?!
+4099C4|¡Es Akira!
+4099DC|Y...\n¿Va a venir alguien?
+4099F8|Takeru también\nvino antes...
+409A1C|Y\n*n*k2
+409A2C|Hitomi
+409A48|Yuko y\nRyota, ¿no?
+409A68|Están todos
+409A78|¿Qué dices, Ryota?
+409A9C|¡N-no está!
+409AB0|Justo cuando va a empezar\nel sorteo de emparejamientos...
+409AEC|¿Mm?\n¿Qué pasa?
+409AFC|¡O-oye\nTodos, esperad!
+409B18|...¡Ah!
+409B54|¡Comienza el torneo oficial\nen el *c2parque marino*c0!
+409B90|Bueno, por fin
+409BA4|¡He imitado a Johnny!
+409BD0|¡Hola a todos!
+409BEC|¡Es el momento de poner a prueba\nel entrenamiento de *n*k1!
+409C1C|Bueno\nYa es hora del torneo
+409C4C|Como se esperaba de *c1Dr. NEBU Masters*c0\nQué fiable
+409C88|¡¿D-de verdad?!
+409C9C|¡Dice que esta vez\nganará seguro!
+409CBC|*n*k1 a veces\nbromea, pero
+409CF0|¡Noboru, tranquilo!
+409D0C|(Vaya, qué remedio)
+409D28|(Es que no sé\n si podré ganar)
+409D5C|(Es un favor de Noboru\n ¡Hay que escucharlo!)
+409D94|(¡Vaya! ¡*n*k1!)
+409DA8|¡Ay, ay!
+409DB4|Plaf
+409DBC|J-ja, ja\nSi puedo...
+409DD8|*n...\nP-perdona
+409DF4|¡Hay que enseñarle que\nesa forma de pensar es errónea!
+409E34|Quien no gana\nda vergüenza
+409E54|¡Noboru, déjamelo a mí!
+409E70|¡Gana a ese...\nA Takeru!
+409E98|¡Por favor,\n*n!
+409EA8|Con un hermano así\nyo mismo me avergüenzo
+409EE0|*s2...*s0Perdón
+409EF8|*s1...*s0¡Qué tipo!\n*s1...*s0¡Qué tipo!
+409F2C|Je, je, je...
+409F40|Que los luchadores Mushi que no\nganan son basura...
+409F78|Pronto\nlo verás
+409F94|Bueno, da igual
+409FA8|Ya me he\ncansado de mirar
+409FC0|¿Otra vez\ncon el juego de amiguitos?
+409FDC|...Je, je, je
+409FF0|H-Hitomi...
+40A004|¡No quiero ver peleas de nadie\nen este sitio que tanto quiero!
+40A03C|Donde todos me aceptaron a mí\nque soy muy tímida
+40A078|Donde toqué Mushiking\npor primera vez
+40A0A0|Es un sitio\nque quiero muchísimo
+40A0BC|Aquí... este\n*c2parque marino*c0 es
+40A0E0|H-Hitomi...
+40A104|*y¡Basta!
+40A110|¡¿Qué has dicho?!
+40A120|¡No pienso hacer caso\nde todo lo que dices!
+40A144|¡Mushiking!\n¡Y las peleas!
+40A160|¡Ya no\nvoy a perder contra ti!
+40A188|...No perderé
+40A198|¿Qué significa eso?\n¿Eh?
+40A1B0|Te dije que no vinieras\ny vienes
+40A1E4|Más que eso...\nNoboru
+40A1FC|*s1Me tiemblan las piernas
+40A210|Por si me\nvuelven a abofetear
+40A234|Vaya, vaya\nNo pongas esa cara de miedo

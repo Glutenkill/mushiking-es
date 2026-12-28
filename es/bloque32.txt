@@ -1,0 +1,321 @@
+3EDCE8|*s2...*s3 *s0Qué pasada
+3EDD00|A... a... a...
+3EDD18|       Combate 10\n   Victoria perfecta de Johnny
+3EDD5C|Ja
+3EDD64|...¡Aaargh!
+3EDD78|*y...Ugh
+3EDD88|...Ugh
+3EDD94|*y...Ugh
+3EDDA4|¡Empieza el combate!
+3EDDBC|(La próxima, busca el empate\n ¡Perder perfecto no!)
+3EDDFC|U-ugh...\n(Y-yo también tengo orgullo)
+3EDE34|Venga*s2...*s0\nOtra vez
+3EDE54|*s2E...*s0esto*s2...*s0\n¡Imposible*s2...
+3EDE88|       Combate 9\n   Victoria perfecta de Johnny
+3EDEC0|¡¿P-por qué?!
+3EDED4|       Combate 8\n   Victoria perfecta de Johnny
+3EDF0C|N-no puedo ganar...
+3EDF1C|       Combate 7\n   Victoria perfecta de Johnny
+3EDF54|¡H-hiii!
+3EDF60|       Combate 6\n   Victoria perfecta de Johnny
+3EDF98|¡¿Q-qué está pasando?!
+3EDFB4|       Combate 5\n   Victoria perfecta de Johnny
+3EDFF8|       Combate 4\n   Victoria perfecta de Johnny
+3EE030|Ugh...\n¡La próxima no perderé!
+3EE050|       Combate 3\n   Victoria perfecta de Johnny
+3EE088|E-esto\n¡Es casualidad!
+3EE0A0|       Combate 2\n   Victoria perfecta de Johnny
+3EE0D8|(¡¿De verdad va a por 10 victorias\n perfectas seguidas*s2....*s0?!)
+3EE120|(¡¿Acaba de*s2...*s0\n sonreír Johnny un poquito...?!)
+3EE160|(Sonrisilla)
+3EE16C|¡Ganar 10 veces perfectas\nseguidas es imposible!
+3EE1A0|¿Qué? ¿Solo eso?\nPues vale, vale
+3EE1CC|*s1...Q-qué
+3EE1DC|¿Puedes darle la victoria\na Johnny?
+3EE200|Si Johnny gana\nperfecto...
+3EE228|Y 9 seguidas más...\nEs decir, 10 seguidas en total
+3EE264|¿Q-qué pasa?
+3EE274|Doctor Black\nTengo una propuesta
+3EE29C|¡Q-qué va! ¡Aún quedan\n999 combates!
+3EE2E0|¡Victoria perfecta!
+3EE2FC|¡Q-qué pasada!
+3EE30C|...Ja
+3EE318|¡A-aargh!
+3EE338|*y¡Vamos!\n¡*c2Johnny Mushiking*c0!
+3EE360|¡Primero te quitaré el barniz\nde esa leyenda tan falsa!
+3EE3A0|Ji, ji\nEl duelo con Nebu, después
+3EE3C4|¡Doctor Black!\n¡Duelo!
+3EE3DC|¡Combatiré\ncontigo!
+3EE3F8|Hoy\ncon ese sentimiento...
+3EE41C|Conozco a un hombre que\nno se recuperó y se marchó de aquí
+3EE45C|En este *c2Sakaeya*c0 vi a un\nhombre perder de mala manera
+3EE494|¿Mm?\n¿Has dicho algo?
+3EE4AC|*s2....\n...Ya no*s3 *s0perderé
+3EE4E8|¡Pensé que te habrían\ndado una paliza por ahí!
+3EE52C|Hace tiempo que no\noía rumores de ti...
+3EE568|Dicen que su fuerza\nera cosa de leyenda
+3EE5A0|He oído rumores de\n*c2Johnny Mushiking*c0
+3EE5E0|U-ugh...
+3EE5F8|¡Ah!\n¡Espera, Dr. Nebu!
+3EE630|Os lo dejo
+3EE644|*s1P*s3 *s1Perdona, pero...
+3EE664|*s1A... eh...\nA*s3 *s1aah...
+3EE690|(Dr. Nebu, vámonos\n ya a seguir con la investigación)
+3EE6C4|*s3....*s0T*s3 *s0Tú eres
+3EE6E4|¡Sí! Me llaman Johnny...\n¡*c2Johnny Mushiking*c0!
+3EE724|¡*c2Mushiking *yJohnny*c0!
+3EE744|¡Existía! ¡Existía de verdad!\n¡Mi héroe!
+3EE774|¡No hay duda!
+3EE78C|Aparece ante quienes\namán Mushiking
+3EE7BC|Sombrero de vaquero\ny pañuelo...
+3EE7E0|De norte a sur\nde todo Japón
+3EE808|Con un traje\ntodo verde...
+3EE834|¿Q-quién\neres*s3...*s0 tú?
+3EE858|*s3 *s0¡No puede ser!*s3 \n*s0¡Es que!*s3 *s0¡Es que!
+3EE88C|*s2A... a...*s0\n¡Ese es!
+3EE8B0|Ese duelo...\nYo lo aceptaré
+3EE8E4|*s1     *s0*y¡Un momento!
+3EE91C|*s1E-ese duelo a 1000...
+3EE93C|*s1U-ugh...\nN-no hay remedio...
+3EE968|¡Dice que\nharéis 1000 combates!
+3EE98C|¿Duelo a 1000?\nPues ante todos...
+3EE9C0|*y¡Ja, ja, ja!\n¡Por fin te decides!
+3EE9EC|D-Doctor Black*s2...*s0\nLo he decidido
+3EEA14|¡B-bien!
+3EEA20|(Si el encargado Nishiyama\n ya no está...)
+3EEA54|(Pensé que el encargado Nishiyama\n lo arreglaría si venía)
+3EEA98|(Con lo que me costó\n huir a *c2Sakaeya*c0...)
+3EEAD4|(Uf... A-así no tengo\n más remedio que aceptar el duelo)
+3EEB14|¡Vaya, el local*s2...*s0\nse llena de gritos de Dr. Nebu!
+3EEB54|*s1¡Dr. Nebu!*s3 *s1¡Dr. Nebu!*s3 \n*s1¡Dr. Nebu!*s3 *s1¡Dr. Nebu!
+3EEB9C|¡Dr. Nebu!\n¡No pierdas!
+3EEBB8|¡Vaya, el público\nanima al Dr. Nebu!
+3EEBF4|¡D-Dr. Nebu!
+3EEC18|U-uuuh...
+3EEC2C|*y¡Venga, ¿cuál eliges?!
+3EEC48|(*s2....*s0Puaj\n L-lo he imaginado)
+3EEC7C|(¡Y*s2...*s0\n con *c1tomates*c0 maduros!)
+3EECB0|(Pero un ataque de *c1tomates*c0\n tampoco me deja investigar)
+3EECFC|(Con 1000 combates no llego\n a tiempo con la investigación...)
+3EED38|¡¿Cómo contraatacará\nel Dr. Nebu desde aquí?!
+3EED70|¡Ahora el Doctor Black\nacorrala al Dr. Nebu!
+3EEDA8|¡Una de dos!
+3EEDC0|¿1000 combates
+3EEDD4|o *c1tomates*c0?
+3EEDE4|¡Déjate de excusas y elige\ncomo un hombre!
+3EEE1C|¡Es por el Doctor Black,\nque va a por el archivo!
+3EEE50|¡El próximo Mushiking\nno saldrá!
+3EEE7C|Si la investigación\nse retrasa más...
+3EEEA0|*y¡Q-qué! ¡La investigación\nva ya muy retrasada!
+3EEED4|¡Más\nmelosos y asquerosos que antes!
+3EEEFC|¡Con esto, si ataco\nel laboratorio...!
+3EEF24|*y¡Ya tengo\n*c1tomates*c0 maduros!
+3EEF50|Ji, ji, ji\nEsta vez, más que los *c1tomates*c0...
+3EEF80|Pues, como prometimos,\n¡ataque de *c1tomates*c0 al laboratorio!
+3EEFC8|¡Eso lo decidió el Doctor Black\nsolo, por su cuenta!
+3EF000|¡Doctor Black contra Dr. Nebu\nen un duelo a 1000 combates!
+3EF03C|¡Pero si lo prometimos!
+3EF060|¡Dr. Nebu y Doctor Black\nsalen al escenario!
+3EF09C|¡Vaya, aquí aparece...\nel famoso de Mushiking!
+3EF0D4|¡Venga ya! ¡Resígnate\ny lucha contra mí!
+3EF114|*y¡E*s3 *s0¡Espera, Doctor Black!\n*y¡Ahora no puedo!
+3EF154|*y*s2.......*s0\n¡¿Q-qué?!
+3EF180|Pero bueno...\nQué prisas tenéis...
+3EF1B8|*y¡Mira!\n¡Mira eso!
+3EF1CC|Ryota\n¿Qué pasa?
+3EF1E8|*s2....*s0¡E*s3 *s0¡Eso!\n¡*n*k1!
+3EF214|El espectáculo de héroes\nse está alborotando
+3EF250|¡¿Qué\nestá pasando?!
+3EF26C|¡¿Qué pasa?!
+3EF2A0|¡Que existió un luchador Mushi\nfuerte y genial!
+3EF2D4|¡Yo nunca olvidaré a\n*c2Johnny Mushiking*c0!
+3EF314|Pero bueno, eso\nno tiene remedio
+3EF33C|Por eso nadie habla ya\nde *c2Johnny Mushiking*c0
+3EF380|Aunque hace mucho que\nno se oyen rumores de él
+3EF3C0|Ryota...
+3EF3E0|...Eso oí\n¡Es mi héroe!
+3EF414|¡Que no va a los torneos\nporque es demasiado fuerte!
+3EF450|Es mi héroe\nFuerte... y genial...
+3EF48C|¡*c2Johnny Mushiking*c0\n¡existió sin duda!
+3EF4E8|¡No!\n¡Estaba de verdad!
+3EF510|¡N-no!
+3EF520|Ya veo...
+3EF534|Dicen que solo se\nextendió el rumor...
+3EF580|No se sabe si *c2Johnny Mushiking*c0\nera una persona real
+3EF5C4|Y... delante de Ryota\nes difícil decirlo, pero...
+3EF604|Y el motivo*s2...*s0\nno se sabe en absoluto
+3EF63C|¡¿P-por qué?!
+3EF650|Desapareció de golpe\nen un momento dado
+3EF684|Verás, *n*k2\n*c2Johnny Mushiking*c0...
+3EF6BC|...Ya no está
+3EF6E0|...Pero
+3EF6EC|Entonces todos los demás\ntambién lo creían de verdad
+3EF724|Bueno, nadie lo había visto\nasí que eran rumores...
+3EF768|¡Eso se rumoreaba!
+3EF788|«¡El luchador Mushi más fuerte!»
+3EF7A4|Su estilo de lucha\nque cambiaba a placer
+3EF7C4|Adivinaba con\nintuición salvaje...
+3EF7EC|O luchaba de forma\nteórica...
+3EF818|¡Era\nfortísimo!
+3EF838|*c2Johnny Mushiking*c0 era...\n¡De verdad! ¡De verdad! ¡De verdad!
+3EF884|Mira\n*n*k1
+3EF894|¡¿No conoces a\n*c2Johnny Mushiking*c0?!
+3EF8CC|¡¿Eh?!
+3EF8D8|¿Eh?\n¿*n*k2 no lo conoce?
+3EF8F4|....\n¿Ya no se le puede ver?
+3EF910|¡A *c2Johnny Mushiking*c0, del que\ndicen que es fuerte y genial!
+3EF954|Me habría gustado verlo una vez
+3EF970|Ja, ja, claro\nSiendo tan famoso
+3EF9A8|Oye, *n*k2\n¿conoces a *c2Johnny Mushiking*c0?
+3EF9E0|*c2Johnny Mushiking*c0\nes mi héroe...
+3EFA18|¿Veías mucho estos\nespectáculos de héroes?
+3EFA4C|No, es que...
+3EFA60|¿Eh? ¿El qué?
+3EFA74|¿Y tú, Ryota?
+3EFA90|Aún no conozco\nbien a *n*k2
+3EFAC4|Pensaba que te gustaba, pero\n¿que aún vas...?
+3EFB00|Ja, ja, ¡es broma!
+3EFB1C|Entonces, ¿vamos a ver el\nespectáculo en vez de jugar?
+3EFB58|Pensé que a *n*k2\nle gustaban estas cosas
+3EFB90|Ah, ¿sí?
+3EFBB0|*n*k2\nparece de los que van
+3EFBD4|*n*k2\n¿ibas a ver espectáculos de héroes?
+3EFC00|Aquí a veces hacen shows de\nhéroes de series de televisión
+3EFC48|Ja, ja, parece que hoy\nhay espectáculo de héroes
+3EFC7C|Hay\nmuchísimos niños
+3EFCB8|¡El héroe de la leyenda\nno saldrá!
+3EFCE8|¡Más!\n¡Si no gritáis más fuerte...!
+3EFD10|Mmm...\n¡Así no vale!
+3EFD48|¡Venga, todos!\n¡Gritad fuerte!
+3EFD6C|E-esto no puede ser...
+3EFD88|No hace falta\ntanta prisa, no pasa...
+3EFDBC|¿Qué te pasa,\nRyota?
+3EFDE8|¡¿A-así es?!
+3EFDFC|Vaya\n¿Por qué será?
+3EFE1C|¿No está?
+3EFE28|Vaya
+3EFE30|¡¿Q-qué, qué?!
+3EFE48|....?
+3EFE54|Hoy hay\nmuchos niños
+3EFEFC|¡Vamos a darles\nuna buena!
+3EFF24|Bah, ¿*c1Dr. NEBU Masters*c0\no lo que sea? ¡Qué me importa!
+3EFF78|Por eso te pedimos\nque nos eches una mano, Kuwa
+3EFFA4|Así que*s2...*s0\nseñor *n
+3EFFC4|¡A derrotar\na Honey, Kuwa!
+3EFFE4|¡Hoy sí que\nel señor *n!
+3F0000|¡E-eh, Honey!\n¡Quédate quieta, bicho!
+3F0030|(Me suena\n de algo...)
+3F005C|(¡\n La risa de Honey...!)
+3F0080|U-uuhm...
+3F0094|¿Qué hacemos?\n*n*k1
+3F00AC|¡Ha pasado, Kuwa!
+3F00C4|¡Q-qué desastre...!
+3F00F4|¡Vamos a jugar\na Mushiking!
+3F0118|Qué buen sitio\nMe sentaré aquí un rato...
+3F0158|Pero...\nEste tal *c2parque marino*c0
+3F0184|¡Bah! ¡Qué débil!\n¡Gané de sobra!
+3F01B8|¡Hiii!\n¡Honey es fortísima!
+3F01D4|¡No te lo perdono, Kuwa!
+3F01EC|¡R-Rey Kuwa!\n¡Hoy, hoy precisamente...!
+3F0218|(Será cosa mía...)
+3F0230|(¿No habrán brillado\n raros los ojos de Honey?)
+3F0274|¡Honey, hasta luego!
+3F0288|Todos*s2...*s0\nseguid cuidándome, Honey
+3F02BC|¡Pues vuelvo con el Dr. Nebu\nal laboratorio, Honey!
+3F02EC|¿A-así es, Honey?
+3F0308|Venga, volvamos ya
+3F031C|¡N-no! ¡No, Honey!\nEso no se debe mirar
+3F0350|¡Qué divertido, Honey!\n¿Honey puede jugar también?
+3F0380|Oye, Dr. Nebu\n¿qué hacéis los dos, Honey?
+3F03B0|*y¡Ja, ja, ja, ja...!
+3F03D0|Honey aún tiene que\nseguir trabajando...
+3F0410|Mmm... bueno, vale\nPor hoy basta con esto
+3F044C|Mmm, qué raro\nEl programa era perfecto...
+3F0484|Ugh... La señal del\nPrograma Black se ha apagado...
+3F04C4|¡El sereno Rey Kuwa es\nel más indicado para ayudar a Honey!
+3F0500|¡Se echó a llorar\nante el señor *n, Kuwa!
+3F051C|¡E-es el Rey Mushi,\nque antes...!
+3F053C|¡Con esa cabeza de chatarra no\npodrías hacer nada si falla, bicho!
+3F057C|¡El Rey Kuwa llegaría antes\na donde está Honey, Kuwa!
+3F05B8|¡P-pero el Rey Mushi\nes lento, Kuwa!
+3F05DC|¡¿Q-qué fue eso, bicho?!\n¡Yo ayudo a Honey, bicho!
+3F0620|Ay, ay...
+3F0630|¡¿Eh?!
+3F0648|El Rey Mushi y el Rey Kuwa\nestán por allí...
+3F067C|¿Eh*s2...*s0 Honey?
+3F0698|¡S-sí, Honey!
+3F06AC|Así es, Honey, hay que dar\ngracias al Rey Mushi y al Rey Kuwa
+3F06E4|Es como tener\ndos hermanos mayores
+3F0708|Sí, qué amables\nson tus compañeros
+3F0730|Ja, ja\nQué bien, Honey
+3F0748|¡P-pero ahora el Rey Kuwa\nirá enseguida a tu lado, Kuwa!
+3F0784|Iré enseguida, bicho\nPuedes estar tranquila, bicho
+3F07B0|¡A partir de ahora, si pasa algo\nel Rey Mushi...!
+3F07DC|Rey Mushi, Rey Kuwa\nperdonad las molestias, Honey
+3F0814|Es verdad, Kuwa, por un momento\nme preocupé mucho, Kuwa
+3F0850|Honey\n¡Qué bien, bicho!
+3F0868|¡Uau!\n¡Gracias, Honey!
+3F0880|Porque *n*k1\nte ayudó
+3F08A4|Pero ya no pasa nada
+3F08F0|Y\n¿dónde estoy, Honey?
+3F0910|Eh*s2....\n*s0Es el Dr. Nebu, Honey
+3F0934|Ja, ja\nPerdona el engaño, Honey
+3F0958|¡¿E-es verdad, Honey?!\n¡¿Dónde?! ¡¿Dónde está, Honey?!
+3F0994|Parpadeo
+3F099C|Aquí tengo unas tortitas\nde miel recién hechas, pero...
+3F09D4|Vaya\nQué pena
+3F0A08|Déjame dormir\nun poquito más, Honey...
+3F0A38|Z-zzz...\nTengo sueño, Honey...
+3F0A68|Honey\nBuenos días
+3F0A78|Bien\nCreo que ya está arreglada
+3F0AA4|Tecleo, tecleo, tecleo
+3F0AC0|Tecleo, tecleo
+3F0AD4|Honey es un modelo nuevo, no debería\ntener fallos como este...
+3F0B18|Aun así\n¿por qué habrá pasado esto...?
+3F0B4C|N-no...\nNo es para tanto
+3F0B68|Nos has vuelto a salvar\nGracias
+3F0B94|¿Dicen que paraste\nel descontrol de Honey?
+3F0BC0|*n*k1\nganó el combate
+3F0BE4|Vaya, vaya, vosotros dos\n¡no volváis a pelearos!
+3F0C20|¡Rey Kuwa, Kuwa!
+3F0C2C|¡R-Rey Mushi, bicho!
+3F0C40|¡¿Q-qué dices, bicho?!\n¡La culpa es del Rey Mushi, bicho!
+3F0C78|Honey, Rey Mushi\n¡Perdonad, Kuwa!
+3F0C9C|¡Por pelearte con el Rey Mushi\nHoney falló, Kuwa!
+3F0CDC|¡N-no, Kuwa! ¡El Rey Kuwa\nes tonto, tonto y chatarra...!
+3F0D14|¡Es culpa del Rey Mushi, que\nse despistó, bicho!
+3F0D48|¡El D-Dr. Nebu\nnos regañará, Kuwa!
+3F0D6C|¡Hiii!\n¡Honey ha fallado, bicho!
+3F0D9C|*s1No existe programa. No existe\nprograma. No ex...
+3F0DDC|Pii, grrr
+3F0DEC|¿Eh?\nHoney...
+3F0E04|¡Eres genial,\n*n*k1!
+3F0E1C|¡Bien!\n¡He ganado el combate!
+3F0E3C|¿Estás preparado?\n¡Vamos!
+3F0E60|¡Vaya, un crío de rival...\nMe subestiman!
+3F0EA4|¿Mi rival\neres tú?
+3F0EC4|(Me han quitado\n el papel de listillo, Kuwa...)
+3F0F00|*y¡No entiendo nada, Kuwa!
+3F0F1C|¡Tiene el deber de ayudar\nal robot escarabajo, bicho!
+3F0F50|¡E-*c1Dr. NEBU Masters*c0!
+3F0F78|Señor *n\n¡Ayúdenos, Kuwa!
+3F0F9C|¡Hiii! ¡Hiiii!\n¡Honey está descontrolada, bicho!
+3F0FD0|¡Te dejaré claro\nquién gana el combate!
+3F0FF8|Si tenéis quejas\n¡el señor Honey ahora mismo...!
+3F1028|¡El señor Honey\nno tiene asuntos aquí!
+3F1054|¡¿Súper robot chatarra?!\n¡Contra tal chatarra...!
+3F10B0|¡No somos robots inútiles, Kuwa!\n¡Somos queridos por los niños...!
+3F10F0|¡Q-qué!\n¡¿Qué dices, bicho?!
+3F1110|¿Qué?\n¿Sois una pareja de robots inútiles?
+3F1138|¡Es «Mushiking, amable\ny divertido»!*s3 *s0, Kuwa
+3F1168|El robot escarabajo\njunto con los niños...
+3F1190|¡S-sí, Kuwa!\n¿Qué te pasa, Kuwa?
+3F11BC|*y¡Eh, Honey!\n¡¿Qué haces, bicho?!
+3F11E4|Que se ponga\ntan violenta...
+3F1204|El r-robot escarabajo...
+3F121C|¡Uah, uah!
+3F1228|*y¡Ahora pórtate bien y\ndéjame jugar a Mushiking!
+3F1264|¡Después os haré\nturnos a cada uno!
+3F128C|¡Eh!\n¿Me escuchas?
+3F12A0|¡Socorro!
+3F12B0|¡Este robot escarabajo\nda miedo!

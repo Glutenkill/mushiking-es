@@ -1,0 +1,357 @@
+3F45B8|¡Esta vez no perderé,\nNoboru!
+3F45E0|Vaya, no has huido\ny has venido
+3F4600|...Tsk
+3F4610|Seguro que en el próximo combate\nverás lo fuerte que es un *c1GP*c0
+3F4650|Tsk, pues*s2...*s0\n¡Las veces que haga falta!
+3F4688|Si lo repites\nlo entenderás, creo
+3F46BC|(R-Ryota...)
+3F46D8|*y¡¿Q-qué dices?!
+3F46EC|¿No fue Noboru quien ganó\nde chiripa antes?
+3F4720|«En Mushiking\nhay chiripas», ¿no?
+3F4748|Porque antes lo dijo\nel propio Noboru
+3F4780|¡¿Q-qué?!
+3F4790|Ja, ja\n¿Eso crees?
+3F47B0|Bueno, con esto queda demostrado\nque fue de chiripa
+3F47F0|(*s2....*s3 *s0¡\n ¡Es-es verdad!)
+3F481C| (Toda la clase me llamará\n «*c1GP*c0 de chiripa»)
+3F485C|(Vaya\n Hay que hacer algo...
+3F4888|¡Bien!\n¡He ganado!
+3F48A4|¡Uf, he perdido!
+3F48E4|¡*n va a enseñaros\na jugar a los combates!
+3F4918|¡Eh, chicos!
+3F492C|(Noboru*s2...)
+3F4944|E*s2...*s0eh*s2...\nS*s3 *s0Sí
+3F4970|¡Enséñanos Mushiking\naquí!
+3F4998|Como *n*k1 es el centro\nde atención de todos
+3F49C0|Seguro que solo quiere\nbuscar pelea
+3F49E8|No quiero decirlo, pero\nignoremos a Noboru
+3F4A20|N-Noboru...
+3F4A38|*s1Y qué si es fuerte\nen Mushiking...
+3F4A74|*s1Jo\nSolo por ser *c1GP*c0...
+3F4A9C|El señor *c1GP*c0 tiene a toda\nla clase esperándole, ¿no?
+3F4AD8|M-me voy
+3F4AF0|¡C*s3 *s0¡Cállate!
+3F4B08|¡Eso es\nsolo buscar bronca!
+3F4B2C|¡N*s3 *s0*y¡No digas eso!
+3F4B44|¡Es que\n*yno soporto tu cara!
+3F4B70|Total, que siempre «¡*c1GP*c0 esto,\n*c1GP*c0 lo otro!» y todos lo adulan...
+3F4BB0|¿E-eso es manera de hablar...?
+3F4BCC|*y¡Seguro que sí!
+3F4BE4|Bah, eso...\n¡fue por casualidad!
+3F4C10|¡Pero si ganó\na Noboru!
+3F4C30|N-Noboru\nAhora *n*k1...
+3F4C54|Y*s3 *s0Yo...\nNo lo acepto
+3F4C78|Murmullo, murmullo\nBullicio, bullicio
+3F4C94|¡Ganar el torneo\nno es casualidad!
+3F4CB4|¡Como se esperaba\nde *n*k2!
+3F4CCC|¡Uau!\n¡Los *c1GP*c0 sí que son fuertes!
+3F4CF8|¡Bien!\n¡Victoria de *n*k1!
+3F4D18|¡Ugh... Perdí...
+3F4D34|¡Bien!\n¡He ganado!
+3F4D48|(¡*n*k1!\n ¡No pierdas!)
+3F4D64|Bueno, ya es hora*s2...\n¡Empecemos el combate!
+3F4DA4|(Ojalá que Noboru\n sea débil...)
+3F4DD0|(Pensar así\n no está bien, pero...)
+3F4E00|(¡Me llamarán\n «*c1GP*c0 de chiripa»...!)
+3F4E38|(Y si pierdo...)
+3F4E58|(Aunque gane, dirán\n «claro, es *c1GP*c0»...)
+3F4E94|(A *n*k1 no le\n sale nada bien, ¿eh?)
+3F4EC8|(Este combate\n si lo pienso bien...)
+3F4EF0|(Uf, toda la clase\n nos ha seguido...)
+3F4F2C|Yo vendré\naquí la próxima vez
+3F4F50|Vaya, ¡hay Mushiking\nincluso en un sitio así!
+3F4F84|Bullicio, bullicio\nMurmullo, murmullo
+3F4FA8|Bueno, si no quieres...\nNo te obligo
+3F4FDC|Uuugh
+3F4FE4|Cuchicheo, cuchicheo\nCuchicheo, cuchicheo
+3F5000|(¿Será de verdad\n un *c1GP*c0 de chiripa...?)
+3F5030|(¿Por qué evitará\n el combate con Noboru...?)
+3F506C|Si pierde conmigo, será un «*c1GP*c0 de\nchiripa» y eso sería malo
+3F50B8|*s1B*s3 *s1Bueno, es normal\nLo entiendo, lo entiendo
+3F50EC|¿Eh? ¿Te animas?\nQué valiente
+3F511C|¡Noboru! ¡Si dices eso...\n¡lucha conmigo!
+3F5150|¿Qué tal?\n¿Un combate?
+3F5170|Si eres fuerte, no podrás\nperder contra uno como yo, ¿no?
+3F51A4|*y¿Qué tal un combate\nde Mushiking contra mí?
+3F51D0|Entonces\n¿qué tal esto?
+3F51F4|*s2Pues*s3 *s0\n¡Quién sabe!
+3F5214|¡No se llega a serlo\nsolo con unas cuantas chiripas!
+3F524C|¡Eso no es verdad! ¡Ganar el torneo\nes dificilísimo!
+3F528C|Bah
+3F5294|Con un poco de suerte\ncualquiera puede
+3F52D0|Basta con ganar unas cuantas\nveces en Mushiking, ¿no?
+3F5300|Por mucho que griten\n*c1GP, GP*c0...
+3F5334|N-Noboru\nNo hace falta hablar así...
+3F5364|Sí, sí\nQué importante
+3F5380|*s0Y además también eres\n*c1Dr. NEBU Masters*c0*s2...*s0
+3F53C8|*s1¡Ah!*s3 *s1\n¡Y no solo eso!
+3F53F0|*s1Señor *c1Gran Jugador*c0
+3F5418|*s1Qué creído eres, ¿eh?
+3F543C|*y*s2.......*s0¡Bah!
+3F545C|¡Yo primero!\n¿Vale? *n
+3F5478|*n*k2\n¡Enséñame a mí también!
+3F5494|¡¿H-hasta Hitomi?!
+3F54AC|Ji, ji, siendo *c1GP*c0\n¡eres muy popular!
+3F54DC|N-no digáis eso\n¡Ayudadme!
+3F5508|Ja, ja\nQué dura es la fama, ¿eh?\n
+3F552C|R-Ryota...
+3F5540|¡Uah, uah...!
+3F5550|¿Verdad?\n¡*n*k2!
+3F5560|¡No es verdad!
+3F5578|¡Tú no\npodrás serlo nunca!
+3F559C|¡Llegar a ser *c1GP*c0\nes dificilísimo!
+3F55DC|¡Eh!\n¡¿Qué dices?!
+3F55F8|Así yo también\n¡intentaré ganar el torneo!
+3F5624|¡Yo también! ¡Yo también!
+3F563C|¡La próxima vez\nenséñame a mí también!
+3F5660|Ser bueno en Mushiking\nes genial, ¿eh?
+3F5690|¡Es verdad!
+3F56A4|El *c1Gran Jugador*c0 es\nde otro nivel, ¿eh?
+3F56E8|Y encima\n«enséñame»...
+3F5710|Y el profesor Tokunaga\ndijo que eres fuerte...
+3F573C|¡*n\nqué genial!
+3F5770|*n, la próxima vez\nenséñame a jugar a mí
+3F57A4|Bueno\nyo me voy
+3F57C0|Vaya, ya\nes tan tarde
+3F57F0|Esto no solo vale para Mushiking\nsino también para vivir
+3F5834|Si solo te lamentas tras perder\nnunca progresarás
+3F5874|Y si te envalentonas por ganar\nluego sufrirás las consecuencias
+3F58BC|Ji, ji, Ryota\nExacto
+3F58D8|¿Sin rendirte al perder...\n¿verdad?
+3F58F8|Y sin presumir al ganar...
+3F5910|Podrás brillar otra vez en el torneo\nEsa actitud...
+3F5954|Ji, ji, ji, buena actitud\nSi tienes esa manera de ser
+3F598C|Pero si te lo tienes muy creído\nlos demás te tendrán manía
+3F59D0|Ji, ji, ji\nQué seguridad tienes
+3F5A00|Fuiste fuerte en el último torneo\nHe cambiado mi opinión de ti
+3F5A40|Ah, y además*s2...*s0\n*n
+3F5A60|Mm...\nPues hoy lo dejamos aquí
+3F5A88|¡Tilín, tilón!\n¡Tilín, tilón!
+3F5AA4|En el curso alto y bajo del río\nel tamaño de las piedras...
+3F5AD8|...por lo tanto
+3F5AF0|¡Haz lo que quieras! ¡Llámame\n«de chiripa» o como quieras!
+3F5B28|¡Esta vez no perderé!
+3F5B40|(R-Ryota...)
+3F5B60|¡Ay!\nH-he perdido...
+3F5B88|(¡¿M-mi cara no\n le gusta?!... Qué disgusto)
+3F5BC4|¡Bien!\n¡He ganado!
+3F5BE0|P-pero...\nUn combate por ese motivo...
+3F5C14|¡Noboru! ¡Duelo!\n¡Aquí no me echo atrás!
+3F5C44|¡!
+3F5C4C|¡Hasta Hitomi\ndice eso!
+3F5C6C|¡Más que eso\nayudadme!
+3F5C88|R-Ryotaaa...
+3F5CA4|N-no... Es que...\nEsto...
+3F5CCC|Ah... Es que...
+3F5D54|Qué remedio
+3F5D60|¡Imperdonable!
+3F5D70|No quiero ir
+3F5D7C|¡Quiero participar!
+3F5D8C|¡Primero ganar el próximo torneo\ny desafiar a Akira!
+3F5DCC|¡Eso, eso!
+3F5DD8|¡Pues si está decidido...\n¡a entrenar duro!
+3F5E0C|Ja, ja, Yuko\nQué cosas más fuertes dices
+3F5E44|*y¡¡¿¿Eeeh??!!\n¡¿Y-yo?!
+3F5E68|¡*n*k2 tiene que\nganar a Akira!
+3F5E94|Pues... Entonces...
+3F5EB0|Se contiene él mismo y\nnunca participa en torneos
+3F5EE4|Johnny es\nfortísimo, así que...
+3F5F08|¿Por qué?
+3F5F14|Ah\nEso creo que es imposible
+3F5F34|Por ejemplo*s2...*s0\n¿qué tal Johnny?
+3F5F60|¿E-existe alguien tan fuerte?
+3F5F7C|Entonces, ¿no basta con\nganar a Akira?
+3F5FB0|Es verdad\nTiene razón *n*k2
+3F5FD0|S-sí...
+3F5FE0|Akira*s2...*s0\nCreo que no nos escucharía
+3F6010|Como Takuma perdió...\nAhora diga quien diga lo que diga...
+3F6054|P-pero...\nNo hay remedio
+3F6070|Ji, ji\nNo es nada
+3F608C|¿Eh?\n¿Has dicho algo, Yuko?
+3F60E4|(El Dr. Nebu le dio a *n*k2\n la *c1carta Dr. NEBU Masters*c0
+3F6124|Ji, ji\nQué fiable eres
+3F6148|¡Lo importante en Mushiking\nes pasar un buen rato con amigos!
+3F6178|Lo importante en Mushiking\nno es ganar o perder...
+3F61AC|¡Sí! *y¡Es Akira, claro!\nY se lo haré entender
+3F61E8|¡Bien!\n¡Pues entonces...!
+3F6204|*n*k1...
+3F6210|¡Yo también pienso igual!
+3F6228|Takuma le tendió la mano\ndiciendo que se divirtió...
+3F6278|Akira*s2...*s0\n*y¡No te lo perdono!
+3F62A0|*s1...N*s3 *s0No te lo perdono
+3F62C0|Esas cosas de amiguitos\nhacedlas entre blandengues
+3F62F8|Vale
+3F6300|De que ese es\nel objetivo de Mushiking
+3F6328|Para eso hacen falta amigos\ny pasarlo bien con ellos, eso es
+3F6370|No... Te darás cuenta\nMushiking es un juego divertido...
+3F63B4|Vale, entendido\n...Tú también lo notarás un día
+3F63E8|*s2Ah...*s0Akira
+3F6404|Ningún motivo*s2...*s0\n¿no?
+3F6434|¿Por qué tengo que darle la mano\na un blandengue débil?
+3F6478|En Mushiking soy más fuerte yo\nY tú eres débil
+3F64AC|No le doy la mano\na un blandengue
+3F64D0|*s1Eh...
+3F64DC|*s1...No
+3F64F0|¿Eh*s2...*s0\n¡¿A*s3 *s0¡¿Akira?!
+3F651C|El emocionante final del Campeonato\nArena Stars llega ahora...
+3F6560|¡Vaya! ¡Aquí Takuma\ntiende la mano!
+3F65B4|Akira\nBuen combate
+3F65E8|¡Nuevo rey*s2...*s0*y¡Akira!
+3F6608|*y¡Nuevo rey de Haneda City!
+3F6628|¡Genial!
+3F6634|*y¡Uau! ¡Uau! ¡Uau!
+3F6654|¿Haneda City*s2...*s0\nEl más fuerte?
+3F6680|Akira...
+3F6694|Que lo reconozca Takuma, el mejor\nde Haneda City, significa...
+3F66CC|¡¿Q-qué pasa?!\n¿Qué quiere decir?
+3F66FC|*y¡Ha soltado una frase\nde rendición!
+3F6728|¡Vaya! ¡Aquí Takuma\nle dice a Akira...
+3F676C|Qué grande\nNo puedo contigo
+3F678C|Lo leyó de un golpe y\nsacó una jugada que podía perder
+3F67CC|Con mi habilidad bloqueada, intenté\naguantar y busqué el empate
+3F6810|Q...qué
+3F6820|De verdad, me rindo\nAkira... Eres fuerte
+3F685C|¡Ja, ja, ja, ja!
+3F686C|¿Q-qué tiene\ngracia?
+3F6890|...Ji, ji
+3F68A0|¿Aun así dirás «disfrutemos»\ntú?
+3F68D4|¡¿Q-qué tal?!\n¡¿Aun así...?!
+3F68F4|*y¡¡¡Es el jugador Akira!!!
+3F6914|La victoria de\nArena Stars también...
+3F6938|¡Vale, vale! ¡Basta! ¡Basta!\nComo en el torneo anterior...
+3F697C|*s2.......*s3 *s0Uf
+3F699C|Zuum
+3F69A8|Vaya...
+3F69B8|¡Uah, uah...!
+3F69E4|¡Empieza la final!
+3F6A04|¡Te haré entenderlo!
+3F6A1C|¡Bah! Verás lo ingenuo\nque es querer «disfrutar»...
+3F6A58|Hablaremos después\n*s2...*s0¡Voy!
+3F6A84|Voy a disfrutar\ndel combate contigo
+3F6AAC|Tú piensa lo que quieras\nEn fin, yo...
+3F6AE4|Qué cabezota eres\n*s2...*s0Akira
+3F6B28|Me da igual lo que\ndiga el Dr. Nebu
+3F6B4C|Mushiking es un juego donde\nganar lo es todo
+3F6B84|¿Entiendes?
+3F6B90|Por eso...\nTú eres un blandengue
+3F6BBC|¡Los combates de bichos\nno son una herramienta para ganar!
+3F6BE4|¡Akira!\n¡Eso no es así!
+3F6C04|No hace falta\nhacer buenos combates
+3F6C2C|Bah, el combate es una pelea\nBasta con ganar
+3F6C68|Hagamos un buen combate...
+3F6C80|Pensaba que si llegaba a la final\npodría luchar contigo
+3F6CBC|*s2...*s0Akira
+3F6CD4|¡Takuma contra Akira!
+3F6CF8|¡Sí! ¡Las mismas cartas\nque en la Tech Cup de hace poco!
+3F6D34|¡Estas cartas\nque ya hemos visto!
+3F6D58|Y quienes\nquedan para la final...
+3F6D7C|¡Con esto terminan todas\nlas cartas hasta la final!
+3F6DB0|¡Vamos, vamos, vamos!
+3F6DC0|     *s1*c2- Una hora después -
+3F6DE0|Seguimos con el combate 2*s2...*s0\n¡Listos, ya!
+3F6E10|Bien, aquí termina\nel combate 1
+3F6E44|¡Este también es fuerte!
+3F6E54|¡Como se esperaba, tras derrotar a\nTakuma, ahora está en racha!
+3F6E94|¡Akira también ha superado\nel combate 1!
+3F6EC4|Vaya, este es
+3F6ED8|*y¡H-hiii...!
+3F6EEC|*s1Eh....
+3F6EFC|A-allí...
+3F6F10|Ryota\n¿Qué pasa?
+3F6F2C|...¡Uah!
+3F6F38|(Kei...\n ¿Estará viendo por*s2...*s0 ahí?)
+3F6F74|¡Sin duda\nse ha recuperado del todo!
+3F6F9C|Sí... Esto ya es\nel jugador Takuma
+3F6FC4|Ya...
+3F6FD0|E-esto es...
+3F6FF4|¡Qué escena tan familiar!
+3F7010|El apretón de manos tras el combate\nya en el *c2Tech Arena*c0 no es
+3F7050|¡Me lo pasé genial\ncontra ti!
+3F7080|Ja, ja\n¡Gracias por animarme!
+3F70A0|¡Kyaa!\n¡Mira hacia aquí!
+3F70BC|¡Qué bien!\n¡Qué genial, señor Takuma!
+3F70E0|«El príncipe de la remontada»\n¡Es el apodo del jugador Takuma!
+3F7120|¡Esto es! ¡Esto es...\nlo que hizo famoso ese apodo!
+3F715C|¡Ha llegado!
+3F7178|¡Bien!
+3F7184|Ahora, basándose en empates...\nmontará sus jugadas*s2...*s0
+3F71C4|¡La vitalidad\nse ha invertido!
+3F71E4|¡Con 3 victorias seguidas\nde piedra, papel o tijera...!
+3F720C|¡Uah!
+3F7214|La siguiente... ¡esta!
+3F7230|¡Ah!
+3F7240|¡Eh!
+3F7248|¡Vaya, el jugador Takuma!\n¡Con una sonrisa de sobra!
+3F7280|Ji, ji*s2...*s0\n¡Lo intentaré!
+3F72A4|¡A remontar\ndesde aquí!
+3F72C0|¡Takuma\n¡No pierdas!
+3F72DC|¡La vitalidad restante también\nha bajado a la mitad!
+3F7308|¡Takuma*s2...*s0 ya en un gran apuro!\nEntra el segundo bicho...
+3F7354|*y¡Vaya!*s2...*s0 ¡Esto es...!
+3F7374|¡Ah... eso es...!
+3F7394|¡Ah!*s3 *s0Ryota
+3F73B0|¡S-señor Takumaaa!
+3F73C8|¡Kyaaa!
+3F73D8|¡Kyaa!
+3F73E4|¡Todos los combates\ntienen un nivel altísimo!
+3F740C|¡Como se esperaba de Arena Stars,\nsolo con ganadores!
+3F744C|¡Los dos se\nvigilan demasiado!
+3F7470|¡Gran remontada!
+3F7484|¡Uau!
+3F74BC|Campeonato Arena Stars
+3F74DC|Glups
+3F74E4|Va a empezar
+3F74F0|P-por fin
+3F7500|Pues entonces\nya es hora...
+3F7518|¡Qué frase tan dura\ncomo siempre!
+3F753C|¡Vaya, vaya!\nEsto es increíble...
+3F756C|Eso es todo
+3F7578|...Gana el fuerte\ny pierde el débil...
+3F75A4|¡Es el jugador Akira!
+3F75B8|Quien derrotó a Takuma\nen el torneo anterior...
+3F75F0|¡Y otro más!
+3F7608|¡Qué envidia\ncaramba!
+3F762C|¡Vaya, vaya!\n¡Los vítores amarillos de siempre!
+3F7660|¡Takuma!\n¡Mira hacia aquí!
+3F7680|¡Kyaa! ¡Señor Takumaaa!
+3F76A8|Esta vez también me esforzaré\npara ganar
+3F76D4|«El príncipe de la remontada»\n¡El jugador Takuma!
+3F7700|El jugador que\nmás atención atrae este torneo...
+3F7728|¡Bien, pues vamos a pasar\nya a presentar a los jugadores!
+3F7768|¡Campeonato Arena Stars!
+3F7788|¡Abrimos solo este torneo!\nEl de esta vez, es nada menos que...
+3F77CC|El *c2Tech Arena*c0 sigue\nunos días cerrado, pero...
+3F7804|¡Ya llegó! ¡Llegó, llegó!\n¡Por fin ha llegado!
+3F7828|¡Damas y\ncaballeros!
+3F7850|Ah...\n¡Espera!
+3F7868|¡Vamos rápido\nal *c2Tech Arena*c0!
+3F789C|J-ja, ja, ja\n¡Bueno, qué más da!
+3F78C0|(Ryota no vio\n esa escena, ¿verdad...?)
+3F7908|¿Tan enamorados\nestán esos dos?
+3F7930|Sé que están\nsaliendo, pero...
+3F7964|¡Con el poder del amor de Kei\nlo superará todo!
+3F79A4|B-bueno, ¡seguro que está bien!\n...Aunque no hay pruebas
+3F79E8|Por eso\nme preocupo aún más
+3F7A10|...Sí
+3F7A1C|¡Es verdad, Akira ganó\nen el *c2Tech Arena*c0!
+3F7A64|Esta vez*s2...*s0\nAkira también participa
+3F7A94|¿Y además?
+3F7AA0|Y además*s2...
+3F7AB0|¡Qué Campeonato Arena Stars\nni qué...!
+3F7ADC|Justo un elenco\ntan imponente participa...
+3F7B18|Que Takuma, tan hundido,\nse recupere está bien, pero
+3F7B5C|¿Qué pasa?
+3F7B68|Eso es verdad, pero...\nMe preocupa un poco
+3F7BA0|¡Es mi hermano Takuma!
+3F7BB0|Ya veo\nLo que quiere Ryota es...
+3F7BDC|Por mucho que queramos\nno podemos participar
+3F7C10|Porque es un torneo solo para\nganadores del *c2Tech Arena*c0
+3F7C50|Se llama\n«Campeonato Arena Stars»
+3F7C7C|El torneo\nde hoy...
+3F7C98|Y tranquilo
+3F7CB0|¡Se dañará el nombre de\n*c1Dr. NEBU Masters*c0!
+3F7CE0|Ja, ja, *n*k1\nNo te desanimes tanto
+3F7D10|Pero esta vez *n*k1\nno puede participar
+3F7D3C|¡¿Eh?!\n¡¿El torneo?!
+3F7D54|Sí, pero\nhoy hay torneo
+3F7D80|Estaba en obras de\nreforma, ¿no?

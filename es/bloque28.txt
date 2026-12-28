@@ -1,0 +1,220 @@
+3C8488|¡Cuidado con la habilidad especial\ndel rival!
+3C84AC|Hay muchos bichos con\npoca vida, así que...
+3C8508|Tienes que tener dos cartas:\nde 100 y de 120
+3C8558|Solo se pueden usar\nlas de 100 y 120
+3C85A8|Eso de «solo nivel ligero»
+3C85C8|¿Quieres oír la explicación\nde «solo nivel ligero»?
+3C85F4|¡Es solo nivel ligero!
+3C864C|¡Prepárate bien\ny participa en el torneo!
+3C8678|La próxima vez que\nhaya un torneo...
+3C8694|Yo estoy\nbastante decepcionada
+3C86AC|Cada uno tiene sus motivos,\nasí que no puedo reprochar mucho
+3C86E4|Bueno, *n*k2 también\ntiene lo de *n*k2
+3C8708|¿No vas a participar?
+3C8720|Con lo que esperabas\nel torneo oficial
+3C8750|¡Antes de jugar,\nve al torneo!
+3C8770|De ahora en adelante,\nen otras salas de juegos
+3C8824|¿No tienes ni\nuna moneda de duelo?
+3C8848|¡Confirmad\nlas reglas, por favor!
+3C8884|¡Empieza el segundo\ntorneo oficial!
+3C88B0|Otra vez\naquí en Haneda Land
+3C88D0|¡Hola, hola!\n¡Hola a todos!
+3C8978|Al jugador *n, ganador\ndel torneo de Haneda Land
+3C89A4|¡Recibamos\nlos ánimos de todos!
+3C89C8|Por última vez...
+3C89E4|Vamos a cerrar este torneo\ncon el mayor ambiente, pero
+3C8A1C|¡Claro que habrá ambiente!
+3C8A38|Dicen que no hagamos ruido, pero\ncon lo que nos sueltan...
+3C8A74|¡Pero qué has hecho!
+3C8A94|¡Eh, eh!\n¡Takuma!
+3C8AB4|¡El rival de *n\nes este Densuke, que sí!
+3C8B00|¡Con razón\nTakuma se fijó en él!
+3C8B28|¿E-en serio?
+3C8B38|¡¿Tiene la carta\nDr. NEBU Masters?!
+3C8BB0|¡Tonto!\n¿No lo sabes?
+3C8BCC|¡¿Es tan impresionante?!
+3C8BEC|Ese *n\nque ganó hoy
+3C8C04|¡Que lo nombre personalmente\ncomo su rival!
+3C8C30|¡Nada menos que Takuma!
+3C8C44|¡Increíble! ¡Increíble!
+3C8C68|¡Declaración de rival!
+3C8C88|Dirigida a\n*n*k2...
+3C8CA0|Y a la vez...
+3C8CBC|¡Poderosa declaración de regreso!
+3C8CD8|Takuma, que descansaba desde\nque perdió en el torneo anterior...
+3C8D28|¡Lucharé contigo\ncon todas mis fuerzas*s3....*s0!
+3C8D54|Entonces...
+3C8D64|Creo que algún día lucharé\ncontigo
+3C8D90|Y en esta ciudad,\nHaneda City, no tan grande
+3C8DB8|Pensaba que pronto, contigo,\nllegaría un día así
+3C8DE8|Yo pensaba\nque pasaría
+3C8E04|Has ganado por fin\nel primer torneo, pero
+3C8E7C|¿Va a hacer\nalgún anuncio?
+3C8EA0|¡Takuma\nlevanta la mano!
+3C8EC0|Hace nada estaba muy cariñoso\ncon la jugadora Kei
+3C8EEC|¿Eh?
+3C8F00|¡Primero, la primera\ncarta GP conseguida!
+3C8F30|*n*k2
+3C8F38|Reconocido por el Dr. Nebu,\nuno de los pocos
+3C8F64|Con el título de\nDr. NEBU Masters
+3C8F94|¡Pero! ¡Aun así!\n¡Aun así, no sé por qué...!
+3C8FB8|¡Acaba de empezar\ncon Mushiking!
+3C8FD8|¡Qué grande, Dr. NEBU Masters!
+3C9040|¡Quien brilló con la gloria\nde una victoria magnífica fue...!
+3C906C|Tras un intenso\nduelo en este torneo
+3C9090|¡Que no baje\nla tensión!
+3C90B4|Aunque haya un respiro
+3C90CC|¡Sigamos con lo siguiente!
+3C90E8|¡Bien, pues\nvamos enseguida con...!
+3C9138|¿Podemos volver con\nel anuncio de resultados?
+3C918C|No quiero ser\naguafiestas, pero
+3C91A8|¡Vaya, vaya, vaya!
+3C91BC|(Podría no hacerlo delante de todos)
+3C91E4|(Qué hermano Takuma...)
+3C9214|¿Por qué eso...?
+3C9234|¡Quitar las gafas de golpe!\n¡Qué cruel!
+3C9264|...Sí
+3C9270|¡D-devuélveme las gafas!\n¡No veo nada!
+3C9298|¡Uah! ¡Yuko!
+3C92E0|¡Uah!\n¡M-mal asunto!
+3C92F8|Kei...
+3C9304|Takuma...
+3C9314|Y aquí*s3...*s0\nestá Kei
+3C933C|Y todos...
+3C9354|Tengo\nMushiking
+3C936C|Desanimarme\nes imposible
+3C9390|Aunque a partir de ahora pierda\nde cualquier forma
+3C93D8|Ese\nsentimiento
+3C93F4|Solo era\ndivertido...
+3C9410|Solo jugábamos\na Mushiking...
+3C9434|Kei, Yuko y yo,\nlos tres
+3C9454|Y debí darme cuenta\nmucho antes
+3C9478|Haber estado abatido hasta ahora\nme parece muy absurdo
+3C955C|Que existe gracias a\ntodos los que luchan
+3C958C|Y esa\ndiversión
+3C95DC|Había olvidado algo\nverdaderamente importante
+3C95FC|Yo, que ganaba\nduelo tras duelo...
+3C9620|Que me adulaban\npor todas partes
+3C9648|Pero ya\nlo entiendo
+3C9668|Por qué Kei\nse alejó de mi lado
+3C96D4|...Desde entonces\nlo he pensado mucho
+3C973C|Pero ya\nestoy bien
+3C9760|Te he preocupado
+3C9774|...Kei
+3C97D8|T-Takuma...
+3C9824|¡Q-q-q\n¡Qué «chan» ni qué nada!
+3C9854|Ya estoy bien
+3C986C|Ja, ja\n¿Os he preocupado?
+3C98B4|Buen duelo
+3C98DC|(Takuma... Takuma... Taku...)
+3C9940|¡Muy bien! ¡Kei!
+3C995C|(¿Ha venido? ¡Takuma!)
+3C9978|(¿Ha venido...?)
+3C99A0|¡Otro aplauso a nuestra\nreina*s3...*s0!
+3C99D0|Pero aun así\nhizo un duelo magnífico
+3C9A04|Por poco\nperdió en la final
+3C9A24|Siempre deja\nresultados estables, pero
+3C9A50|La jugadora Kei,\nen este Haneda Land
+3C9AA4|Llamada\n«la reina de Haneda Land»...
+3C9AC8|Ella tiene como terreno\neste Haneda Land
+3C9AFC|¡Primero,\nel subcampeón!
+3C9B14|¡Amigos,\nel momento esperado*s3...*s0!
+3C9B68|(Yo...)
+3C9B7C|(Takuma... yo...)
+3C9B9C|¡Una fuerza increíble...!
+3C9BBC|¡Y eso que acaba\nde empezar con Mushiking!
+3C9BE0|Increíble...
+3C9BF8|¡Ha ganado!\n¡Increíble! ¡Increíble!
+3C9C40|¡*n*k1\n¡Has ganado!
+3C9C84|(*s2......Takuma*s0)
+3C9CA4|(Lucharé las veces que haga falta)
+3C9CC0|(Hasta que Takuma\n se recupere...)
+3C9D08|*s3(...Takuma\n *s0no está)
+3C9D80|Así que un GP\nno es de adorno
+3C9DD4|¡Te mostraré la fuerza de\n«la reina de Haneda Land»!
+3C9DFC|Venga, ven
+3C9E5C|(...No, esto no es así)
+3C9ED8|¡Yo también\ntengo motivos para no perder!
+3C9F04|Pero hoy*s2...*s0\n¡solo hoy!
+3C9F54|Y ya llegas\na la final del torneo oficial
+3C9F80|Con lo poco que\nhace que empezaste Mushiking
+3C9FC0|(Lo asombroso es que no\n siento ningún interés)
+3CA000|(¿Qué pondrá...?)
+3CA020|(¿E-el cuaderno de la leyenda?)
+3CA068|En el cuaderno\nde la leyenda de Densuke
+3CA0CC|*s2He ganado...\nDensuke...
+3CA120|Hasta otra
+3CA1A0|¡Bien!\n¡Ahora la final!
+3CA1D4|¡Vamos a empezar\nel duelo, que sí!
+3CA258|¡La genial leyenda\nde Densuke...!
+3CA2AC|Por fin llega, que sí
+3CA2C0|Llega
+3CA304|Pronto habrá\notro torneo
+3CA324|Venga, venga,\nno te desanimes
+3CA344|Bueno*s2...\nEs cuestión de experiencia
+3CA370|¡Ni pensaba\nque podría ganar!
+3CA3DC|¡Sigue así\nhasta ganar el torneo!
+3CA408|En fin, ya que\nme has ganado...
+3CA468|¿Por qué Ryota\nestá tan contento?
+3CA48C|Pero, ¿por qué\nRyota
+3CA4D8|¡*n*k1 ha ganado!
+3CA4F8|Por eso...\n¡Que es Dr. NEBU Masters!
+3CA558|¡Hoy no me\ncontendré como siempre!
+3CA598|Solo que\nme he adelantado un poco
+3CA5BC|Pero para ganar el torneo\ntarde o temprano tocará...
+3CA5F0|Así que el rival\nes *n*k2
+3CA60C|Pensaba que perdería...
+3CA628|¡Pero ya llega la hora\nde las ofertas!
+3CA67C|Mami, qué fuerte eres
+3CA6E8|Zas
+3CA704|Pues *n*k2
+3CA764|*s3Mami...*s1\n¿Has perdido?
+3CA78C|¿Eh?
+3CA794|Qué fuerte
+3CA7A0|Como imaginaba, *n*k2
+3CA7B4|¡Vaya!
+3CA7C0|¡Primera ronda superada!
+3CA878|¡Estas son las reglas\ndel torneo!
+3CA89C|Y confirmémoslas\notra vez
+3CA8D4|¡Uau, uau! ¡Uau, uau!
+3CA8EC|¡Empieza el torneo\noficial de Mushiking!
+3CA918|Por fin,\naquí en Haneda Land...
+3CA93C|¡Señoras y señores!\n¡Gracias por esperar!
+3CA974|(¡Animaré a Takuma!)
+3CA998|(Yo\n me esforzaré en ganar...)
+3CA9C4|(¡Hasta entonces no puedo perder!)
+3CA9E4|(Por eso yo...)
+3CAA00|(¡Takuma\n vendrá sin falta!)
+3CAA24|(¡No!)
+3CAA34|(....)
+3CAA44|(Takuma...\n todavía no viene)
+3CAA68|(*s3.......*s0)
+3CAA90|Seguro que Kei\ntambién lo piensa
+3CAAB4|Divirtámonos\nllevándonos bien
+3CAAD4|Antes del duelo*s3 *s0durante*s3 *s0\ny después
+3CAB00|Aunque sea oficial,\nes Mushiking, ¿no?
+3CAB2C|Ji, ji\nEs broma, es broma
+3CAB5C|¡Si lo hubiera sabido\nno te habría dicho el sitio!
+3CABA4|Luchemos al máximo,\ndisfrutando y sin peleas
+3CABCC|Aunque me toque\nluchar contra ti...
+3CABFC|Es broma\nTranquilo
+3CAC34|Ji, ji
+3CAC3C|Contente\nun poco
+3CAC5C|Si te toca contra mí\nen el torneo
+3CAC78|¡Todo esto es gracias a\nesta Yuko, ¿eh?!
+3CACA0|Bueno, si podéis\nparticipar en este torneo
+3CACC4|Bueno, bueno, vosotros dos
+3CACDC|¡Pero Ryota\nen aquel momento...!
+3CAD0C|Y la cara que\nputo *n*k1 entonces
+3CAD30|Ja, ja\nEs verdad
+3CAD48|Despatarrado...
+3CAD5C|Aplastado
+3CAD68|Hace nada vosotros dos estabais\nen el pupitre del cole
+3CAD94|Ja, ja
+3CAD9C|Qué largo se me ha hecho...
+3CADB8|Por fin.......\nha llegado este día
+3CAE34|Nosotros nos vamos...
+3CAEE0|Por eso...\n¡Que soy Dr. NEBU Masters!
+3CAF54|¡Pero Ryota\nen aquel momento...!
+3CB500|En la sala
+3CB600|¡Empieza\nel torneo oficial!

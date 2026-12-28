@@ -1,0 +1,324 @@
+4853DC|Me choqué con el Dr. Nebu\nsin querer en la calle
+485424|*n*k1 vino\ncorriendo
+48543C|Mira, yo iba\npor la calle...
+485468|¡Vaya! ¿¡De verdad\nno te acuerdas!?
+48548C|¡Claro que\nme acuerdo!
+4854A4|¿Te acuerdas de cuando\nnos conocimos?
+4854E0|Qué sensación\ntan extraña
+4854F8|Sí, y a la vez\nparece que fue corto...
+485524|Y largo a la vez...
+48553C|Ja, ja\nAsí es
+485550|Es decir,\n*c1Gran Campeón (GC)*c0
+485584|Sí, *n*k2 es
+485594|Con esto, por fin...
+4855AC|Aun así, ¿quieres\nrecibir la *c1Carta GC*c0?
+4855D8|Si recibes la *c1Carta GC*c0 ya\n*c2no recibirás más láminas*c0
+485628|¡Vaya! *n*k1\nestá *c2cambiando láminas*c0
+48565C|Entonces vuelvo al de siempre,\n*c2Instituto Mushiking*c0
+485694|¿Por qué no\nparticipas?
+4856B0|A partir de ahora habrá\ntorneos en muchos sitios
+4856E4|Me parece\nbuena idea
+4856FC|Ja, ja\n¿Vas a seguir jugando?
+485728|*c1¡Atención!*c0 Al recibir la Carta GC\n     termina el juego.
+485778|¿Qué haces?\n¿Recibes la *c1Carta GC*c0?
+4857A8|Puedes\nrecibirla
+4857C0|La *c1Carta de Gran Campeón\n(Carta GC)*c0...
+4857FC|Ahora tú puedes
+48580C|¡Hola!\nQué bien que vengas
+4858B0|¡Vamos!\n¡A jugar a Mushiking!
+4858DC|¡Nos esperan todos...\ntus amigos!
+48590C|Je, je\n¡Es que no hay remedio!
+485934|¡Si tardáis\nos vamos sin vosotros!
+485954|¡Daos prisa, los dos!
+48596C|Es el sitio donde hay muchos*s2...*s0\namigos
+4859A0|¡Pues claro!
+4859B8|¡Ryota, Yuko!\n¡Vamos!
+4859E4|¡Sí!\n¡Tengo que ir!
+485A00|Todos*s2...*s0\nnos esperan*s2...*s0
+485A34|¿Todos... nos esperan?
+485A4C|¡Nooooo!
+485A68|¡No puedo apostar\nla *c1Carta GC*c0!
+485A90|Si es solo combatir\nvale, pero...
+485AB8|¿Qué*s2...*s0\nquieres decir?
+485AD8|Esparcí las cartas...\nLo siento mucho por aquello
+485B14|Me choqué con el Dr. Nebu\nsin querer en la calle...
+485B4C|¡Ay! Eso...\nAquello, ¿eh?
+485B6C|S-sí\nme acuerdo
+485B84|¡Sí!
+485D9C|*n*k1 siempre\nes tan repentino...
+486EB0|*s2*c2 Vuelve a jugar el Modo Historia\n y reúnelas de nuevo.
+486EF4|*s2*c2 Pero, por desgracia, las\n *c1Cartas GP*c2 no se conservan.
+486F34|*s2*c2 La próxima vez que juegues\n empieza desde el principio.
+486F74|*s2*c2 La historia de *n*k1\n termina aquí.
+486FB4|*s2*c2 Y ahora, tú, que eres\n el jugador de este juego
+486FF0|Seguro que la próxima\nocasión, sin falta...
+487020|*y¡No!\n¡Yo no me rindo!
+487040|No me gusta rendirme\na mitad de camino pero...
+48706C|Intentaba no pensarlo, pero\npor fin ha llegado el día...
+4870B0|El camión llegará pronto\nasí que prepárate
+4870E8|*n\n¿Tienes lista la mudanza?
+4871A0|*y¡Noo!\n¡Yo no me rindo!
+48724C|Vamos a\ncomprobarlo bien
+48726C|Entonces, el rival\nque ha resultado ser...
+4872A0|¡Seguro que es\nun rival difícil!
+4872C4|Pero lo que empieza\nahora es la final
+4872EC|¡Por fin ha llegado!
+48746C|Quizá convenga pensar\nla estrategia según las cartas
+4874A4|Con Papel buscas un especial ganador\ny con Piedra, uno perdedor
+4874E8|Es un formato de combate\ncon muchos empates por ventaja
+487520|Algunos kabutos tienen\nPapel y Piedra de habilidad especial
+48755C|Necesitas dos cartas\nde bicho así
+48758C|O bien *c1Hércules Ricky Azul*c0\nque también es un kabuto
+4875D8|Se distinguen porque en el nombre\nponen *c1Kabuto*c0
+487618|Solo se pueden\nusar kabutos
+487640|Entre las cartas de bicho
+487654|«Solo Kabuto» es
+487674|¿Quieres que te explique\n«Solo Kabuto»?
+48769C|¡Es «Solo Kabuto»!
+487908|(Si me ganan demasiado\n también me da rabia...)
+487944|*y¡Sííí!\n¡Sííííí!
+487968|Pues no pongas esa cara\ntan sorprendida
+487998|Ah, no\nno es eso...
+4879BC|¿Habría sido mejor decir\nalgo así?
+4879E4|Es que el rival\nera débil
+4879FC|¿O como\nhasta ahora...?
+487A1C|¡He ganado al mushibattler\nmás fuerte de Haneda City!
+487A50|Vaya\n¡Pues claro!
+487A74|Porque nunca lo había visto...
+487A8C|N-no, es que Akira\nnunca se había alegrado tanto
+487AC0|Hmph\n¿De qué te asombras?
+487AE4|(Este no es su carácter)
+487B1C|¡He ganado!\n*y¡Síííí!
+487B48|Al *c1Dr. NEBU Masters*c0 más fuerte\nde Haneda City
+487B84|¡Gané! ¡He ganado!
+487BA8|...*y¡Síííí!
+487BC0|E-es el Akira\nfrío de siempre
+487BEC|Ugh... perdí
+487D98|¡Juguemos otra vez!\n¡Adiós!
+487DC8|Lo siento, lo siento\nY... ¡gracias!
+487DF4|¡Casi nunca\nhabía ganado!
+487E18|Yo, ni en torneos\nni en mushibattles normales
+487E48|(Está super contento)
+487E68|¡Hasta yo he ganado!\n¡Bien! ¡Bien!
+487E9C|¡He ganado!\nEn un torneo oficial de Mushiking
+487ED0|¡Guau! ¡Guau!\n¡Gané! ¡Gané!
+487EF4|¡Ay!\nPerdí contra Yoshito
+487F1C|Bueno, hasta luego\nseñor *c1Dr. NEBU Masters*c0
+487F4C|Hasta el próximo torneo\nguardaré el secreto
+487F7C|¡Vaya! Casi\nse me escapa
+487FAC|Tu punto débil es...
+487FD0|Pero ya lo entiendo...\nTu punto débil
+488008|¿Es eso, verdad?\n*c1Dr. NEBU Masters*c0
+48803C|Bueno, me da rabia\npero así es Mushiking
+488068|Uf
+488084|*s1......
+4880A8|...¡Ah!
+4880B4|¡Bien!\n¡He ganado a Akira!
+48834C|¡Pero juguemos otra vez!\n¡Seguro!
+48838C|¡Seguro que *n*k1\nes demasiado fuerte!
+4883AC|*s1.......*s3\n*y*s0¡Ya lo sé!
+4883D4|Mmm... ¿en qué\nme habré equivocado?
+48841C|Lo siento por Yoshito*s1...*s3 *s0\n¡pero he ganado!
+488450|¡S-sí!
+488460|¡Ya me apetece ganar!\n¡Allá voy!
+488488|Pero\nal doble, más o menos
+4884B0|Tenías razón\nel combate empieza a divertirme
+4884E4|Ya no soy\nel de antes
+488508|...Je, je
+488660|(Ja, ja, ja  está dudando, ¿eh?)
+48867C|Mmm\n¿qué bicho elegiré?
+4886A0|¡Bien!\n¡Allá voy!
+4886B4|¡Hoy disfrutemos del\nmushibattle a tope!
+4886E8|¡*n*k1!\nAunque no soy muy fuerte
+48870C|Vale\n¡Patata!
+48871C|¡Foto de recuerdo, vamos!
+48873C|Entonces la del campeón\n*n*k2
+488760|¡Ahora el Rey Kuwa llora en el\n*c2Instituto Mushiking*c0, bicho!
+48879C|¡Como invitado especial,\nbicho!
+4887C0|Como es un torneo de solo kabutos\nvino el Rey Mushi
+4887F4|*n*k2\neste torneo es...
+48880C|(Aún no me han dado\n la *c1Carta GC*c0, ¿eh?)
+488844|Vaya, ja, ja
+488854|¡Como era de esperar\ndel *c1Gran Campeón*c0, bicho!
+488888|¡Ah!\n¡¿R-Rey Mushi?!
+488900|¡Gracias por esperar!\n¡Torneo oficial en *c2Sakaeya*c0!
+488934|¡Pues\nempecemos ya!
+48895C|Y el Dr. Black me devolvió\nel trofeo...
+488994|Sí, por fin... ¿verdad?
+4889B0|¿Se celebra un\ntorneo de Mushiking?
+4889D8|Ahora mismo en *c2Sakaeya*c0...
+488A04|(¡Ay! Pero aun así\n perder da mucha rabia)
+488A44|Bueno, es que\nme viene mal...
+488A70|Me ha parecido\nalgo inesperado...
+488AA4|Que Akira esté tan\ncontento
+488AD0|¿Eh...?
+488B7C|(Qué contento\n está, ¿eh?)
+488BD4|¡Bien!\n¡He ganado a Akira!
+488C68|No creo\nque sea así...
+488C94|¡Yoshito, perdona!\n¡He ganado!
+488CBC|¡A-acepto el reto!
+488D0C|(Entiendo la duda al\n elegir bicho)
+488D3C|(Aún no me han dado\n la *c1Carta GC*c0)
+488D78|No, qué va...
+488D8C|¡Guau!
+489160|«Solo clase ligera»\nes que
+489664|Hasta el *c1Dr. NEBU Masters*c0\nse cae del árbol
+48969C|¡Vaya!\n¡He ganado!
+489ADC|Ugh*s3...*s0\n¿Cuántas bofetadas ya?
+489B60|¡En serio! ¡Un golpe\nen la mejilla...!
+489BA0|¡Me has hecho pasar\nhumillación tras humillación!
+48A1A4|Enhorabuena\n*n*k2
+48A1B8|¡Entrega de la\n*c1Carta GP*c0!
+48A1E0|¡Oh! Aquí, la «Reina de\nHaneda Land»
+48A220|¿Tendré que cambiar\nmi apodo?
+48A260|¡Otra vez has ganado\nen *c2Haneda Land*c0!
+48A29C|Primero, inscríbete\nen el torneo, por favor
+48A2D0|Torneo oficial de *c2Haneda Land*c0\n¡Todos! ¿Preparados?
+48A310|Hubo obras de reforma\nasí que hacía tiempo
+48A5E4|Je, je\nGracias, Ryota
+48ADB8|(¿Qué será?)
+48ADD0|(Un deporte donde se aplica\n el mushibattle)
+48AE00|Quizá salga\nbastante bien
+48AE24|¡Bien! Con esta estrategia\nintentaré salir del banquillo
+48AE60|Lo siento, *n\npero he ganado
+48AE88|Je, je, je\nel partido va como esperaba
+48AEB0|¡Ay!\nPerdí contra Taiyo
+48B160|(La próxima vez, mejor preparar\n los exámenes del *c2colegio*c0...)
+48B1DC|La próxima vez habrá que tomarse\nen serio el *c2colegio*c0...
+48B298|(Quizá sea por ser suplente\n que Taiyo es tan alegre)
+48B2D0|(Esa positividad)
+48B2E8|¡El próximo torneo\nme esforzaré!
+48B308|¡Bueno, perder es\nparte de cada combate!
+48B334|Así que nos ha superado\nen todo
+48B360|Ugh, *n tiene\nmejor estrategia y táctica
+48B388|¡Bien!\n¡He ganado a Taiyo!
+48B61C|¡Vaya!\n¿*n participa en el torneo?
+48B63C|(Era suplente)
+48B654|(Taiyo)
+48B66C|¡Seguro!
+48B680|Lo digo yo, suplente de los\nHaneda Ambroise
+48B6B0|Eso se parece\nal deporte
+48B6D4|Pero entre la diversión\nhay un juego profundo
+48B704|¡Muy bien! ¡Muy bien!
+48B718|¡Lo estás disfrutando!
+48B734|¡Eh, Mushiking!\n¿Te diviertes?
+48B758|¡Vamos a\n*yempezar un combate, que sí!
+48B9FC|¡Todos, un aplauso\npara el campeón *n!
+48BA34|B-bueno, entonces\nen todo caso...
+48BA60|Me da rabia pensar que\nirá a manos de *n
+48BA8C|Ugh\nesta *c1Carta GP*c0
+48BAAC|Y ahora el presentador:\n¡Dr. Black!
+48BAF8|¡Bien!\n¡He ganado otra vez!
+48BB1C|¡No, no!
+48BB34|Ugh... una *c1Carta de Gran Jugador*c0\nsolo una, dámela
+48BB7C|Eh... Dr. Black\nvoy a participar en el torneo
+48BBB0|Pero... ¿no hay remedio?
+48BBE0|Por eso tiene prohibido\nparticipar en torneos
+48BC0C|Hace poco el guardia y el señor\nde negro discutieron
+48BC48|Es que, el señor de negro...\nno puede participar
+48BC8C|(¡Eh! ¡No cuentes eso!)
+48BCAC|(¡Zas!)
+48BCBC|Por cierto, Dr. Black\n¿participa en el torneo?
+48BCE8|¡Ay!
+48BD0C|Hablando del *c2parque marino*c0...
+48BD54|(Un deporte donde se aplica\n el mushibattle, los Ambroise)
+48BD88|¡Vaya!\nTaiyo es fuerte...
+48BE54|¡Bien!\n¡He ganado a Taiyo!
+48BF3C|(De los Ambroise...)
+48BFAC|¡L-lo siento!
+48BFC0|¡Bien! ¡Bien!\n¡He vuelto a ganar!
+48BFEC|¡Ay!\n¡No, no!
+48C00C|Lo siento, Dr. Black\npero tengo torneo ya
+48C058|(¿Eh?)
+48C068|Por cierto, Dr. Black\n¿no participa en el torneo?
+48C098|Como si nada...
+48C73C|(No parece frase de\n quien ha ganado...)
+48C76C|¡Eh, eh!\n¡Perdóname!
+48C78C|Aunque él mismo parece\nno estar satisfecho con su nivel
+48C7D0|Qué barbaridad...\nDa miedo su futuro
+48C7F4|Hay que dar todo\npara ganar
+48C824|De verdad, al *c1Dr. NEBU Masters*c0\namigo de Yuko
+48C86C|(Ya *n*k2 es\n tan fuerte como para eso)
+48C8A0|(Por fin... diría yo)
+48C8C4|Uf
+48C8D0|Sería\nel «Caballero de la remontada»
+48C904|Como era de esperar...
+48C914|¡Vaya! Perdí...
+48CCA8|Qué cosa\nque yo gane...
+48CCD0|Vaya, vaya\nvaya
+48CD20|¡Claro, a Takuma\nobviamente!
+48CD50|¡¿Eh?! Ryota\n¿¡de quién eres!?
+48CD80|¡Tranquilo! La próxima\nganará *n*k1
+48CDB0|¡Takuma aún puede\nseguir en activo!
+48CDE0|¡N-no! ¡No!\n¡Takuma!
+48CE08|¿Debería ir pensando\nen retirarme de mushibattler?
+48CE40|De verdad\nme quito el sombrero
+48CE58|Sinceramente, no esperaba\nque me dieran tal paliza...
+48CE8C|Ya hace tiempo que me\nandaba con ojo con *n*k1
+48CEC0|¡Ay...\nOtra vez he perdido contra *n*k1
+48CEE8|¡Síííí!\n¡He ganado a Takuma!
+48D350|¡Os mostraré la técnica\ndel Caballero de la remontada!
+48D388|¡Bien, allá voy!\n¡*n*k1!
+48D3A8|Ser retador en un\nmushibattle no está mal...
+48D3DC|Ahora la situación ha\ncambiado por completo
+48D418|¡Por fin... se ha hecho\nrealidad esta carta!
+48D7AC|¡Patata!
+48D7BC|Jugador *n\nsonríe...
+48D7E0|¡Entonces,\nla ceremonia de entrega!
+48D80C|¡Se puede decir\nque es un mushibattler único!
+48D838|Por resultados, en\nHaneda City
+48D868|El jugador *n, que también es\n*c1Dr. NEBU Masters*c0...
+48D8A0|¡Solo Takuma y Akira\nhan ganado!
+48D8DC|Esta Tech Cup\nal menos dos veces en el pasado
+48D94C|¡Una vez más, quien se\nha llevado la Tech Cup es...!
+48D980|¡Otra vez!\n¡Otra vez! ¡Otra vez!
+48D9B0|*n*k1\n¡Increíble!
+48D9C4|Ganar la Tech Cup\notra vez...
+48D9FC|¡Lo he conseguidooo!
+48DA18|¡Quien quiera inscribirse\nque lo haga pronto!
+48DA64|¡¡¡La Tech Cup!!!
+48DA88|¡Esto decide al mushibattler\nmás fuerte de Haneda City...!
+48DAC4|¡Aquí estamos!\n¡Ha llegado!
+48DAEC|¡Hola, hola!\n¡Fans del mushibattle!
+48DBC0|Aj... decepción...
+48DBDC|¿¡Eh!? Ryota\n¿¡no estás de mi parte!?
+48DC14|¡Bien!\n¡He ganado a Takuma!
+48DE00|¡Guau!\n¡He ganado!
+48E0F0|Con Piedra buscas especial ganador\ny con Tijera, uno perdedor
+48E170|Algunos ciervos tienen\nTijera y Piedra de habilidad
+48E1AC|Necesitas dos cartas\nde bicho así
+48E1D8|Se distinguen porque en el nombre\nponen *c1Ciervo*c0
+48E21C|Solo se pueden\nusar ciervos
+48E258|«Solo Ciervo» es
+48E278|¿Quieres que te explique\n«Solo Ciervo»?
+48E2A4|¡Es «Solo Ciervo»!
+48E854|(¡Yo estoy muy, muy\n rabioso!)
+48E880|Pero me alegré otra vez\nporque... ¡da alegría!
+48E8C4|¡Eso\nya lo sabía!
+48E8DC|Entonces... esto\nes la segunda victoria, ¿no?
+48E910|¡Sí!\n¡Así es!
+48E92C|¿Eh? Pero lo de ahora\nera la segunda ronda, ¿no...?
+48E964|Je, je, je\nme da vergüenza...
+48E988|¿Eh...? ¿¡Eh!?\n¿Era la primera de Katherine?
+48E9BC|¡Celebremos la primera\nvictoria oficial de Katherine!
+48E9F4|¡Miau! ¡Miau! ¡Miau!\n¡Qué barbaridad!
+48EA18|He... he perdido
+48EFB0|(Entonces, ¿hasta ahora\n no era estupenda?)
+48EFE4|(«¡Ha nacido!»...)
+48F008|¡Aquí nace Katherine,\nla estupenda repatriada!
+48F044|¡Guapa y lista!
+48F064|¡*n también\nlo piensa, verdad?
+48F07C|Katherine\n¡qué lista!
+48F098|¡Ah! ¡Ese combate\nanulémoslo!
+48F0C4|¡Q-qué!\n¡Eso no se puede decir!
+48F0E8|¡Injusto! ¡Injusto!\n¡Katherine también quiere ganar!
+48F114|¡Bien!\n¡He ganado a Katherine!
+48F614|(¡No hace falta que  lo digas tú!)
+48F638|Eso es porque Katherine\nes tan mona, claro
+48F674|¿Cómo es que\nlo sabes?
+48F69C|*n también esperaba\ncombatir conmigo, ¿verdad?
+48F6D4|Pues te lo confieso...\nyo también tenía ganas
+48F70C|Eh... ah... vaya
+48F728|¡Tenía ganas del torneo\nde Mushiking en *c2Sakaeya*c0!
+48F75C|¡Hola!\n¡Chicos y chicas!
+48F8E4|Para el Rey Mushi, un tentempié\nal lado vale más, Kuwa

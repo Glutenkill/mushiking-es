@@ -1,0 +1,337 @@
+3F12D0|¡Kyaa!
+3F12D8|Mira...\nAllí...
+3F12F4|*y¡Ah!*s3 *s0¿Le pasa algo\na Honey, bicho?
+3F1320|En fin, el Rey Kuwa*s2....*s3 ¡
+3F1348|¡Honey me da\nigual, bicho!
+3F1368|Honey...\nQué desastre...
+3F1390|No... Es que...
+3F13A8|¡Eso lo digo\nyo, Kuwa!
+3F13CC|¡Rey Kuwa!\n¡Hoy sí que...!
+3F13F4|¡Ahora no es momento\nde eso, bicho!
+3F1418|¡¿Q-qué pasa, bicho?!
+3F1434|Esto... Perdonad que\ninterrumpa vuestra pelea...
+3F146C|*s2.......*s3 *s0¡\n¡Uah, uah!
+3F1498|M-mira...\nAllí...
+3F14B8|¿Eh? ¿Dónde, dónde?
+3F14CC|*y¡R-Ryota!\n¡Mira eso!
+3F14EC|Qué remedio, el Rey Mushi\ny el Rey Kuwa...
+3F1518|*y¡Cras! ¡Plas!\n¡Zas!
+3F1540|*y¡Pum, pam!\n¡Zas, plas!
+3F1560|¡¿Q-quieres pelea, bicho?!\n¡No perderé, bicho!
+3F1588|¡No te lo perdono, Kuwa!
+3F159C|¡Rey Mushi, eres imposible!\n¡Siempre te burlas del Rey Kuwa!
+3F15F4|¡Tengo los\nnervios de punta, bicho!
+3F1618|Y Honey está a punto\nde superarnos en fama
+3F1640|¡Sí, bicho! Y el Rey Kuwa ya es\nmenos popular que el Rey Mushi...
+3F1684|¡Y-Yuko!\n¡No hay que ser malo, Kuwa!
+3F16B8|Al Rey Mushi y al Rey Kuwa, queridos\npor los niños, quizá les peligre
+3F16FC|Pero parece una compañera\nalegre y muy simpática
+3F1730|Es verdad
+3F1740|¡Claro! Rey Mushi, Rey Kuwa\n¡Qué bien que tengáis compañera!
+3F1778|Ñiiic, ñiiic, ñiiic...
+3F179C|Ñiiin...\nÑiiin...
+3F17D0|Clanc...
+3F17E0|Pip... pi, pi, pi
+3F17F4|Queremos que\nnos animes, Kuwa
+3F180C|Es una compañera robot escarabajo\nmuy alegre y animada, bicho
+3F1844|¡Desde hoy\ntrabajaré a tope, Honey!
+3F186C|Para que todo el mundo conozca\nlo divertido que es Mushiking...
+3F18B0|Me llamo Honey, Honey\n¡Soy la abeja Honey, Honey!
+3F18E8|¡S-sí, Honey!
+3F18FC|¡Preséntate ya,\nKuwa!
+3F1928|¿A-así es, bicho?
+3F193C|¿Es una compañera nueva?
+3F1960|Uau\nEs la compañera de Mushi y Kuwa
+3F1980|Es verdad, Kuwa\nEs de un modelo nuevo, Kuwa
+3F19B0|Honey es muy\nfiable, bicho
+3F19D4|Limpiar el baño y las ventanas\n¡déjamelo a mí, Honey!
+3F1A00|Si me encargan tareas\n¡trabajo encantada, Honey!
+3F1A38|Honey, al Dr. Nebu,\nal Rey Mushi y al Rey Kuwa
+3F1A6C|¡D-de nada, Honey!
+3F1A88|¡Gracias por salvarnos\nde un apuro, Kuwa!
+3F1ABC|¡No basta con limpiar\nel baño y las ventanas, Kuwa!
+3F1AE8|Si el Dr. Nebu nos viera\notra vez peleando...
+3F1B1C|¡Ah!\n¡T-tienes razón, bicho!
+3F1B38|¡Mushiking todos juntos\ny en armonía!*s3  *s0, Honey
+3F1B6C|Sin pelearse...
+3F1B88|Rey Kuwa
+3F1B94|Rey Mushi
+3F1BA0|*y¡Ho*s1...*s0la, soy Honey!
+3F1BC8|¡Es compañera del Rey Kuwa, Kuwa!
+3F1BE4|¡Es compañera del Rey Mushi, bicho!
+3F1BFC|*y¡Es compañera del Rey Kuwa, Kuwa!
+3F1C18|¡Es compañera del Rey Mushi, bicho!
+3F1C34|*y¡Q*s3 *s0¡¿Qué dices, bicho?!
+3F1C54|¡Te presentamos\na la nueva compañera, Kuwa!
+3F1C7C|Señor *n\nHoy el Rey Kuwa...
+3F1C9C|¡Es verdad, Kuwa!\n¡Ven aquí, Kuwa!
+3F1CC0|Se me había\nolvidado, bicho
+3F1CDC|¡Ah!\n¡Qué fallo, bicho!
+3F1CF0|¿Eh? Allí*s2...*s0\nhay alguien amarillo
+3F1D1C|Como pensaba, el Rey Mushi y el Rey\nKuwa son muy queridos por los peques
+3F1D5C|¡Ay, no!\n¡Yo primero!
+3F1D78|¡Yo juego!\n¡Yo juego!
+3F1D94|¡Hoy jugaremos combates\ncon todos, Kuwa!
+3F1DCC|Bien, Rey Kuwa
+3F1DE0|¿Jugáis a Mushiking\ntodos en armonía, bicho?
+3F1E30|¡Está el Rey Kuwa!
+3F1E44|¡Yupi, el Rey Mushi!
+3F1E58|Nosotros vamos\na todas partes, Kuwa
+3F1E78|Donde haya\nMushiking
+3F1E94|Vaya, ¿venís al *c2parque marino*c0?\n¡Qué raro!
+3F1ED0|¡El Rey Kuwa también!
+3F1EE8|Hola, señor *n\n¿Qué tal, bicho?
+3F1F04|*y¡Ja, ja, ja, ja...!
+3F1F20|¡Con esto todo irá\ncomo yo quiero!
+3F1F48|Ji, ji, ji
+3F1F64|    *s1Programa Black*s0\n    *s1Instalación completada
+3F1FA4|*s2....Pi, pi, pi\n*s0Pico
+3F1FC4|Clic...
+3F1FD4|Tecleo, tecleo...\nTecleo, tecleo...
+3F2010|En una habitación...
+3F2028|Aquí... en la ciudad de Haneda...\nen cierto lugar...
+3F205C|J-ja, ja, ja...
+3F2070|¿Q-qué hacemos...?
+3F2090|¡Ay, qué fuerte\nes Honey!
+3F20B0|Qué va\nNo es para tanto...
+3F20CC|¡Bien!\n¡He ganado el combate!
+3F20EC|*y¡No entiendo nada, Kuwa!
+3F2108|¡Ah!
+3F2110|¡R-Ryota!\n¡Mira eso!
+3F213C|¿Eh? Esa persona\namarilla de allí*s2...*s0 ¿quién será?
+3F21E8|Mediano
+3F2228|Venga, venga\n¡Dinos cómo!
+3F2244|¿Cómo se hace uno\nmás fuerte en Mushiking?
+3F2270|Venga, venga\n¿Volverás a jugar el torneo?
+3F2298|¡V-vaya, Ryota!\n¡No te burles!
+3F22C4|Parece que te\nentrevistan otra vez
+3F22E8|Ja, ja, ja\n*n*k1
+3F22FC|¡Uah, uah!
+3F230C|¿Cuándo? ¿Dónde?\n¿Qué artículo?
+3F232C|¿Saldrás en el periódico Mushiking?
+3F234C|¡*n*k2\nqué grande!
+3F2364|Eso era una entrevista del\nperiódico Mushiking, ¿no?
+3F239C|...O-oye
+3F23AC|(Pero qué bien que hoy\n Honey no se haya descontrolado)
+3F23E4|Qué ajetreo hemos tenido
+3F2400|*y¡Aleteo, aleteo...!
+3F241C|¡Hasta otra, Honey!
+3F2438|Pues... Honey y los demás\n¡nos vamos, Honey!
+3F2468|¡Saldrá\nla entrevista, Kuwa!
+3F2484|Por todo Japón\nde el señor *n...
+3F24A8|¡Cuando salga el periódico\nMushiking, míralo, Kuwa!
+3F24D4|¡Gracias por aceptar\nla entrevista de hoy, bicho!
+3F2508|Pues entonces\nseñor *n
+3F251C|El golpe de Tomoko\ndolor que duele de verdad, bicho
+3F254C|*y¡Ah! ¡Es verdad, bicho!
+3F2564|¡Nos darán\nel golpe de Tomoko, Kuwa!
+3F2584|Si no nos damos prisa\notra vez la redactora jefe
+3F25AC|Rey Mushi\nvámonos ya, Kuwa
+3F25C8|No pudimos sacar\nel periódico Mushiking, bicho
+3F25F0|Honey tiene razón, bicho\nSi no estuviera este artículo...
+3F2624|¡Gracias por\nvuestra colaboración, Honey!
+3F264C|¡Con esto seguro que el periódico\nMushiking queda completo, Honey!
+3F2690|Sí\nHasta aquí, Honey
+3F26AC|Percibes la\ngenerosidad del Dr. Nebu, bicho
+3F26D8|¡Como se esperaba\nde *c1Dr. NEBU Masters*c0, bicho!
+3F2710|Vaya, ¿le gusta el\nescarabajo pequeño, Kuwa?
+3F2738|Algo habrá si los fuertes\nusan medianos, bicho
+3F2780|También he oído que Johnny\nusa mucho escarabajos medianos, Kuwa
+3F27C0|Una elección\nbastante sobria, Kuwa
+3F27E0|No hay que subestimarlo, bicho
+3F2800|¡Señor *n, ya tiene\n*c1cartas raras*c0...!
+3F2834|¡Vaya, tiene\n*c1cartas raras*c0, Kuwa!
+3F2860|¡Dinos qué tamaño de bicho\nte gusta más, Kuwa!
+3F2894|Del *c1Gran Jugador*c0,\nel señor *n...
+3F28C8|Entonces, una última
+3F28E0|Ya veo, ya veo, Kuwa\nLo he entendido bien, Kuwa
+3F2908|*s1.........
+3F292C|Señor *n\n¡Le haré varias preguntas, Kuwa!
+3F2948|¡Pues el Rey Kuwa\nhará la entrevista, Kuwa!
+3F2970|*y¡Ah!*s3 *s0\n¡Es verdad, bicho!
+3F2990|¡Que no huyo!
+3F29A4|Mejor hacer la entrevista\nantes de que huya, Honey
+3F29D8|¡Ay! El señor *n\nse nos va a escapar, Honey
+3F2A18|¡Y el resto lo hará el ayudante,\nel Rey Kuwa, bicho!
+3F2A48|El Rey Mushi es director\ny de rango superior...
+3F2A7C|Y con eso se acaba\nel trabajo, bicho
+3F2AA4|El trabajo del Rey Mushi es\ndar esas ideas, bicho
+3F2AE0|¡La culpa es tuya por\nsoltarlo así de repente, Kuwa!
+3F2B14|«¡Entrevista sorpresa\n al *c1GP*c0 señor *n, bicho!»
+3F2B50|En fin, el Rey Mushi...
+3F2B6C|¡No tiene derecho a decirme\neso el Rey Mushi, Kuwa!
+3F2BA4|¡Y en cambio el Rey Kuwa\nno sirve para nada, bicho!
+3F2BDC|Como se esperaba de Honey,\ntan responsable, bicho
+3F2C04|...Dije eso y\nme dieron el visto bueno, Honey
+3F2C38|«Entrevistar\n a la señorita *n»
+3F2C54|Entonces no te preocupes, Honey\nAntes, el director...
+3F2C90|(Es que todos llaman la atención...)
+3F2CB0|(E-eso creo que\n es imposible...)
+3F2CD8|¡Si lo hacemos a escondidas\nno pasa nada, Kuwa!
+3F2D04|¡Eso es malo, bicho!\nNo me gusta que me regañen, bicho
+3F2D34|¿Eh*s2...*s0\n¿E*s3 *s0¿Es así, Kuwa?
+3F2D68|¡Si entráis sin permiso\nla profesora os regañará!
+3F2DA4|P-pero, Rey Mushi, Rey Kuwa\n¡Esto es un *c2colegio*c0!
+3F2DFC|Dicen que es porque ganó\nel último torneo de Mushiking
+3F2E3C|Parece que le\nhacen una entrevista
+3F2E58|E-eh\n*n está...
+3F2E6C|¡La redactora jefe\nIto Tomoko nos regañará, Kuwa!
+3F2EA4|Hay que darse prisa en conseguir\nel comentario del señor *n...
+3F2ED8|El *c1Gran Jugador*c0
+3F2EFC|¡S-sí, bicho!
+3F2F0C|¿Entrevista?
+3F2F1C|Haremos, Honey
+3F2F38|La entrevista al\nRey Mushi y al Rey Kuwa
+3F2F60|La señorita *n\naquí...
+3F2F78|¡Perdón por\nla interrupción, Honey!
+3F2F9C|¡Honey, Honey, Honey!
+3F2FD4|Aleteo, aleteo...
+3F2FF0|Será que...
+3F3004|Eso es...
+3F3040|¿Qué será?
+3F3050|Viene algo\ndesde allí
+3F3074|Eso...
+3F3080|¡V-vaya, Ryota!\n¡No te rías y ayúdame!
+3F30BC|Eh... Pues...\nEs que...
+3F30E0|¿Q-qué pasa?
+3F30F0|(Pero qué bien que hoy\n Honey no se haya descontrolado)
+3F312C|¡Es verdad!\n¡Qué susto!
+3F3148|S-sí
+3F3154|¡No huyo!
+3F3164|(E-eso creo que\n no es posible...)
+3F3198|Eso es...
+3F31A8|Fuuum
+3F3224|Se me olvidó
+3F3240|Eso, eso\nAsí se habla
+3F3258|N-no perderé
+3F326C|Así, ¿ves?
+3F327C|Si pierdes contra la enfermedad\nse reirá de ti el escarabajo grande
+3F32B4|Claro que sí\nniña
+3F32D4|¿Podré ponerme bien?
+3F32EC|Oye, señor, ¿algún día yo podré\nser como un escarabajo grande...?
+3F3324|(Hoy dejémoslo en manos del\n Doctor Black y volvamos)
+3F3368|(Aoi parece mucho más\n animada que la otra vez)
+3F33A0|(Es verdad, parece  divertido)
+3F33C0|(Hoy Aoi parece\n muy divertida)
+3F3404|Pues\n¡sigamos!
+3F341C|¡Oh!*s3 *s0\n¡Va muy bien!
+3F3448|*y¡Ja, ja, ja!
+3F345C|¡V-vale!
+3F3468|¡Así, así!
+3F347C|Esa risa tan floja\nno vale nada
+3F34AC|Ay\nNo, no, no
+3F34C0|*s1¡Ja*s2...*s1¡ja*s2...*s1¡ja*s2...
+3F34F4|S-sí\nLo intentaré
+3F3508|Inténtalo
+3F3514|Así
+3F3520|Inspira aire*s1...
+3F353C|¿Ves?\nPon fuerza en la barriga
+3F355C|*yEs una risa que da\ncientos de veces más ánimo
+3F3590|Eso es\nMejor que «ji, ji» o «je, je»
+3F35BC|¿Una risa... que da ánimo?
+3F35DC|Y también te enseñaré\nuna risa que da ánimo
+3F361C|¡S-sí!
+3F3628|¡Eso, eso!\n¡Así se habla!
+3F364C|Desafiaré\na la enfermedad
+3F3670|¡Bien!\n¡Yo también seguiré al señor!
+3F36A4|Sí\nSeguro que es raro
+3F36C0|¿E-eso crees?
+3F36D0|Qué señor\nmás raro
+3F36EC|Ji, ji\nJa, ja... je, je
+3F370C|Niña\n¿Lo has entendido?
+3F372C|¡Tanto yo como el escarabajo\ngrande*s2...*s0 somos fuertes y hermosos!
+3F3764|¡Mucha energía\ny mucho ánimo!
+3F3794|¡Nunca me he resfriado!\n...Y este escarabajo grande
+3F37D4|¡Mira mi cuerpo!\nDesde que nací...
+3F380C|*y¡Claro!
+3F3820|La enfermedad...\n¿No te da miedo?
+3F3840|Nunca he\ntenido miedo, ni un poquito
+3F3868|¡Dr. Nebu, eres tú!
+3F387C|Hasta ahora, ya sea la enfermedad\no Mushiking
+3F38B0|¡Luchar y ganar a la enfermedad!
+3F38C8|Ni siquiera\npodrías ganar
+3F38E4|Y temer la lucha\nen sí... Si la temes...
+3F3920|Pero lo más temible...\nes temer perder
+3F395C|Eso\nno tiene remedio
+3F3978|Y\notro perderá
+3F3994|En un combate de bichos\nsiempre gana uno...
+3F39C4|Pero en Mushiking\nperder es lo normal
+3F39FC|Me da miedo\nmuchí*s3si*s0mo
+3F3A1C|*s1S*s3 *s1sí*s3 *s0\nSí, sí
+3F3A40|Niña\n¿Te da miedo perder?
+3F3A6C|¿Punto*s2...*s0 débil?
+3F3A88|Ahí está\ntu punto débil
+3F3AB8|Niña
+3F3AC8|P-pero... aun así\na veces se pierde, ¿no?
+3F3B18|Aunque yo suelto\nsolo mis habilidades...
+3F3B5C|(Es la herencia\n del Dr. Nebu, claro...)
+3F3B88|Eso es lo importante
+3F3BA0|Probar tu habilidad especial
+3F3BBC|Probar también jugadas\nque pierden ante el especial rival
+3F3BE8|*y¡Este es el momento!*s3 *s0\nen el punto clave del combate...
+3F3C14|¡No ganarás ni los\ncombates que se pueden ganar!
+3F3C3C|Si solo piensas así...
+3F3C5C|«Me da miedo\n sacar mi habilidad especial»
+3F3C84|«Me da miedo\n el especial del rival»
+3F3CA8|Eso es
+3F3CB4|Mushiking*s2...*s0 ¿y?
+3F3CD0|Piénsalo igual\nque en Mushiking
+3F3CFC|¡Ay, no, no!\n¡Esa forma de pensar no vale!
+3F3D30|Yo...\nTengo miedo de la enfermedad
+3F3D50|¿E-es así...?
+3F3D68|Un día la enfermedad\nhuirá de tu cuerpo
+3F3D9C|Si piensas «¡No perderé\nante la enfermedad!»
+3F3DCC|Clic
+3F3DD8|(Abramos la puerta con cuidado...\n y miremos)
+3F3E0C|(¡¿Qué está pasando?!)
+3F3E2C|(¡Chis!*s3 *y*s0¡No lo sé!)
+3F3E50|(¡¿P-por qué\nestá *yaquí el Doctor Black?!)
+3F3E84|*y(¡¿D-Doctor Black?!)
+3F3EA4|*y(¡E-esto es...!)
+3F3EE0|¡Por eso\nno hay que rendirse de ánimo!
+3F3F08|(Me suena  de algo...)
+3F3F2C|(Esta voz...)
+3F3F40|(Eh...)
+3F3F50|¡Lo que\nimporta es el ánimo!
+3F3F6C|Mira\nLas enfermedades son así
+3F3F8C|(Si no me equivoco, la habitación\n de Aoi era por aquí...)
+3F3FD0|¡Bien!\n¡Decidido, nos vamos!
+3F3FF8|(Yuko quizá\n esté en plena travesura...)
+3F4028|(T-tienes razón...)
+3F4040|¡Porque nosotros*s2...*s0\n*y¡somos niños traviesos!
+3F4084|¡Seguro que\nquiere charlar con alguien!
+3F40B4|No pasa nada\nSeguro que espera
+3F40D8|N-no es eso, pero...
+3F40F8|Qué sensible eres,\n*n*k2
+3F411C|Es que no sé qué\npuedo decirle yo...
+3F4154|Ah, no\nNo es eso...
+3F4174|*n*k2\n¡Qué frío!
+3F4188|¡¿Eeeh?!
+3F4198|¡Esta vez sí que\nanimaré a Aoi!
+3F41D0|¡Bien!\n¡Entonces decidido!
+3F41F0|¿Y tú, *n*k1?\n¿Lo pensabas?
+3F4210|Porque escuchó con\ntanta envidia
+3F423C|La historia de\n*n*k1...
+3F4258|Yo también he pensado\nmucho desde entonces
+3F4288|Eso pensé
+3F4298|Por eso esta vez ojalá\nlogre animarla de verdad
+3F42D0|Sí...
+3F42DC|Mira, la otra vez\nestaba muy decaída, ¿no?
+3F4314|¿Aoi?
+3F4324|Oye, hoy\n¿vamos a ver a Aoi?
+3F4358|¿Qué pasa,\nYuko?
+3F4378|Pues...\nEscuchadme los dos
+3F439C|(Sí\n Parece muy divertido)
+3F43BC|(¡¿?!)
+3F43D4|¿E-eso crees?
+3F43E0|Yo puedo hacer\nmuy poco, así que... esto...
+3F441C|Ah, no... Es que...\nNo quería decir eso..
+3F4448|Es verdad...
+3F4458|¿Con Aoi?
+3F4474|¿Qué?
+3F4504|No quiero
+3F450C|¡A pelear!
+3F452C|Ejem
+3F4538|(*n*k1\n se ha vuelto loco...)
+3F455C|¡Ya sé! ¡Llamadme *c1GP de chiripa*c0\no lo que queráis!
+3F459C|Y ahora si\nyo gano esto

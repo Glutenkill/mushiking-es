@@ -1,0 +1,12 @@
+384868|Nada
+384870|Lanz. Tornado
+384884|Sello esp.
+384890|Ú.fuerza
+38489C|Rompe empate
+3848AC|Aviso esp.
+3848B8|Apurar
+3848C4|Contracura
+3848E4|Sube defensa
+3848F4|Sello efectos
+384904|Bonus empate
+384914|Amor

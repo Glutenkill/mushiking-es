@@ -1,0 +1,82 @@
+386F74|¡No pienso perder!
+386F84|¡Venga,\nallá voy!
+386F98|¿Podrás esquivar\nmi ataque?
+386FB8|¿¡Eh!?\n¿¡Me has calado!?
+386FD0|¡Aún no!
+386FDC|*c2¡Qué bien va!*c0
+386FF4|*c1Cuidado con\nlas habilidades*c0
+387020|*c1¡No me\nsubestimes!*c0
+387044|*c1Toca cambiar\nde estrategia*c0
+387068|¡Demos lo mejor\nhasta el final!
+387088|¡Vamos,\ncada vez más!
+38709C|¿Lo pasas bien\ncon Mushiking?
+3870BC|¿Eh?\nEspera un momento
+3870D0|¡Va el segundo!
+3870E4|¡Vamos allá!
+3870F8|¡¡Ja, ja, ja!!\n¡Soy muy fuerte!
+38711C|¿Me habré equivocado?
+38712C|¡¡Yo no\npienso perder!!
+387148|¡¡Aquí manda\nel más fuerte!!
+387168|¡Mal asunto!\n¿Me ha calado?
+387184|¡Adelante!\n¡Aplástalo!
+3871A0|*c2Uf...\nTodo según lo previsto*c0
+3871C4|*c1¡¡Maldito!!\n¡Prepárate!*c0
+3871EC|¡Yo acepto\ncualquier reto!
+387210|¡Aún no!\n¡No me relajo!
+38722C|¡Ganar o perder\nes lo de menos!
+38724C|Mal vamos...\n¿Me ha calado?
+38726C|¡Vaya, no lo\nhaces nada mal!
+387288|¡Venga, ven!
+387298|¡En guardia!\n¡Atácame, bicho!
+3872B4|¿Error, bicho?
+3872C8|¡Quiero comer\nalgo, bicho...!
+3872E4|Me está entrando\nhambre, bicho...
+387300|¿Huy?\n¿Pillado, bicho?
+38731C|¡Con este bicho\nte reto, bicho!
+387338|*c2¡La máquina va\nfina, bicho!*c0
+387360|*c1¡Cambio de\nplan, bicho!*c0
+387380|¡No pierdo, kuwa!
+387390|¿Fallé, kuwa?
+3873A4|¡Quiero hablar\ndel amor, kuwa!
+3873C4|¡Hoy el aceite\nresbala bien, kuwa!
+3873E8|¿Me ha calado\nla técnica, kuwa?
+387408|¡Ahora va\neste bicho, kuwa!
+387424|*c2¡Voy a enfriar\nla cabeza, kuwa!*c0
+387448|*c1El amor es\naguantar, kuwa*c0
+38746C|*c1¡Empieza el\nplan, kuwa!*c0
+387490|¡Empieza el\nduelo, hani!
+3874AC|¿Fallé, hani?
+3874C0|¡Ese patrón\nya lo conozco, hani!
+3874E0|Quiero tortitas\nde miel, hani
+387500|¡Ugh!\n¿Me ha calado, hani?
+38751C|¡Adelante,\nvamos, hani!
+38753C|*c2¡Pues así es\nla cosa, hani!*c0
+38755C|*c1¡Parece que ha\nsalido bien, hani!*c0
+387584|*c1¡Eso sí que\nha dolido, hani!*c0
+3875A4|*c1¡Va el ataque\nbásico, hani!*c0
+3875CC|¡Venga, que llega\ntu rival!
+3875F0|¿La he pifiado?
+387604|¡Toma, toma!\n¡A por todas!
+387624|¡Todavía no!\n¡Que no pierdo!
+387644|¡Ostras!\n¿Me ha calado?
+387664|¡Pumba!\n¡Venga, a por él!
+387684|*c2¡Toma ya!\n¡Allá voy!*c0
+3876A8|*c1¡Jolín! ¡Ahora\ntoca aguantar!*c0
+3876D4|*c1¡Serás...!\n¡No pienso perder!*c0
+3876FC|Hola, no seas\nmuy duro conmigo
+387718|¿Me he equivocado?
+387728|Entonces,\nahora...
+387744|Es como volver\na la infancia
+387764|Mmm...\n¿Me habrá calado?
+387784|Pues vamos\ncon este bicho...
+3877A0|*c2¿Me pongo ya\nen serio?*c0
+3877C8|*c1No todo va a\nser atacar*c0
+3877F4|¡Luchemos\ncon nobleza!
+387818|¡Qué divertido\nes Mushiking!
+387834|¡Venga, allá voy!
+387848|Ay, ay, ay\n¿Me ha calado?
+387864|¡Adelante!
+387870|*c2¡Calma, calma!*c0
+38788C|Je, je, je, je\nAllá voy...
+3878A4|¿Me habré colado?
+3878B8|Aún no\nse sabe...

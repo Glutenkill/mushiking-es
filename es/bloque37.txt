@@ -1,0 +1,371 @@
+3FF3C0|(Snif)
+3FF3CC|Yuko...\nGracias
+3FF3EC|En los apuros nos\nayudamos mutuamente, ¿no?
+3FF414|Qué va\n¡Aoi!
+3FF434|Lo siento
+3FF444|De verdad, no sé qué\ndecirle a todos...
+3FF478|Era la primera vez que\nllamaba a una ambulancia
+3FF4B4|Me preocupé\nmuchísimo
+3FF4D8|*s1¡Que solo era\ncansancio...*s0!
+3FF500|Pero... lo importante es eso
+3FF518|De verdad\n¡Qué susto!
+3FF534|Uf
+3FF53C|¡De verdad, de verdad...\nLo siento!
+3FF580|¡¡¿Q-qué?!!
+3FF598|Aoi... ¿Aoi?
+3FF634|¡Co-confesaré\nmi secreto!
+3FF658|(Me tiene intrigado...)
+3FF670|(El secreto del Doctor Black...)
+3FF690|¡Qué niña más terrible\nAmenazar a un adulto...
+3FF6CC|Uf\nPor fin sale
+3FF6E4|¡E-espera!\n¡Espera!
+3FF6FC|¡Les diré a todos\nel secreto del *c2hospital*c0!
+3FF740|¡D-Doctor Black!\n¡Sal! ¡Si no sales...!
+3FF778|¡La próxima vez que nos veamos\nserá el combate de verdad!
+3FF7AC|¡Espera!
+3FF7CC|Pues...\nYo vuelvo a casa
+3FF800|Y también\nver a la niña...
+3FF82C|Con esto, mi secreto\nqueda a salvo
+3FF864|¡Q-qué...!
+3FF874|¡En lo importante\n*yno se puede confiar en ti!
+3FF8A8|¡V-vaya!\n¡*n*k2...!
+3FF8C8|¡Ja, ja, ja!\n¡He ganado!
+3FF8E0|¡Ay! ¡He perdido!
+3FF8F4|¡Nosotros también\nvamos al *c2hospital*c0!
+3FF930|*y¡Claro que sí!
+3FF948|Nosotros*s2...*s0\n¿qué hacemos?
+3FF96C|¿Eh?
+3FF974|.......Fiuuu
+3FF98C|¡Prometiste que\nno te alterarías! ¡Uf!
+3FF9C8|*y¡Vaya! ¡No me haces\nni caso!
+3FFA00|...¡Doctor Black!
+3FFA1C|B-bueno\nHay que darse prisa
+3FFA40|*y¡Aquí está!\n¡Esto es! ¡Esto es!
+3FFA68|.......Silencio
+3FFA80|*y¡Crash!*s3 *s0¡Cataplum!*s3 *s0\n¡Pum!
+3FFAB4|(Una habitación que\n prefiero no imaginar...)
+3FFAE4|(No sé qué\n estará buscando, pero...)
+3FFB18|¡No está, no está!\n¡No lo encuentro!
+3FFB38|*y¡Clanc!\n¡Cataplán!
+3FFB58|*y¡Pum!
+3FFB64|¡Se me había\nolvidado algo!
+3FFB88|Doctor Black*s1...*s3 *s0\nQué rápido
+3FFBD8|¡B-bueno, démonos prisa\ny vayamos a ver a la niña!
+3FFC14|¡N-no...\n¡No hay tiempo que perder!
+3FFC54|Aunque lo hubiera dicho antes\nno me habrías creído, ¿verdad?
+3FFC98|¿Por qué no\nlo dijiste*s3...*s0 *yantes?
+3FFCCC|¡Q*s3 *s0¡Q*s3 *s0¡¿Qué?!\n¡¿Una operación?!
+3FFD14|V-vale\nAoi... En realidad...
+3FFD44|¡Ya, ya, entendido!\n¡Dímelo ya!
+3FFD7C|¿Puedes prometer que no te\nalterarás al oír esto?
+3FFDB8|¡Qué lata!\n¿Qué es eso que tienes que contar?
+3FFDFC|Hay algo que\nhay que decir de antemano
+3FFE38|Y además...
+3FFE48|¡V-vaya, Doctor Black!\nNo me metas tanta prisa
+3FFE80|¡Hacia la niña!*s3 *s0\n¡Q*s3 *s0¡Q-qué!
+3FFEB0|B*s3 *s0Bueno, vale\nMejor vamos ya
+3FFEF8|U-u-uuugh...
+3FFF10|Ya lo sé
+3FFF24|Sí, sí
+3FFF30|¡Q-qué dices! Yo...\nlo hago por la niña...
+3FFF74|Doctor Black\nparece contento
+3FFF98|Ji, ji\nVale, lo dejaremos así
+3FFFBC|¡No es porque me lleve bien\ncon la niña!
+3FFFF4|Voy a regañadientes\nA regañadientes
+40001C|Uuugh, no hay remedio\nEs una promesa
+400054|¡Vamos con Aoi!\n¿Vale?
+400080|¡Ríndete,\nDoctor Black!
+4000A8|...Mentira
+4000C0|(Me intriga el secreto)\n¡Vamos!
+4000E8|¡Ese secreto tan vergonzoso\nno debe saberse jamás!
+400128|¡No importa\nquién sea el rival!
+400150|(¡¿L-lo sabía?!)
+400168|¡Claro*s2...*s0\nes *n*k2!
+400188|Vaya, quien luchará\nno soy yo, sino...
+4001B4|*y¡Combate!\n¡Yuko!
+4001D0|*s2...*s0U-ugh\nSi es así... no hay remedio
+40020C|¡A cambio, si pierdes\n*yirás con Aoi!
+400244|Si el Doctor Black gana el combate\nlo dejaré estar
+400280|Pero*s2...*s0\nuna condición
+4002A8|¿D-de verdad?
+4002BC|Vale
+4002C8|¡Mi autoridad!*s2 *s0¡Mi dignidad!*s2 *s0\n¡Mi respeto!
+400300|¡P-por favor!\n¡Eso no lo digas!
+40032C|Bueno, ¿qué hago?\n¿Se lo digo a todos?
+400364|*y¡¿Lo sabes?!\n¡¿Mi enfermedad?!
+400398|*s2¡Q*s0¡Q-qué!
+4003BC|¿Por qué iría el Doctor Black\nal *c2hospital*c0?
+4003FC|S-sí, pero*s2...*s0\n¿qué pasa con eso?
+400430|Conociste a Aoi\nen el *c2hospital*c0, ¿verdad?
+400478|Qué remedio...\nOye, Doctor Black
+4004A0|Pues... no quería usar\nesta carta, pero...
+4004D4|¡Sí, sin falta!
+4004E8|¿Sin falta?
+4004F8|¡Sí!\n¡No iré!
+400514|Con Aoi*s2...*s0\nno quieres verla, ¿no?
+400554|¡Algo tan cruel\nyo no puedo hacerlo!
+400584|Si nadie quisiera jugar con ella\n¿qué haría yo?
+4005C0|Por culpa de que la niña salió y\nse hizo muy amiga mía
+400600|¡P-pero\n*y¡No iré! ¡No iré!
+400624|Ugh\nUgh, ugh...
+400644|Pero decía que quería\nverte, Doctor Black...
+40066C|Qué bien...\nMenos mal
+400688|Uf...\nAh, ya veo...
+4006A0|Dicen que es solo\ncansancio*s3 *s0pero...
+4006CC|P-pues\nEs que...
+4006EC|La niña*s2...*s0\n¿La niña cómo está?
+400728|Y-y...
+40073C|...Es verdad
+400750|*s2...*s0\n*y¡¿Es verdad eso?!
+400780|¡¿Q-qué?!*s2......
+400794|¡Y la llevaron\nen ambulancia al *c2hospital*c0!
+4007D8|¡Se desmayó\nen el *c2parque marino*c0!
+400808|Doctor Black\nAoi, después de aquello...
+400834|*n*k1, ¡no me pares!\nHay que decirlo claro
+400874|¡Doctor Black\nescúchame!
+40089C|(.......¡Bien!)
+4008B8|(Parece triste...)
+4008D0|(Doctor Black\n parece algo...)
+4008F4|¡Qué pesados!\nVolved ya
+400918|D-Doctor Black...
+400930|No, no
+400944|¡Eso! No creo\nque le importe
+400968|Creo que\nno es así
+400988|Es mejor para la niña\nque no sea amiga mía
+400B48|Visteis lo que pasó\nla otra vez en el *c2parque marino*c0
+400B84|¡¿P-por qué?!
+400BAC|Si es a casa de la niña\nno iré
+400BD0|Ugh
+400BD8|Ya lo dije antes
+400BF0|Esto... por cierto\nQuería consultaros algo...
+400C1C|(¿Será bueno\n repetir gratis?)
+400C4C|(L-los brotes...)
+400C7C|Lo importante es que los brotes\nse repiten gratis
+400CB4|Estaba comiendo\nmenú de brotes de rábano
+400CE8|¿Qué? ¿Tengo que estar\nsiempre en casa?
+400D28|Así que no\nestaba en casa
+400D68|¡No pienso ir!
+400D7C|Seguro que el Doctor Black\nvendrá, claro
+400DB0|Si una chica frágil\nestá en apuros
+400DD8|Doctor Black*s2...*s0\n¿vendrá?
+400E04|¿Mm?\nRyota, ¿qué pasa?
+400E20|O-oye\nYuko
+400E38|Bien*s2...*s0\n¡Por fin hemos llegado!
+400E5C|(Qué ganas de saberlo...)
+400E74|(¿Qué será el secreto\n del Doctor Black?)
+400EA4|P-perdón...
+400EBC|¡Ay, ay, ay!\nHe perdido...
+400EE8|¿Qué?
+400EFC|Uau...
+400F18|¡He ganado!
+400F28|(¡¿Qué secreto es?!)\n¡Voy!
+400F50|(Ya pensaba que  pasaría esto...)
+400F84|(¡Uah!)
+400F90|(Doctor Black  parece algo...)
+400FB4|(L-los brotes...)
+401040|¡A-Aoi*s3...*s0\n¡Ánimo!
+40106C|Está encendida...
+40107C|¡Ah!\nLa luz de «en operación»...
+4010B8|(Ánimo*s2...*s0\n ¡Ánimo*s3 *s0yo!)
+4010EC|(Ánimo...)
+401114|(Y*s3 *s0Yo...)
+401130|Tum, tum
+401140|(S*s3 *s0Señor)
+401158|¡Saca pecho, ten valor\ny vence a la enfermedad!
+401194|¡Vaya!\n¡Con esa ropa negra tan rara!
+4011C4|¡Ya es hora\nde irnos de verdad!
+4011E8|Así está bien
+4011FC|Yo*s2...*s0 yo*s2...*s0\n¡yo!*s3 *s0¡No perderé ante la enfermedad!
+401248|*s2......*s0¡Sí!
+401264|Niña*s2...*s0\nEres una niña fuerte, ¿verdad?
+401294|¿Crees que\nla niña es débil?
+4012BC|El *c1Gran ciervo Grandis*c0\nque está junto a la niña
+401300|Si algún día pierdes ánimo...
+40131C|Eso es, eso es\nPor eso no hay que desanimarse
+401354|S-sí...\nSí, sí
+40136C|¿Vencerás a la enfermedad, niña?
+401390|Te lo preguntaré otra vez\nNiña...
+4013BC|La operación es luchar contra la\nenfermedad ¿Y si pierdes antes?
+4013FC|(Asiente)
+401408|¿Vencerás a la enfermedad, niña?
+40142C|Escucha bien\nNiña...
+40145C|¡Oiga, usted!\n¿Me escucha?
+401480|*y¡Ja, ja, ja! ¡Eso es!\n¡Qué bien lo recuerdas!
+4014C0|Los bichos...\nSe reirán de mí, los bichos...
+4014EC|Si pierdo ante la enfermedad...
+401508|¿Te acuerdas de lo que\ndije yo antes?
+401538|¡E-eh, usted! ¡Esta niña\nva a entrar a operación!
+40156C|   *c2Aoi consiguió *c1Gran ciervo\n  Grandis*c2.*c0
+4015B4|Está a tu lado\nvigilándote
+4015E8|El ciervo\nGrandis
+401608|Aquí... hay\nun escarabajo grande
+40162C|...¿Eh?
+40163C|Porque los bichos\nte vigilan
+401658|¡Pues!*s3 *s0\n¡Pues!
+401674|¡Eh! Niña\n¡No se dicen esas cosas!
+4016B0|Y-yo\nme da miedo la opera...
+4016D4|¿S-señor de negro?
+4016EC|¡Jadeo, jadeo!\nL-lo alcancé
+401708|Pum, pum, pum, pum...
+401720|Además, la operación\ncuanto antes, mejor
+401758|No pasa nada\nNo da miedo
+401774|Uuuh...\nTodavía... todavía tengo miedo
+4017A4|Ruedas, ruedas
+4017B4|¡Ah! ¡Doctor Black!
+4017CC|¡Ngh!\n¡Ngh, ngh, ngh!
+4017E4|¡Solo el Doctor Black\npuede!
+401804|¡Hay que perseguirla ya!\nQuien puede ayudar a Aoi ahora es
+401858|¡Q*s3 *s0*y¡¿Qué dices?!
+401878|Si ahora... aquí...\nla persigo...
+4018AC|Yo... con esa niña...\nNo debo ser amigo de esa niña
+4018F0|¡D-Doctor Black!
+401914|¡¿Era hoy?!
+401928|La operación...
+40193C|*y¡¿Aoi?!
+401950|¡¿L-la que iba\nen esa cama...?!
+401978|¡E-eh!\n*s1...*s3 *s0¡
+4019AC|Doctor Black...\n¿Habrá venido?
+4019DC|Hemos llegado tarde
+401A08|¡Zas!
+401A14|Ruedas, ruedas, ruedas
+401A28|Vamos
+401A3C|Aoi, tranquila\nNo hay nada que temer
+401A74|¡N-no!
+401A84|No hay ningún\nfracaso
+401AA8|Tranquila, Aoi\nEsta operación no da miedo
+401AE4|¡Tengo miedo!*s3 *s0\n¡Me da miedo la operación!
+401B14|*y¡Vaya!\n¡Hoy era el día de la operación!
+401B44|Venga, Aoi*s3 *s0\nEs la hora de la operación
+401B74|Ruedas, ruedas...
+401B8C|Si fracasa...\n¡Yo!*s3 *s0¡Yo!
+401BC0|El médico dice que no\nfracasará, pero...
+401BFC|¡Tengo miedo!\n¡Me da miedo*s3 *s0la operación!
+401C30|¡¿Miedo?!
+401C3C|*s2...*s0\nM*s3 *s0Me da miedo
+401C68|Seguro que te alegra\n¿no?
+401C88|«Quiero hacer muchos amigos»
+401CAC|Siempre decías\n«Quiero ir a la sala de juegos»
+401CE8|¿Qué te pasa,\nniña?
+401D10|De verdad\nQué bien, ¿eh?
+401D28|Y entonces tendrás muchos\namigos en la sala de juegos
+401D64|¡Cuando acabe la operación\ndirás adiós a la enfermedad!
+401DA8|Oí que habrá una operación...\n¡Qué cosa tan maravillosa!
+401DEC|¡Ah!\nP-pero, ¡niña!
+401E14|Bueno, es verdad, pero...
+401E30|Esos tres...\n¿Son *n y sus amigos?
+401E58|Esos tres\nme tienen pillado
+401E84|Eh, no... esto, bueno...\nEj... Cof, cof
+401EB4|Has venido*s2...*s0\nHas venido, señor de negro
+401EE4|Señor*s2...*s0\nSeñor de negro*s2...
+401F20|¡N-niña!
+401F60|La luz de «en operación»...
+401F90|Aunque\nmuy tarde...
+402020|(¡A todos los luchadores Mushi\n que me persiguen!)
+40205C|Los sacaré a todos\nante todos y con Johnny...
+402098|No pierdo...\nSeguiré ganando
+4020B8|¡N*s3 *s0¡No!\n¡No es eso!
+4020DC|Por eso...\nEstoy bien
+4020F8|¿Mm? Ah, estoy bien...\nHoy también*s2...*s0 no he perdido
+402140|¡¿E*s3 *s0¿Estás bien?!
+402160|Hoy...\nMejor me voy ya
+402184|La verdad es que...\nestoy agotado...
+4021A4|De repente muchos tipos\nme retaron a combates...
+4021E0|No sé qué pasa, pero...
+4021FC|A-Akira...
+402214|Cuánto tiempo...
+402220|Q...
+40222C|Eh\n¿*c1Dr. NEBU Masters*c0...?
+402258|Uf... uf...
+402270|¡Ah*s2...*s0\nAki... ra...?
+40229C|(¡¿Combates\n contra Akira?!)
+4022C4|(E-esta gente...)
+4022E8|«Qué miedo da...\n ese tal Akira»
+40231C|«¡No hay nadie!»
+402338|«Quién puede ganar\n ahora a ese...»
+402364|«F-fui ingenuo...»
+402380|«Si vamos muchos\n alguien ganará...»
+4023B4|«Es fuerte, demasiado...»
+4023D0|«E-ese... ¡¿Qué es\n ese tío?!»
+402404|(¡¿Q-quién es\n toda esta gente?!)
+40242C|¿Mm?...
+402438|A-Akira...
+402450|¡Ya hemos llegado!
+40245C|¡Ding!
+402468|¡Qué lento\nes este ascensor!
+402494|Y además... aquí estamos\ndentro del ascensor
+4024CC|En los grandes almacenes\nno se corre, Yuko
+402504|¡Vamos, date prisa!
+402520|*s2...*s0¿Quiénes sois?
+40253C|«¿Eres Akira, el campeón\n de Haneda City, verdad?»
+402574|Vaya, ahí estás
+402584|(Johnny...)
+402598|(Por eso... luchando contigo...\n Con alguien como tú, yo...)
+4025D8|(Por eso...)
+4025EC|Ah... Johnny...
+402608|Y ya estoy muy cerca, hasta\ndonde me ves*s2...*s0 aquí estoy
+402650|Porque hay chicos\nque te están persiguiendo
+402688|Tranquilo
+402698|Ah... Por eso...\nYo contigo...
+4026CC|Que, ganes o pierdas, Mushiking\nes algo muy divertido
+402704|Bueno... pronto Akira\ntambién lo entenderá
+402738|¡Que luchar por seguir siendo\nel más fuerte solo es duro!
+40277C|Ya lo sabes\ntú también
+4027A4|Respira hondo\ny relájate
+4027D4|Pero\nno hace falta tanto esfuerzo
+4027F4|¿Querer ser el mejor en Mushiking?\nNo está mal, es natural
+402830|...¡Ugh!\n¡¿Q-qué quieres decir?!
+40285C|¿Seguir siendo el más fuerte?
+402874|Ugh...\n¡Seguir siendo el más fuerte!
+4028A0|¿Ser el más fuerte?
+4028B4|En Mushiking*s2...*s0\n¡Seré el más fuerte en Mushiking!
+4028EC|Y... yo...
+402904|¿Por qué quieres ganarme a mí?
+402924|Lo sé\n¿Por qué tienes tanta prisa?
+402958|¿Q-qué...?
+40296C|Porque sería un combate vacío
+402990|*s2...*s0\nSi luchara contigo ahora
+4029B8|*s2...*s0¿Huyes?
+4029D4|¡¿P-por qué?!
+4029EC|Pero yo*s2...*s0\nno lucharé contigo
+402A20|...Ya veo
+402A34|¿Qué*s2...*s0\nquiere decir eso?
+402A6C|¡No es eso!\n¡Es Akira!
+402A88|Bueno\nNo te enfades tanto
+402AA8|¡¿Qué hacíais?!
+402ABC|¡Perdón, perdón!
+402ACC|¡Ah!\n¡Qué tarde!
+402AE4|Ehhh
+402AEC|¿Qué más\nhace falta?
+402B0C|Y uno de los dos gana...\ny el otro pierde
+402B40|Tú y yo luchamos
+402B60|¿Aun así, quieres?
+402B78|Nadie puede\ndemostrarlo, pero...
+402BB4|*s2...*s0\nAunque te gane ahora aquí
+402BDC|Quería\ndemostrarlo
+402BF8|Y tú, con tu fuerza de leyenda\ntampoco eres una excepción
+402C38|Ya no hay nadie\nque pueda ganarme
+402C5C|Te estaba buscando
+402C78|Luchador Mushi de leyenda\nJohnny Mushiking
+402CA8|Ja, ja, ja...\nEres tú, tú
+402CD4|*s2...*s0¡Ah!
+402CE8|Y además también *c1GC*c0*s2...*s0\nAkira
+402D1C|¿Buscas a alguien?\nCampeón de Haneda City
+402D60|(¿Era solo un rumor...?)
+402D84|(Oí\n ese rumor...)
+402DB0|(Se deja ver a menudo\n en *c2Sakaeya*c0...)
+402E00|El de los doctores blanco y negro\nde la otra vez era divertido
+402E3C|¡Qué aburrido!
+402E54|Mira, Takkun\nHoy no viene el héroe
+402E88|¡Héroe, héroe!
+402E9C|Oye, mamá
+402EAC|¡Yupi, yupi!
+402ED0|(¡Vaya!*y\n ¡Esos dos tardan mucho!)
+402EFC|(Ay)
+402F18|(¡Qué cobardes!)
+402F30|(Atacar todos juntos\n para ganar a Akira...)
+402F78|(¡¿Q-qué es esto?!\n ¡¿Esta gente?!)
+402FA0|(¡Uah, uah, uah, uah!)
+402FB8|«¡Cueste lo que cueste...\n si gano me haré famoso!»
+402FF8|«Está bien, está bien»
+403014|«Uf, qué\ncobardía»
+403034|«Entonces solo hay que decir\n que huyó, ¿no?»
