@@ -3,7 +3,7 @@
 Traducción no oficial al castellano (España) de **Kouchuu Ouja Mushiking: Greatest Champion e no Michi** (甲虫王者ムシキング グレイテストチャンピオンへの道, Game Boy Advance, Sega 2005).
 
 - Traducción al español: **Glutenkill**
-- Versión: **beta 0.8**
+- Versión: **beta 0.9**
 - Traducida directamente desde la ROM japonesa.
 
 | | |
@@ -14,7 +14,7 @@ Traducción no oficial al castellano (España) de **Kouchuu Ouja Mushiking: Grea
 ## Cómo aplicar el parche
 
 1. Consigue tu propia copia del juego japonés: `BK6J` (32 MB, CRC32 `7AC9FFBF`).
-2. Aplica `parche/Mushiking ES beta 0.8.bps` con Floating IPS / beat.
+2. Aplica `parche/Mushiking ES beta 0.9.bps` con Floating IPS / beat.
 3. La ROM resultante debe tener CRC32 `D3010FAB`.
 
 Este repositorio no incluye ninguna ROM del juego.
