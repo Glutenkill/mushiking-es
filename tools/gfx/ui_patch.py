@@ -1062,10 +1062,11 @@ def cabeceras():
 def victoria2():
     lay=[(0,32,16,0,0),(8,32,8,0,16)]
     import collections
-    d0=rom.stream(0x1b20374);c=collections.Counter(n for q in d0 for n in (q&15,q>>4) if n);cl=[k for k,_ in c.most_common()];FV,OV=7,15
+    d0=rom.stream(0x1b20374);c=collections.Counter(n for q in d0 for n in (q&15,q>>4) if n);cl=[k for k,_ in c.most_common()];FV,OV=5,15
     print('victoria2 cols',c.most_common(4))
+    SZV=max(m for m in range(8,24) if all(ImageFont.truetype(FONT_DJC,m).getlength(t)<=29 for t in ('¡VI','CTO','RIA')))
     for k,o in enumerate((0x1b20374,0x1b20474,0x1b20594,0x1b20688,0x1b20738,0x1b20838,0x1b20958,0x1b20a4c)):
-        objtext(o,lay,32,24,['¡VI','CTO','RIA','!'][k%4],20,force=(FV,OV))
+        objtext(o,lay,32,24,['¡VI','CTO','RIA','!'][k%4],SZV if k%4!=3 else 24,force=(FV,OV))
     print('victoria2')
 
 

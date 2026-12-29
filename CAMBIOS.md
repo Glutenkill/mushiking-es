@@ -1,5 +1,8 @@
 # Cambios
 
+## Beta 0.9 (v94)
+- Cartel «¡VICTORIA!» fijo: letras del mismo tamaño y en amarillo con contorno, legible.
+
 ## Beta 0.9 (v92)
 - Etiquetas pequeñas de campo: traducidas 7 más (segundo bloque de la tabla).
 - Logo del HUD y carta: «Dr.NEBU Masters» (como en la carta).
