@@ -1,5 +1,8 @@
 # Cambios
 
+## Beta 0.9 (v96)
+- Menú de Dr. Nebu: «Habilidad especial» ya no se corta.
+
 ## Beta 0.9 (v95)
 - Seis textos de etiquetas de «ataque baja» traducidos.
 

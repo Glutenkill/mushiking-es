@@ -63,7 +63,7 @@
 38D894|Personalizar
 38D8A4|Mazo
 38D8AC|Glosario
-38D8BC|La habilidad especial
+38D8BC|Habilidad especial
 38D8D0|Duelos Mushiking
 38D8E4|Escanear cartas
 38D8F8|Antes de empezar
