@@ -1,5 +1,8 @@
 # Cambios
 
+## Beta 0.9 (v95)
+- Seis textos de etiquetas de «ataque baja» traducidos.
+
 ## Beta 0.9 (v94)
 - Cartel «¡VICTORIA!» fijo: letras del mismo tamaño y en amarillo con contorno, legible.
 

@@ -284,3 +284,9 @@
 4868E0|Sí, justo de eso\nquería hablar...
 4853B4|Esparcí un montón\nde cartas...
 486900|Esparcí un montón\nde cartas...\n
+3863C4|^9Ataque γ: baja más
+3863E0|^8Ataque β: baja más
+3863FC|^7Ataque α: baja más
+386418|^6Ataque γ: baja
+386430|^5Ataque β: baja
+386448|^4Ataque α: baja
