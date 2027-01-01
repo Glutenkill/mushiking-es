@@ -56,3 +56,16 @@
 - Traducidos ~43 rótulos restantes de técnicas y bichos.
 - "Laboratorio" en las opciones; etiquetas de tipo de habilidad acortadas (Especial / Súper / Final).
 - Pendiente: rótulo "わざカード/ムシカード" del menú de cartas.
+
+## Notas de trabajo (2027-01-01, sin cambios en la ROM)
+Pendiente de localizar (reportado por el usuario, v96):
+- Cartel japonés al BORRAR partida guardada (menú de selección de partida, Select).
+- Pantalla japonesa al pulsar Select en la selección de partida.
+- «Vuelve a mi despacho» / «ven a mi despacho» (Ryoya/Vichen): cambiar a «cuarto» (solo estos).
+- Carta de bicho rival «奇跡のツノ» (cabecera) sin traducir.
+- Cartel «ムシカードなし / わざカードなし» (pantalla de cartas vacía): texto escalado en tiempo de ejecución, sin cadena SJIS en la ROM.
+- «クリティカル!!» en la escena de campo: igual, no está en la ROM en SJIS.
+- Logo HUD «Dr.NEBU Masters» en torneo: ROM correcta; falta confirmar en pantalla.
+- Suciedad en el cartel de derrota (victorias/resultado, arriba).
+- Secreto de Nobuk al bajar: texto en japonés.
+Método: los savestates de mGBA se cargan en mi emulador tras parchear la cabecera (versión 0x01000007, BIOS 5A262303, CRC de la ROM); hay que hacerlos con la v96 para no arrastrar gráficos viejos. Rastreo de SWI 0x11 y CpuSet/DMA en el log del emulador.
