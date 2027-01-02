@@ -257,7 +257,7 @@
 39952C|Lo mejor es\nir reuniendo cartas
 399558|Si te sobran monedas,\nve a la sala de juegos
 399590|Ahora mismo no parece\nque haya nada especial
-3995C4|Ven a mi despacho\ncuando quieras
+3995C4|Ven a mi cuarto\ncuando quieras
 3995F0|Si no sabes\nqué hacer,
 39961C|¿Qué tal?\n¿Te ha orientado?
 399640|¿Por qué no participas\npara ponerte a prueba?

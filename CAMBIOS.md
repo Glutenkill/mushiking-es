@@ -57,6 +57,10 @@
 - "Laboratorio" en las opciones; etiquetas de tipo de habilidad acortadas (Especial / Súper / Final).
 - Pendiente: rótulo "わざカード/ムシカード" del menú de cartas.
 
+## Beta 0.9 (v98)
+- Cartel «¿Borrar los datos?» traducido (Sí/No).
+- «Bienvenido a mi cuarto» y «Ven a mi cuarto cuando quieras».
+
 ## Notas de trabajo (2027-01-01, sin cambios en la ROM)
 Pendiente de localizar (reportado por el usuario, v96):
 - Cartel japonés al BORRAR partida guardada (menú de selección de partida, Select).

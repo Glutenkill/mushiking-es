@@ -15,7 +15,7 @@ Traducción no oficial al castellano (España) de **Kouchuu Ouja Mushiking: Grea
 
 1. Consigue tu propia copia del juego japonés: `BK6J` (32 MB, CRC32 `7AC9FFBF`).
 2. Aplica `parche/Mushiking ES beta 0.9.bps` con Floating IPS / beat.
-3. La ROM resultante debe tener CRC32 `E9AEA2B1`.
+3. La ROM resultante debe tener CRC32 `EFD2F9B5`.
 
 Este repositorio no incluye ninguna ROM del juego.
 

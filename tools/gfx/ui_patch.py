@@ -332,6 +332,36 @@ def confirmas():
         del rom.streams[o]
     print('confirmas')
 
+def borrar_datos():
+    import collections
+    LAY=[(0,64,32,0,0),(32,64,32,64,0),(64,32,32,128,0),(80,8,32,160,0),(84,32,16,0,32),(92,32,16,32,32),(100,32,16,64,32),(108,32,16,96,32),(116,32,16,128,32),(124,8,16,160,32),(126,32,8,0,48),(130,32,8,32,48),(134,32,8,64,48),(138,32,8,96,48),(142,32,8,128,48)]
+    for o,sel in ((0x1b14fd8,0),(0x1b15580,1)):
+        d=bytearray(rom.stream(o));im=Image.new('P',(168,56));px=im.load()
+        for t,w,h,X,Y in LAY:
+            for yy in range(h):
+                for xx in range(w):
+                    k=t+(yy//8)*(w//8)+xx//8;b=d[k*32+(yy%8)*4+(xx%8)//2];px[X+xx,Y+yy]=(b>>4) if xx&1 else b&15
+        BG,OUT,WH=12,5,14
+        c2=collections.Counter(px[x,y] for x in range(30,140) for y in range(31,46) if px[x,y] not in (BG,OUT,WH,15,0))
+        orange=3
+        for y in range(8,46):
+            for x in range(9,160):px[x,y]=BG
+        rich1(im,(9,9,159,29),[('¿Borrar los datos?',WH)],FONT_DJC,11,outline=OUT,cross=False,align='c')
+        for k,(t,bx) in enumerate((('Sí',(30,70)),('No',(90,130)))):
+            rich1(im,(bx[0],30,bx[1],46),[(t,orange if k==sel else WH)],FONT_DJC,12,outline=OUT,cross=False,align='c')
+        for t,w,h,X,Y in LAY:
+            for yy in range(h):
+                for xx in range(0,w,2):
+                    k=t+(yy//8)*(w//8)+xx//8;d[k*32+(yy%8)*4+(xx%8)//2]=px[X+xx,Y+yy]|px[X+xx+1,Y+yy]<<4
+        L=stream_len(rom.orig,o);pat=bytes(rom.orig[o:o+L]);cz=lzc(bytes(d));assert len(cz)<=L,(len(cz),L)
+        i=0
+        while True:
+            i=rom.orig.find(pat,i)
+            if i<0:break
+            rom.A[i:i+L]=cz+bytes(L-len(cz));i+=1
+        del rom.streams[o]
+    print('borrar_datos')
+
 def etiquetas_tipo():
     import collections
     from tag import dec
@@ -1227,6 +1257,6 @@ def teclado_nombre():
     print('teclado',len(filas))
 
 
-hdr();prompts();hints();registros();mesdia();datos();carteles();mesdia2();pestanas();mazos();popup_mazos();confirma();nombres();epitetos();presentacion();hudtags();pildoras();quiz();lugares();fechamap();cuadrados();lista_bichos();cabeceras();estaciones();tecnicas();confirmas();etiquetas_tipo();carteles_evento();afin_bg();derrota();nombres_grandes();estado();resto_nombres();tabla_cruda();condiciones();cabeceras();victoria2();etiquetas_campo();teclado_nombre()
+hdr();prompts();hints();registros();mesdia();datos();carteles();mesdia2();pestanas();mazos();popup_mazos();confirma();nombres();epitetos();presentacion();hudtags();pildoras();quiz();lugares();fechamap();cuadrados();lista_bichos();cabeceras();estaciones();tecnicas();confirmas();etiquetas_tipo();carteles_evento();afin_bg();derrota();nombres_grandes();estado();resto_nombres();tabla_cruda();condiciones();cabeceras();victoria2();etiquetas_campo();teclado_nombre();borrar_datos()
 rom.flush()
 open(sys.argv[2],'wb').write(rom.A)
