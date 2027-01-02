@@ -57,6 +57,9 @@
 - "Laboratorio" en las opciones; etiquetas de tipo de habilidad acortadas (Especial / Súper / Final).
 - Pendiente: rótulo "わざカード/ムシカード" del menú de cartas.
 
+## Beta 0.9 (v99)
+- Cartel fijo de victoria: ahora se lee «¡VICTORIA!» completo (antes salía «CTORIA!»).
+
 ## Beta 0.9 (v98)
 - Cartel «¿Borrar los datos?» traducido (Sí/No).
 - «Bienvenido a mi cuarto» y «Ven a mi cuarto cuando quieras».

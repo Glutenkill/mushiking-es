@@ -1098,7 +1098,34 @@ def victoria2():
     for k,o in enumerate((0x1b20374,0x1b20474,0x1b20594,0x1b20688,0x1b20738,0x1b20838,0x1b20958,0x1b20a4c)):
         objtext(o,lay,32,24,['¡VI','CTO','RIA','!'][k%4],SZV if k%4!=3 else 24,force=(FV,OV))
     print('victoria2')
+    victoria_fija()
 
+
+def victoria_fija():
+    lay=[(0,32,16,0,0),(8,32,8,0,16)]
+    FV,OV=5,15
+    CW,CH=84,24
+    TW=int(__import__('os').environ.get('TW','66'))
+    szz=max(m for m in range(8,24) if ImageFont.truetype(FONT_DJC,m).getlength('¡VICTORIA!')<=TW)
+    cv=Image.new('P',(CW,CH));rich1(cv,(0,0,TW+2,CH),[('¡VICTORIA!',FV)],FONT_DJC,szz,outline=OV,cross=False,align='c')
+    cpx=cv.load()
+    for o,cx in ((0x1b20838,0),(0x1b20958,28),(0x1b20a4c,48)):
+        d=bytearray(rom.stream(o));L=stream_len(rom.orig,o);pat=bytes(rom.orig[o:o+L])
+        for t,w,h,X,Y in lay:
+            for yy in range(h):
+                for xx in range(0,w,2):
+                    k=t+(yy//8)*(w//8)+xx//8
+                    a=cpx[cx+X+xx,Y+yy] if cx+X+xx<CW else 0
+                    b=cpx[cx+X+xx+1,Y+yy] if cx+X+xx+1<CW else 0
+                    d[k*32+(yy%8)*4+(xx%8)//2]=a|b<<4
+        cz=lzc(bytes(d));print('victoria_fija',hex(o),len(cz),L,szz)
+        assert len(cz)<=L,(hex(o),len(cz),L)
+        i=0
+        while True:
+            i=rom.orig.find(pat,i)
+            if i<0:break
+            rom.A[i:i+L]=cz+bytes(L-len(cz));i+=1
+        del rom.streams[o]
 
 def rawtiny(a,text,nt=4,size=8):
     import collections
